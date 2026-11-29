@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T11:10:04.465190+00:00",
- "run_date": "2026-11-28",
+ "generated_at": "2026-11-29T11:09:44.753686+00:00",
+ "run_date": "2026-11-29",
  "site_title": "Jake's Political Tracker",
  "disclaimer": "Not a forecast. A daily synthesis of what credible forecasters, public polls, prediction markets, and reporting say about the 2026 midterms, with movement over time.",
  "sources": {
@@ -72,7 +72,7 @@
    ],
    "source": "aggregates",
    "latest_poll_date": "2026-11-02",
-   "days_since_latest_poll": 26,
+   "days_since_latest_poll": 27,
    "polls_stale": true,
    "aggregates": [
     {
@@ -591,7 +591,7 @@
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ak-poll-toplines.html"
     }
    },
-   "signal_count": 4
+   "signal_count": 5
   },
   {
    "key": "SEN-AR",
@@ -2197,7 +2197,7 @@
     ]
    },
    "flip_votes": 0,
-   "raw_poll_count": 34,
+   "raw_poll_count": 32,
    "poll": {
     "average_margin": -5.3,
     "average_label": "D+5.3",
@@ -2226,7 +2226,7 @@
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html"
     }
    },
-   "signal_count": 1
+   "signal_count": 2
   },
   {
    "key": "SEN-MN",
@@ -2352,7 +2352,7 @@
      "url": "https://pollstergraph.com/poll/exclusive-atlas-us-mn-20261101-senate"
     }
    },
-   "signal_count": 2
+   "signal_count": 1
   },
   {
    "key": "SEN-MS",
@@ -3730,7 +3730,7 @@
      "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/11/Resonance-final-SC-Poll-Memo-11-02-2026.pdf"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "SEN-SD",
@@ -4083,7 +4083,7 @@
     ]
    },
    "flip_votes": 4,
-   "raw_poll_count": 33,
+   "raw_poll_count": 31,
    "poll": {
     "average_margin": -2.9,
     "average_label": "D+2.9",
@@ -4112,7 +4112,7 @@
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-tx-poll-toplines.html"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "SEN-VA",
@@ -7010,7 +7010,7 @@
    "flip_votes": 6,
    "raw_poll_count": 0,
    "poll": null,
-   "signal_count": 2
+   "signal_count": 0
   },
   {
    "key": "HOU-FL-11",
@@ -9075,7 +9075,7 @@
      "url": "https://pollvault.substack.com/p/levee-math"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-IA-03",
@@ -10275,7 +10275,7 @@
      "url": "https://x.com/cjwarnke/status/2112877284684341727"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-MN-02",
@@ -17857,7 +17857,7 @@
      "url": "https://www.washingtonpost.com/politics/2026/10/01/shannon-taylor-has-edge-over-rob-wittman-virginia-house-district-post-poll-finds/"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-VA-07",
@@ -18819,6 +18819,119 @@
  ],
  "national_signals": [
   {
+   "date": "2026-11-29",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "New York Times Politics",
+   "lean": "center-left",
+   "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+   "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+   "summary": "A fight is escalating over the direction of the political movement that President Trump started.",
+   "relevant": true
+  },
+  {
+   "date": "2026-11-29",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "Wall Street Journal Politics",
+   "lean": "center-right",
+   "title": "President Trump’s immigration crackdown is sending shock waves through the business community",
+   "url": "https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8?mod=rss_socialpoliticsfeed",
+   "summary": "The White House’s efforts to curb work visas and other forms of legal immigration have sent shock waves through the business community.",
+   "relevant": true
+  },
+  {
+   "date": "2026-11-29",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NPR Politics",
+   "lean": "center-left",
+   "title": "5 ways states could expand voting access after Democrats' election gains",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+   "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+   "relevant": true
+  },
+  {
+   "date": "2026-11-29",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NPR Politics",
+   "lean": "center-left",
+   "title": "Spaniards vote in contentious election that could see far-right gains",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+   "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+   "relevant": true
+  },
+  {
+   "date": "2026-11-29",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "punditry",
+   "source": "National Review",
+   "lean": "right",
+   "title": "Britain’s Abortion Warning for America",
+   "url": "https://www.nationalreview.com/article/britain-s-abortion-warning-for-america",
+   "summary": "With Democrats taking control of Congress, a U.K.-style embrace of pro-abortion policies could be on the way.",
+   "relevant": true
+  },
+  {
+   "date": "2026-11-29",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "The Daily (NYT)",
+   "lean": "center-left",
+   "title": "‘Modern Love’: Isabel Allende and Her Mother Told Each Other (Almost) Everything",
+   "url": "https://www.nytimes.com/the-daily",
+   "summary": "Today, we’re bringing you an episode from our colleagues over at “Modern Love.” As the author Isabel Allende tells the host of “Modern Love,” Anna Martin, she began writing daily letters to her mother when she was a teenager. Over the next several decades, they exchanged over 24,000 of them. Allende",
+   "relevant": false
+  },
+  {
+   "date": "2026-11-29",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "The NPR Politics Podcast",
+   "lean": "center-left",
+   "title": "The economics of podcasting and NPR+",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6049135/the-economics-of-podcasting-and-npr",
+   "summary": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work? Today, we’re sharing a bonus episode from our friends at NPR’s Planet Money . It’s a look under the hood of our subscriptions business: unpacking where the mone",
+   "relevant": false
+  },
+  {
+   "date": "2026-11-29",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NBC News",
+   "lean": "unrated",
+   "title": "Midterm Elections 2026: Congress Polls, Charts and More",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+   "summary": "",
+   "relevant": true,
+   "via": "Google News"
+  },
+  {
    "date": "2026-11-28",
    "race": "National",
    "races": [
@@ -18844,6 +18957,20 @@
    "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them",
    "url": "https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html",
    "summary": "Decisions on voting rights, immigration and corruption generated a backlash that helped spur turnout that drove the Democratic sweep of Congress.",
+   "relevant": true
+  },
+  {
+   "date": "2026-11-28",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NPR Politics",
+   "lean": "center-left",
+   "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
+   "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
    "relevant": true
   },
   {
@@ -18881,41 +19008,12 @@
     "National"
    ],
    "type": "podcast",
-   "source": "The Daily (NYT)",
-   "lean": "center-left",
-   "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
-   "url": "https://www.nytimes.com/the-daily",
-   "summary": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present. Thoughts? Email us at theinterview@nytimes.com Watch our show on YouTube: youtube.com/@TheInterviewPodcast For transcripts and more, visit: nytimes.com/theinterview For more information on today’s episode, visit ",
-   "relevant": false
-  },
-  {
-   "date": "2026-11-28",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
    "source": "The Remnant (The Dispatch)",
    "lean": "center-right",
    "title": "I Grew Up A Troubled Young Man … | Ruminant",
    "url": "",
    "summary": "Before rolling up his trousers, grabbing his walking stick, setting out for the Shire to celebrate his favorite holiday, Jonah (Baggins) Goldberg sits down to ruminate on keeping deadlines, the horseshoe of politics, the folly of binaries, Jensen Huang, alternative histories, state capitalism, viola",
    "relevant": false
-  },
-  {
-   "date": "2026-11-28",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "NBC News",
-   "lean": "unrated",
-   "title": "Midterm Elections 2026: Congress Polls, Charts and More",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-   "summary": "",
-   "relevant": true,
-   "via": "Google News"
   },
   {
    "date": "2026-11-27",
@@ -18974,21 +19072,6 @@
    "relevant": false
   },
   {
-   "date": "2026-11-27",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "The Economist",
-   "lean": "unrated",
-   "title": "US House of Representatives 2026: live results",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SeUJ6a1lZd0JSc2ppOW1mNHZtc01yaWVKS3RGWTZaQ0taTnFmaWRKWGxhMzhiVTZlOXRKMUxTMWU4VUc2OTBTTXlzNTRsTE9MM212YmFKdGdvbTdOeHFScE1CaERxc25mZzkteF9femtnNDRqbzlJ?oc=5",
-   "summary": "",
-   "relevant": true,
-   "via": "Google News"
-  },
-  {
    "date": "2026-11-26",
    "race": "National",
    "races": [
@@ -19037,39 +19120,11 @@
     "National"
    ],
    "type": "reporting",
-   "source": "Wall Street Journal Politics",
-   "lean": "center-right",
-   "title": "Democratic Sen. Chris Van Hollen wants to be Senate majority leader. To achieve that goal, he must defeat Sen. Chuck Schumer in a coming secret-ballot election that is too unpredictable to call.",
-   "url": "https://www.wsj.com/politics/policy/why-this-democrat-wants-to-defeat-chuck-schumer-b8e6b05c?mod=rss_socialpoliticsfeed",
-   "summary": "Sen. Chris Van Hollen picks up some support but remains the underdog in a closely watched party contest for majority leader.",
-   "relevant": true
-  },
-  {
-   "date": "2026-11-26",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
    "source": "NPR Politics",
    "lean": "center-left",
    "title": "After Democrats' midterm wins, some hope attacks on DEI will ease",
    "url": "https://www.npr.org/2026/11/26/nx-s1-6036795-e1/after-democrats-midterm-wins-some-hope-attacks-on-dei-will-ease",
    "summary": "After the midterms, a Democratic congressman declared that DEI is back. What does Democrats' ascendance portend for diversity initiatives that the Trump administration relentlessly attacked?",
-   "relevant": true
-  },
-  {
-   "date": "2026-11-26",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "NPR Politics",
-   "lean": "center-left",
-   "title": "Court lets Puerto Rico governor fire firm that runs the island's troubled power grid",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6054139/court-rules-puerto-ricos-governor-can-fire-company-that-runs-troubled-power-grid",
-   "summary": "LUMA Energy took over the electric grid five years ago. The court's ruling nullifies its contract, and gives the government a year to find a new operator.",
    "relevant": true
   },
   {
@@ -19155,92 +19210,6 @@
    "url": "https://audioboom.com/posts/8981813",
    "summary": "James and guest host Mark McKinnon welcome social media pioneer and founding editor of Wonkette, Ana Marie Cox, to discuss keeping Texas blue going into the general, fixing healthcare and the prospects for Medicare for All after El-Sayed floated calling it TrumpCare to win over the president, and jo",
    "relevant": false
-  },
-  {
-   "date": "2026-11-26",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "Focaldata",
-   "lean": "unrated",
-   "title": "US midterm elections 2026: Our final call",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqUm1pLWMyNnZTR09WRkVMWFgwbGZubmJ2SEJWWk1nNlZ2WGZ0NktaY2JJMmFrZ0N6cnRMTHhCaWVPb2dRa1dweG1ZRHJVOUJkY3RWUXlXeGZxTS1OS2xhR3BNcjduNnJuR0xqRFQ4YWpweXhkMHg5LWE0TmN6NA?oc=5",
-   "summary": "",
-   "relevant": true,
-   "via": "Google News"
-  },
-  {
-   "date": "2026-11-26",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "The Economist",
-   "lean": "unrated",
-   "title": "US midterms 2026: live results",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5",
-   "summary": "",
-   "relevant": true,
-   "via": "Google News"
-  },
-  {
-   "date": "2026-11-25",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "Wall Street Journal Politics",
-   "lean": "center-right",
-   "title": "Health Secretary Robert F. Kennedy Jr.’s push to overhaul American food is getting a boost in the Stephen Miller era with a proposed definition for ultraprocessed foods",
-   "url": "https://www.wsj.com/politics/policy/coming-soon-rfk-jr-s-long-delayed-ultraprocessed-food-definition-49c3aabc?mod=rss_socialpoliticsfeed",
-   "summary": "The measure stalled before the midterm elections, but has found an ally in President Trump’s new chief of staff.",
-   "relevant": true
-  },
-  {
-   "date": "2026-11-25",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "Wall Street Journal Politics",
-   "lean": "center-right",
-   "title": "There was no evidence a Chinese tech executive who had an affair with Jensen Huang was directed by Chinese intelligence to spy on the Nvidia CEO, U.S. officials told congressional staffers",
-   "url": "https://www.wsj.com/politics/national-security/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-00228bb7?mod=rss_socialpoliticsfeed",
-   "summary": "The classified discussion happened just one day after the Trump administration helped reinstall Jensen Huang as Nvidia CEO.",
-   "relevant": true
-  },
-  {
-   "date": "2026-11-25",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "punditry",
-   "source": "The Dispatch",
-   "lean": "center-right",
-   "title": "Vance to GOP: Don’t Get Any Ideas About Amnesty",
-   "url": "https://thedispatch.com/newsletter/next-right/vance-kevin-stitt-immigration-amnesty/",
-   "summary": "An online exchange between the vice president and Oklahoma’s governor shows how Vance is trying to police his own side.",
-   "relevant": true
-  },
-  {
-   "date": "2026-11-25",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "The Nevada Independent",
-   "lean": "center",
-   "title": "Nevada Senate Dems back longtime legislator Shea Backus for vacant state Senate seat",
-   "url": "https://thenevadaindependent.com/article/nevada-senate-dems-back-longtime-legislator-shea-backus-for-vacant-state-senate-seat/",
-   "summary": "If appointed, Backus would be the first Native American to serve in the Nevada state Senate.",
-   "relevant": true
   },
   {
    "date": "2026-11-25",
@@ -19390,16 +19359,16 @@
   "failed_sources": []
  },
  "brief": {
-  "date": "2026-11-28",
-  "title": "Election update: Saturday, November 28 (morning)",
+  "date": "2026-11-29",
+  "title": "Election update: Sunday, November 29 (morning)",
   "edition": "am",
-  "slug": "2026-11-28",
-  "markdown": "# Election update: Saturday, November 28 (morning)\n\n## Bottom line\nNo race was called overnight. The House stands at 432 of 435 races called: D 259, R 173, with 218 needed for a majority ([House table](https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections)). Three races remain: MN-01, in a hand recount, and the Louisiana runoffs on Dec. 12. Every Senate race is called: D 56, R 44, counting seats not up ([Senate table](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections)). Governorships are final at D 30, R 20 of 50, counting the 14 states with no race this year, with six flips, all to Democrats ([governor table](https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections)).\n\n## Called since the last update\n- None.\n\n## Still uncalled\n- **HOU-MN-01** (Lean R): the state certified Jake Johnson (D) ahead of Rep. Brad Finstad (R) by 324 votes; Finstad requested a hand recount, and AP has not called the race. No new reporting on it today ([MPR News](https://www.mprnews.org/story/2026/11/19/brad-finstad-requests-recount-in-1st-congressional-district-after-loss-to-jake-johnson)).\n- **HOU-LA-05** (unrated): runoff Dec. 12 between two state representatives, Pat Moore (D) and Gabe Firment (R), for the seat Julia Letlow is leaving, NOLA.com reports ([NOLA.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdW5HNkdlSUlsTWhCSkhPRTFRRFl1OEcxTFlZS093S2RoQUpiZzZQOS15RDViUWVaR2FKMG9oVVFOQWJBNmZldWFMXzhNdF9idlRXT1BpRDRLY0psUm9NTUNzbDMzVE1Kd3V3ckxRRnZvbWg2eWc5U0hhM0FDRk11LUt2c21iVHJwT0JkVTljRjZGU3UxVS1fa0xlSjh4VkpCMjhidzdtY0dsWDZUNVFlQkRtdG1fQWIzZTVNcHFhNWxIdS16aHE0VFJrNldlZ1lWUVBBTi1aeXpHUdIB3wFBVV95cUxOdGc1QUJTVVNqcFQwb2pMTmxZMWJKbkxSSF82VHJ0ei1kQ2s5NjF3SVlOM3Z0WDlHTXVHOGgyYUI0TFV6VmNHQUR2UTNfbk82c0tQRlBpZEVBWlF3VUtJR1ltMGFwX1loSnFUdDJHNWgtOC1Tb1VqdGFmWEo2RGYwUTdsMHFKR05YVDVIVHBieHpYTTVlaElfX2NFdHhRcG1TZjJpdlpLbEs4YUNqNkpBTjAzVTA4RUw5amU1SWxranlBelBVVGstU2pzQUpDM3BlSnF1TVJPQVhScC1ibHVZ?oc=5)).\n- **HOU-LA-06** (unrated): runoff Dec. 12 between Chauna Banks (D) and Blake Miguez (R) ([WAFB](https://www.wafb.com/2026/11/04/chauna-banks-blake-miguez-advance-runoff-louisianas-6th-congressional-district/)).\n\n## Recounts and certification\n- **Texas:** a Collin County state House race came down to seven votes, The Dallas Morning News reports ([Dallas News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMWRfSmZxUm9Dd0FJSy1XSEF4Q2drbC04SjBJNTYtbnJlTXNhSW9zbUtnelhkNWNLNXdEcnMwTlVSNUsyaTZ3MGRDN3g2N2pHdjhRMUI1STNRWHdhcUVxOTNvQTlfdzU1ZFUyam1tY2pUT2xUd01yYm5hRUNEeWdaSW45TnV1dlJYTVlQV1Z6cXJDbGRzNlRyWmVXZC1Kand1?oc=5)).\n- **Alaska:** the state report is unchanged since Nov. 23, 10:54 a.m. Alaska time, with Peltola at 50.14% of first-choice votes ([state report](https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf)).\n\n## Legal and federal action\n- **White House:** President Trump said he is prepared to use \"tremendous power\" if Democrats control Congress, ABC7 reports ([ABC7](https://news.google.com/rss/articles/CBMimAdBVV95cUxOcmZ2Slh1SkRJaE1yM3lYMmpmTmRBY196bU16TE1GOGNYSmFEZHp0dW4tbXFnYWhTNWR2eXdWZnk4TV96OFMzOTJ0T3VWUmhRV0pCQmJhOFBSRWVDWTI3a3F0cm5DT3BWTTR4QnR2ckU1UGhuTTJ4Q0RpdUY2eFE4aFVrSVNmRkg4N19mcGN6b2FFRm5CRlRfT3hIakNVbHZoUFBxdFBCM3dpMzBXTFRaVXgwREVkVUIybnptLVRrMkVwLXZGRDRrNzVGRHB5ZWlITktQNzVrRFJMdDVkREp3ZHU5NkRSUGd0eC0wLS0zU0FkMkFlM0dSSk1lR3JtbmFtMFpmMW5YZlI4VUo3SUVvSl9ZVkVBbGhLQnEwUU5Tc01HbmhxVTFlX0xOd0xlQnc3UlZNOUJhVWVUSGh6UEs4bHNPZ01PdW9TZDdvWHpVX3dRZWpZdEJER0JWNnhFQjEzVVJPLWU3QURYeERsSEFwb3ZUZmpkaTQtS2N4aGwybGFWdENucjdIdFQ2X0N2WkZDbmNxYndtSEFkMTNETTZQdkkzYTV6WXBReEFjbE9pVDZqcHg0YWo4eDRxelR1emtBdy03MGtDUVFzRmhXQmZPY2ZCRS1CcFVWa2stU0xBbnZ2S1pXVzNjdmhjMDYxVGxMZGJKOERaenZZY19MTDM2YTIyanlVaU1sbXNQZlBWMERRS2NBYzVldUl4Y3RmMU85MjBnVGpGa0lDQ0lNTHNIZG5xaEJHbDNGZmRiLWdSaHpMOE1rX1pSUDRzT0JfS2NBMkx3NWtIWGZsZmtRTEdpeW1xZE1mUk42V1VHNHlrbXM4MEpieXRGUWh4M2xkWjhicTctdS12RWFOdTJ1TkoycmdabUo1VFRvbGVidFZCWkszZGlrdzVZQjRhRTV6Szk0V0lTdjM2c0JmazhOVTZLTjNDYnZUTVotRDFKelg1Z3QtSHFBLTNWbkROOE9XaExBaXRIRnA4UDVyc3pVR3VJb3BfMk1PZnJneDNnRXA1U1c0azRncmNtcWs0UEU4ZVJzYV9Obk5raElsajdZZWFvUmNGa3NuaU16aE4tMEFCNWJ3ZVN6WTVHa0dFeUE4bmc1dFpaOGF3LXB2eUFzV2JRal9HMml3cmhtdHNWYU9sMWx0ZFlfMEdrSGx3S2lZUmJfOUhlSXl1NGpnc1ZKT0NDSU9LZU50NDRvbWt3bk5OVXptaWl5UGFGbA?oc=5)).\n- **Pennsylvania:** Stenstrom v. Schmidt, a voting-rights suit filed Nov. 23 in federal court in the Eastern District of Pennsylvania, had its summons returned served on Nov. 27 ([CourtListener](https://www.courtlistener.com/docket/75167735/stenstrom-v-schmidt/)). The tracker has not read the complaint.\n- **Louisiana:** plaintiffs filed an amended complaint on Nov. 27 in Singleton v. Jefferson Parish Board of Election Supervisors, in federal court in the Eastern District of Louisiana ([CourtListener](https://www.courtlistener.com/docket/73424411/35/singleton-v-jefferson-parish-board-of-election-supervisors/)). CourtListener shows filings in 21 election-related federal dockets since Nov. 25.\n\n## What voters said\n- **Turnout and swing:** a Niskanen Center analysis examines turnout and the idea of a uniform partisan swing in the midterms ([Niskanen Center](https://news.google.com/rss/articles/CBMiekFVX3lxTE5tTU9FbHdHMjlrUWtfMXJoa1o5WGdxVnJaaUVFS3VYX2M4SEhuYThkTlZSenVITTktUFdIaTkxWlczc0ctdlZqay10YjRIZ0FaMFJtMkM5X0Q3WTI0MmVOSFFPSUl0RF9jZnJibzRjWHl2RzVQR1Vya3dn?oc=5)). No new exit-poll release or voter-file read from Ralston or Bitzer is in today's leads.\n\n## Coverage note\n- **Parser:** the House (435 rows) and Senate (35) tables parsed, and the health check is clean. Counts follow AP; MN-01 stays on the not-yet-called-by-AP list.\n- **News:** all queries returned; another light holiday news day.\n- **Court records:** CourtListener used (3 requests; 21 election dockets, 1 opinion).\n\nhttps://jakeworcester-byte.github.io/political-tracker/#results",
-  "published_at": "2026-11-28T11:13:31.761505+00:00",
+  "slug": "2026-11-29",
+  "markdown": "# Election update: Sunday, November 29 (morning)\n\n## Bottom line\nNo race was called overnight. The House stands at 432 of 435 races called: D 259, R 173, with 218 needed for a majority ([House table](https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections)). Three races remain: MN-01, in a hand recount, and the Louisiana runoffs on Dec. 12. Every Senate race is called: D 56, R 44, counting seats not up ([Senate table](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections)). Governorships are final at D 30, R 20 of 50, counting the 14 states with no race this year, with six flips, all to Democrats ([governor table](https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections)).\n\n## Called since the last update\n- None.\n\n## Still uncalled\n- **HOU-MN-01** (Lean R): the state certified Jake Johnson (D) ahead of Rep. Brad Finstad (R) by 324 votes; Finstad requested a hand recount, and AP has not called the race. No new reporting on it today ([MPR News](https://www.mprnews.org/story/2026/11/19/brad-finstad-requests-recount-in-1st-congressional-district-after-loss-to-jake-johnson)).\n- **HOU-LA-05** (unrated): runoff Dec. 12 between state Reps. Pat Moore (D) and Gabe Firment (R), NOLA.com reports ([NOLA.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdW5HNkdlSUlsTWhCSkhPRTFRRFl1OEcxTFlZS093S2RoQUpiZzZQOS15RDViUWVaR2FKMG9oVVFOQWJBNmZldWFMXzhNdF9idlRXT1BpRDRLY0psUm9NTUNzbDMzVE1Kd3V3ckxRRnZvbWg2eWc5U0hhM0FDRk11LUt2c21iVHJwT0JkVTljRjZGU3UxVS1fa0xlSjh4VkpCMjhidzdtY0dsWDZUNVFlQkRtdG1fQWIzZTVNcHFhNWxIdS16aHE0VFJrNldlZ1lWUVBBTi1aeXpHUdIB3wFBVV95cUxOdGc1QUJTVVNqcFQwb2pMTmxZMWJKbkxSSF82VHJ0ei1kQ2s5NjF3SVlOM3Z0WDlHTXVHOGgyYUI0TFV6VmNHQUR2UTNfbk82c0tQRlBpZEVBWlF3VUtJR1ltMGFwX1loSnFUdDJHNWgtOC1Tb1VqdGFmWEo2RGYwUTdsMHFKR05YVDVIVHBieHpYTTVlaElfX2NFdHhRcG1TZjJpdlpLbEs4YUNqNkpBTjAzVTA4RUw5amU1SWxranlBelBVVGstU2pzQUpDM3BlSnF1TVJPQVhScC1ibHVZ?oc=5)).\n- **HOU-LA-06** (unrated): runoff Dec. 12 between Chauna Banks (D) and Blake Miguez (R) ([WAFB](https://www.wafb.com/2026/11/04/chauna-banks-blake-miguez-advance-runoff-louisianas-6th-congressional-district/)).\n\n## Recounts and certification\n- **Colorado:** Secretary of State Jena Griswold certified the statewide 2026 general election results, Yellow Scene Magazine reports ([Yellow Scene](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbXdpTUVpUTdFNmpjdlhyUmhvdUh6ZF9GME1zT1Nsb0NrZjFCUDJPN0dFQzdEc0x3dk95ak1iSXJaNWNsNjQ0OTBtdk5ldFZLRVZjZ1RYTW50TTVaOUtLNFdQTTk2aElLRzIzbUNsVUF1d09VQWViRjBHczV6YmxYSjI0cnFiOG4ySXpOME1FUXR1UWFEdUtkeG9yMDZhWEtZNG5YeUNYaGhpYW9CRGxLMGpUdElUaFkyYXVj?oc=5)).\n- **Florida:** a Palm Beach County election audit found no discrepancies in the 2026 results, BocaNewsNow reports ([BocaNewsNow](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaTZHcUg1NzFJSHE0SS1sX0FrT0JmZ0FqSmdpcXBMcEl2RHNOVml3aWtzU3JSOUpNTmdiaFUyaUxucFFlTlRLaE1fM3pBODhqdzltVU1KN1hpWDFWRWd0bVcyaTl1azdVWlFPUWY4MHlka0Uyb3c2MjhvUFlyV1dSS05QbzJyOGxKdmtGZ1diQWdUODIyR0poSm1ydEJKWGpYSTdRX2w3YjA3YWM?oc=5)).\n- **Mississippi:** ABC News explains how a recount could work in the Senate race, decided by under one point, in a state with no automatic recount law ([ABC News](https://news.google.com/rss/articles/CBMinwFBVV95cUxONm9GcGFKS0JYYTgxdG1iS3h5OUtSbnpQbkltZlhVT0xya2xxQ21WVFpwYWxFMzBBSTVDRG9jWElpSEhVbnpldjg0MDJNd0N6dkM4NmFqZUxvUlhSc0FyMXVibTZqYTd1LTlVNllpbUx3ajBfUkRtUGtpNVZJS1lnR3hISWRjOVBHZUlQRHFNWnFIOGpJamE1ZTVrQmNjOGvSAaQBQVVfeXFMTWZwSzdJMWFjRDYteGpTZ2lRYjl6YUU5YXA2emZoTUdiSDduTkRiZUZJdHN3Z0NPY1IzNlM2MXZVaU1wTnRHMlhfTnlPMFJIcUthY0d1VV9wME9qLTRfczhTLWlYWnZSd2Nhc1NlRWpKMXc3Rk1SSWJsazlMSzhBcW1KSy1UaUJldjRMa3NjTGJvZkNrMHU4YTFEQzNQMVVuallxVHE?oc=5)). The Senate table marks the race called for Scott Colom (D).\n- **Alaska:** the state report is unchanged since Nov. 23, 10:54 a.m. Alaska time, with Peltola at 50.14% of first-choice votes ([state report](https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf)).\n\n## Legal and federal action\n- **None reported** in today's news leads. CourtListener shows filings in 3 election-related federal dockets since Nov. 26, all reported earlier, including the Nov. 27 amended complaint in Singleton v. Jefferson Parish Board of Election Supervisors ([CourtListener](https://www.courtlistener.com/docket/73424411/35/singleton-v-jefferson-parish-board-of-election-supervisors/)).\n\n## What voters said\n- **Demographics:** The Times of Israel looks at what the demographics say about the midterm results ([Times of Israel](https://news.google.com/rss/articles/CBMikwFBVV95cUxQb21jVHBZeF8yZDBJMG5zSEMxdTRycXdUQms4Y3NJOGV0YU05R3E0SGZSemxYdEQ2NlNZdFZxb1N4M3E4dGFUVnN6RlR4cUtlc0N1TE85SV8zajdaS3o4c3RpTldtTUpRVkp6Ymp5MHR2WVkwbHRBdi1wa3BkdF9ZUkdQVzNkaldpb1ZlbWUza2FYOXM?oc=5)). No new exit-poll release or voter-file read from Ralston or Bitzer is in today's leads.\n\n## Coverage note\n- **Parser:** the House (435 rows) and Senate (35) tables parsed, and the health check is clean. Counts follow AP; MN-01 stays on the not-yet-called-by-AP list.\n- **News:** all queries returned; a light holiday-weekend news day.\n- **Court records:** CourtListener used (3 requests; 3 election dockets, no new opinions).\n\nhttps://jakeworcester-byte.github.io/political-tracker/#results",
+  "published_at": "2026-11-29T11:11:55.257393+00:00",
   "checks": []
  },
  "_previous_snapshot": {
-  "run_date": "2026-11-27",
+  "run_date": "2026-11-28",
   "national": {
    "generic_ballot": {
     "average_margin": -8.6,
@@ -19421,7 +19390,7 @@
     ],
     "source": "aggregates",
     "latest_poll_date": "2026-11-02",
-    "days_since_latest_poll": 25,
+    "days_since_latest_poll": 26,
     "polls_stale": true,
     "aggregates": [
      {
@@ -19465,10 +19434,10 @@
     "aggregates_updated": "2026-11-03"
    },
    "approval": {
-    "approve": 34.5,
-    "disapprove": 62.6,
-    "net": -28.1,
-    "n_polls": 14,
+    "approve": 35.0,
+    "disapprove": 62.0,
+    "net": -27.0,
+    "n_polls": 12,
     "polls": [
      {
       "pollster": "YouGov",
@@ -30160,9 +30129,9 @@
      }
     },
     "poll": {
-     "average_margin": -7.0,
-     "average_label": "D+7.0",
-     "n_polls": 3,
+     "average_margin": -8.0,
+     "average_label": "D+8.0",
+     "n_polls": 2,
      "window_days": 21,
      "latest": {
       "pollster": "Bedrock Polling",
