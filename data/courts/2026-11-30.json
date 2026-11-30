@@ -1,0 +1,83 @@
+{
+ "date": "2026-11-30",
+ "since": "2026-11-27",
+ "token_env": "COURTLISTENER_TOKEN",
+ "requests": 3,
+ "status": "ok",
+ "errors": [],
+ "dockets": [
+  {
+   "query": "suitNature:\"Civil Rights: Voting\"",
+   "count": 2,
+   "page2": false,
+   "items": [
+    {
+     "case": "Singleton v. Jefferson Parish Board of Election Supervisors",
+     "court": "District Court, E.D. Louisiana",
+     "docket_number": "2:26-cv-01168",
+     "date_filed": "2026-06-01",
+     "suit_nature": "Civil Rights: Voting",
+     "url": "https://www.courtlistener.com/docket/73424411/singleton-v-jefferson-parish-board-of-election-supervisors/",
+     "entries": [
+      {
+       "date": "2026-11-27",
+       "entry_number": 35,
+       "description": "Amended Complaint",
+       "url": "https://www.courtlistener.com/docket/73424411/35/singleton-v-jefferson-parish-board-of-election-supervisors/"
+      }
+     ],
+     "more_docs": false
+    },
+    {
+     "case": "LIU v. Secretary of the U.S. Department of Commerce",
+     "court": "District Court, S.D. New York",
+     "docket_number": "1:26-cv-02496",
+     "date_filed": "2026-03-26",
+     "suit_nature": "Civil Rights: Voting",
+     "url": "https://www.courtlistener.com/docket/73055684/liu-v-secretary-of-the-us-department-of-commerce/",
+     "entries": [
+      {
+       "date": "2026-11-27",
+       "entry_number": 35,
+       "description": "Extension of Time",
+       "url": "https://www.courtlistener.com/docket/73055684/35/liu-v-secretary-of-the-us-department-of-commerce/"
+      }
+     ],
+     "more_docs": false
+    }
+   ]
+  },
+  {
+   "query": "caseName:(election OR elections OR ballot OR ballots OR voter OR voters OR voting OR canvass OR canvassers OR \"board of elections\" OR \"election commission\")",
+   "count": 2,
+   "page2": false,
+   "items": [
+    {
+     "case": "Singleton v. Jefferson Parish Board of Election Supervisors",
+     "court": "District Court, E.D. Louisiana",
+     "docket_number": "2:26-cv-01168",
+     "date_filed": "2026-06-01",
+     "suit_nature": "Civil Rights: Voting",
+     "url": "https://www.courtlistener.com/docket/73424411/singleton-v-jefferson-parish-board-of-election-supervisors/",
+     "entries": [
+      {
+       "date": "2026-11-27",
+       "entry_number": 35,
+       "description": "Amended Complaint",
+       "url": "https://www.courtlistener.com/docket/73424411/35/singleton-v-jefferson-parish-board-of-election-supervisors/"
+      }
+     ],
+     "more_docs": false
+    }
+   ]
+  }
+ ],
+ "opinions": [
+  {
+   "query": "caseName:(election OR elections OR ballot OR ballots OR voter OR voters OR voting OR canvass OR canvassers OR \"board of elections\")",
+   "count": 0,
+   "page2": false,
+   "items": []
+  }
+ ]
+}

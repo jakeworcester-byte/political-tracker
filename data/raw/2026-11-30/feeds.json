@@ -1,0 +1,624 @@
+{
+ "fetched_at": "2026-11-30T11:08:45.930562+00:00",
+ "feeds": [
+  {
+   "id": "nyt_politics",
+   "name": "New York Times Politics",
+   "lean": "center-left",
+   "kind": "reporting",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+   "channel_title": "NYT > U.S. > Politics",
+   "items": [
+    {
+     "title": "Challenge to Trump\u2019s R.N.C. Pick Tests His Hold on the G.O.P.",
+     "link": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+     "published": "2026-11-30T10:04:20+00:00",
+     "summary": "The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Republicans Split Over Trump\u2019s MAGA Movement After Midterm Wipeout",
+     "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+     "published": "2026-11-29T17:09:20+00:00",
+     "summary": "A fight is escalating over the direction of the political movement that President Trump started.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Planning Board to Hold Last-Minute Meeting to Consider Trump\u2019s D.C. Construction",
+     "link": "https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html",
+     "published": "2026-11-28T02:33:52+00:00",
+     "summary": "President Trump will lose control over the National Capital Planning Commission after Democrats take control of Congress in January. It could give final approval to some of his prized projects.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them",
+     "link": "https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html",
+     "published": "2026-11-28T02:46:34+00:00",
+     "summary": "Decisions on voting rights, immigration and corruption generated a backlash that helped spur turnout that drove the Democratic sweep of Congress.",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 20
+  },
+  {
+   "id": "wsj_politics",
+   "name": "Wall Street Journal Politics",
+   "lean": "center-right",
+   "kind": "reporting",
+   "url": "https://feeds.content.dowjones.io/public/rss/socialpoliticsfeed",
+   "channel_title": "WSJ.com: Politics",
+   "items": [
+    {
+     "title": "President Trump\u2019s immigration crackdown is sending shock waves through the business community",
+     "link": "https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8?mod=rss_socialpoliticsfeed",
+     "published": "2026-11-29T02:00:00+00:00",
+     "summary": "The White House\u2019s efforts to curb work visas and other forms of legal immigration have sent shock waves through the business community.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Millennial lawmakers are flooding Congress, and they want to let everyone know about it",
+     "link": "https://www.wsj.com/politics/millennial-lawmakers-wield-social-media-to-peel-back-the-curtain-on-congress-ddc4d265?mod=rss_socialpoliticsfeed",
+     "published": "2026-11-27T18:24:00+00:00",
+     "summary": "Many Democratic freshmen are embracing a kind of mini-influencer approach, providing social-media followers a behind-the-scenes look at Capitol Hill.",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 21
+  },
+  {
+   "id": "npr_politics",
+   "name": "NPR Politics",
+   "lean": "center-left",
+   "kind": "reporting",
+   "url": "https://feeds.npr.org/1014/rss.xml",
+   "channel_title": "NPR Topics: Politics",
+   "items": [
+    {
+     "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+     "published": "2026-11-29T13:06:18+00:00",
+     "summary": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "5 ways states could expand voting access after Democrats' election gains",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+     "published": "2026-11-29T10:00:00+00:00",
+     "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Spaniards vote in contentious election that could see far-right gains",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+     "published": "2026-11-29T09:38:16+00:00",
+     "summary": "Embattled left-wing Prime Minister Pedro S\u00e1nchez is fighting for his political survival.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
+     "link": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
+     "published": "2026-11-28T12:39:24+00:00",
+     "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "With Abbott out, what does the future look like for data centers in Texas?",
+     "link": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas",
+     "published": "2026-11-27T22:20:33+00:00",
+     "summary": "Texas has been one of the most welcoming states for data centers, but that might change with a new governor coming in.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "AI-generated political ads didn't sway voters but they're probably not going anywhere",
+     "link": "https://www.npr.org/2026/11/25/nx-s1-6045833/ai-political-ads-deepfake-voters-data-campaigns",
+     "published": "2026-11-27T21:58:19+00:00",
+     "summary": "Republican strategists said campaigns are still learning how to use AI in political ads and there's a lot they have yet to experiment with after bruising loses up and down the ballot in the midterms.",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 10
+  },
+  {
+   "id": "national_review",
+   "name": "National Review",
+   "lean": "right",
+   "kind": "punditry",
+   "url": "https://www.nationalreview.com/feed/",
+   "channel_title": "National Review",
+   "items": [
+    {
+     "title": "Governor Casey\u2019s Abortion Warning That Democrats Ignored",
+     "link": "https://www.nationalreview.com/article/governor-casey-s-abortion-warning-that-democrats-ignored",
+     "published": "2026-11-30T11:00:00+00:00",
+     "summary": "The Pennsylvania governor was prophetic about the extremist road his party would take on abortion.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Britain\u2019s Abortion Warning for America",
+     "link": "https://www.nationalreview.com/article/britain-s-abortion-warning-for-america",
+     "published": "2026-11-29T11:00:00+00:00",
+     "summary": "With Democrats taking control of Congress, a U.K.-style embrace of pro-abortion policies could be on the way.",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 20
+  },
+  {
+   "id": "the_dispatch",
+   "name": "The Dispatch",
+   "lean": "center-right",
+   "kind": "punditry",
+   "url": "https://thedispatch.com/feed/",
+   "channel_title": "The Dispatch",
+   "items": [
+    {
+     "title": "Younger Democrats Are Poised to Shake Up the Senate",
+     "link": "https://thedispatch.com/article/senate-democrats-freshmen-moderates/",
+     "published": "2026-11-30T06:01:00+00:00",
+     "summary": "A historically large freshman class could remake the upper chamber regardless of who\u2019s elected majority leader.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Congress Is Weak by Choice. Can It Change?",
+     "link": "https://thedispatch.com/article/congress-weak-choice-executive/",
+     "published": "2026-11-30T06:00:00+00:00",
+     "summary": "The legislative branch is at its best when it\u2019s legislating.",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 10
+  },
+  {
+   "id": "silver_bulletin",
+   "name": "Silver Bulletin",
+   "lean": "center",
+   "kind": "punditry",
+   "url": "https://www.natesilver.net/feed",
+   "channel_title": "Silver Bulletin",
+   "items": [
+    {
+     "title": "How popular is the Iran War?",
+     "link": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
+     "published": "2026-11-29T19:00:00+00:00",
+     "summary": "Silver Bulletin approval ratings for the ongoing conflict.",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 20
+  },
+  {
+   "id": "nevada_independent",
+   "name": "The Nevada Independent",
+   "lean": "center",
+   "kind": "reporting",
+   "url": "https://thenevadaindependent.com/feed",
+   "channel_title": "The Nevada Independent",
+   "items": [
+    {
+     "title": "Clark County plans school closures, mergers as enrollment continues dropping",
+     "link": "https://thenevadaindependent.com/article/clark-county-plans-school-closures-mergers-as-enrollment-continues-dropping/",
+     "published": "2026-11-30T10:00:00+00:00",
+     "summary": "Enrollment in the state's largest school district has declined by 50,000 students over the past 10 years, and is forecasted to decline by another 45,000 over the next five years.",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Did ad spending make a difference in Nevada's 2026 midterms? Here's what the numbers show",
+     "link": "https://thenevadaindependent.com/article/did-ad-spending-make-a-difference-in-nevadas-2026-midterms-heres-what-the-numbers-show/",
+     "published": "2026-11-28T10:00:00+00:00",
+     "summary": "Despite historic wins, ad spending decreased in Nevada this cycle across nearly all statewide races.",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 100
+  },
+  {
+   "id": "ralston_reports",
+   "name": "Ralston Reports (Jon Ralston)",
+   "lean": "center",
+   "kind": "punditry",
+   "url": "https://jonralston.substack.com/feed",
+   "channel_title": "Ralston Reports",
+   "items": [],
+   "total_items": 20
+  },
+  {
+   "id": "nc_politics_center",
+   "name": "Center for NC Politics (Michael Bitzer)",
+   "lean": "center",
+   "kind": "punditry",
+   "url": "https://ncpoliticscenter.substack.com/feed",
+   "channel_title": "Center for NC Politics",
+   "items": [],
+   "total_items": 20
+  },
+  {
+   "id": "split_ticket",
+   "name": "Split Ticket",
+   "lean": "center",
+   "kind": "punditry",
+   "url": "https://split-ticket.org/feed/",
+   "channel_title": "Split Ticket",
+   "items": [],
+   "total_items": 317
+  },
+  {
+   "id": "pod_save_america",
+   "name": "Pod Save America",
+   "lean": "left",
+   "kind": "podcast",
+   "url": "https://audioboom.com/channels/5166624.rss",
+   "channel_title": "Pod Save America",
+   "items": [
+    {
+     "title": "How Democracy Can Save Itself from Runaway AI",
+     "link": "https://audioboom.com/posts/8981395",
+     "published": "2026-11-28T09:55:00+00:00",
+     "summary": "Lovett sits down with Max Tegmark, a leading expert and thinker on AI and the human response to it, to talk about the latest wave of evidence that the frontier labs aren\u2019t taking safety seriously enough, the urgent need for congressional action, pushing back on the tech oligarchy, and the need for humility in the development of powerful technologies. Then they discuss the nature of consciousness itself \u2014 and what it means for the next big steps in machine learning. Hate listening to ads? Become a Friends of the Pod subscriber for ad-free episodes of Pod Save America, Pod Save the World, Lovett",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Nvidia Vidi Vici",
+     "link": "https://audioboom.com/posts/8980845",
+     "published": "2026-11-24T10:55:00+00:00",
+     "summary": "Trump pressures Nvidia\u2019s Board to reinstate former CEO Jensen Huang. Jon, Lovett, and Tommy react to the news of Huang\u2019s return, Trump\u2019s brazen market manipulation, and Congress\u2019s response. They also discuss the DNC\u2019s newly-released 2028 primary debate calendar and candidate pledge, which is designed to mitigate dark money spending, but might be effectively meaningless, as well as the medicare-for-all debate, and Trump\u2019s latest crypto meme coin dinner. Then, Tommy is joined by Chris McGuire, an expert on China and emerging technology in the Biden administration, now at the Council on Foreign R",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 1200
+  },
+  {
+   "id": "ezra_klein",
+   "name": "The Ezra Klein Show",
+   "lean": "center-left",
+   "kind": "podcast",
+   "url": "https://feeds.simplecast.com/kEKXbjuJ",
+   "channel_title": "The Ezra Klein Show",
+   "items": [
+    {
+     "title": "The \u2018Everywhere, All at Once\u2019 Cybersecurity Crisis",
+     "link": "https://www.nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html",
+     "published": "2026-11-24T10:00:00+00:00",
+     "summary": "It's been called a lot of names: \u201cblack October,\u201d \u201cbugmageddon,\u201d \u201cthe patchpocalypse,\u201d \u201ca new dark age,\u201d \u201csoftware Beirut.\u201d Artificial intelligence has thrown us into a new era of digital insecurity, exposing bugs in the foundations of our digital infrastructure, supercharging the capabilities of hackers, and sending companies and governments scrambling in response. The recent outages at the Federal Aviation Administration, Microsoft Outlook, Apple iCloud and Chase bank branches all appear to be part of a frantic effort to upgrade systems in the face of this new reality. The cybersecurity expe",
+     "source_title": "",
+     "relevant": false
+    }
+   ],
+   "total_items": 5
+  },
+  {
+   "id": "the_daily",
+   "name": "The Daily (NYT)",
+   "lean": "center-left",
+   "kind": "podcast",
+   "url": "https://feeds.simplecast.com/Sl5CSM3S",
+   "channel_title": "The Daily",
+   "items": [
+    {
+     "title": "Why A.I. Is Pitting Schools Against Google",
+     "link": "https://www.nytimes.com/the-daily",
+     "published": "2026-11-30T10:45:00+00:00",
+     "summary": "As the public grows increasingly concerned with artificial intelligence, a question has emerged in schools: Who has the power to decide what happens in the classroom, teachers or big tech? Natasha Singer, a correspondent for The New York Times who reports on technology and the tech industry\u2019s influence in schools, explains how Google came to be so integrated into American public schools and what\u2019s at stake in the latest conflict between big tech and public education. Guest: Natasha Singer , a correspondent who reports on technology and the tech industry\u2019s influence on schools for The New York ",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "\u2018Modern Love\u2019: Isabel Allende and Her Mother Told Each Other (Almost) Everything",
+     "link": "https://www.nytimes.com/the-daily",
+     "published": "2026-11-29T11:00:00+00:00",
+     "summary": "Today, we\u2019re bringing you an episode from our colleagues over at \u201cModern Love.\u201d As the author Isabel Allende tells the host of \u201cModern Love,\u201d Anna Martin, she began writing daily letters to her mother when she was a teenager. Over the next several decades, they exchanged over 24,000 of them. Allende credits their letter writing with removing the need for small talk and creating a deep bond between them. Knowing that she had to write to her mother every day pushed her to pay attention to her life in a way that, she said, was central to her becoming a writer. Letters have been a throughline in h",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "Pedro Pascal\u2019s Life Began With a Rupture. He\u2019s Still Coming to Terms With It.",
+     "link": "https://www.nytimes.com/the-daily",
+     "published": "2026-11-28T10:00:00+00:00",
+     "summary": "At 51, the actor and \u201cBehemoth!\u201d star is navigating his past and embracing his present. Thoughts? Email us at theinterview@nytimes.com Watch our show on YouTube: youtube.com/@TheInterviewPodcast For transcripts and more, visit: nytimes.com/theinterview For more information on today\u2019s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here https://www.nytimes.com/activate-access/audio?source=podcat",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "From Wirecutter: Don\u2019t let Inflated Prices Ruin your Black Friday",
+     "link": "https://www.nytimes.com/the-daily",
+     "published": "2026-11-27T11:00:00+00:00",
+     "summary": "Black Friday and Cyber Week deals aren\u2019t what they used to be. As inflation continues to drive up prices, today\u2019s \u201csale\u201d price often matches what an item cost at full price just a year or two ago. In this episode of The Wirecutter Show, Wirecutter\u2019s deals editor Nathan Burrow shares strategies for clawing back savings on your holiday purchases. He explains why it\u2019s worth using price history trackers to verify actual savings, smart ways to layer passive store credit card perks, and why buying certified refurbished gear is a smart way to stretch your dollar further. Plus, he warns shoppers about",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "Don\u2019t Let Go: My Balloon Training for the Macy\u2019s Thanksgiving Day Parade",
+     "link": "https://www.nytimes.com/the-daily",
+     "published": "2026-11-26T11:00:00+00:00",
+     "summary": "On Saturday morning, a few days later than normal because of atrocious weather in New York City, the 100th Macy\u2019s Thanksgiving Day Parade will march its way down Central Park West and into the living rooms of tens of millions of Americans. Whether you watch it not, whether you love it or not, it\u2019s there, as a kind of communal hearth around which much of the country briefly gathers. It\u2019s nostalgic, kooky, earnest \u2014 a uniquely American pageant of pop culture and unapologetic commercialism. Maybe you\u2019ve never really given much thought as to how this annual extravaganza actually comes together. It",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "Democrats\u2019 New Climate Strategy? Deregulation.",
+     "link": "https://www.nytimes.com/the-daily",
+     "published": "2026-11-25T10:45:00+00:00",
+     "summary": "For decades, the Democratic Party has defined itself by defending landmark environmental laws. Now, a group of prominent Senate Democrats has helped pass sweeping legislation that scales back many of those regulations. The bill still faces hurdles in the House. Brad Plumer, who covers environmental policy for The New York Times, explains why these lawmakers are betting that their best path forward is not fighting fossil fuels but cutting bureaucratic red tape. Guest: Brad Plumer , a reporter covering technology and policy efforts to address global warming for The New York Times. Background rea",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Too Big to Fire: Jensen Huang\u2019s Return to Nvidia",
+     "link": "https://www.nytimes.com/the-daily",
+     "published": "2026-11-24T10:45:00+00:00",
+     "summary": "Nvidia has reinstated Jensen Huang as chief executive after a pressure campaign led by President Trump that urged its board to bring him back. Tripp Mickle and Jonathan Swan, who have been covering the turmoil at the chip-making giant Nvidia for The New York Times, explain what Mr. Huang\u2019s return reveals about power and impunity in the age of artificial intelligence. Guest: Tripp Mickle , who reports about Silicon Valley for The New York Times. Jonathan Swan , a White House reporter for The New York Times. Background reading: The campaign by Mr. Trump aimed to assure Nvidia\u2019s board that Mr. Hu",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 76
+  },
+  {
+   "id": "npr_politics_podcast",
+   "name": "The NPR Politics Podcast",
+   "lean": "center-left",
+   "kind": "podcast",
+   "url": "https://feeds.npr.org/510310/podcast.xml",
+   "channel_title": "The NPR Politics Podcast",
+   "items": [
+    {
+     "title": "The economics of podcasting and NPR+",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6049135/the-economics-of-podcasting-and-npr",
+     "published": "2026-11-29T08:00:00+00:00",
+     "summary": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work? Today, we\u2019re sharing a bonus episode from our friends at NPR\u2019s Planet Money . It\u2019s a look under the hood of our subscriptions business: unpacking where the money goes and how our little corner of the podcast economy works. We'll also explain why NPR is winding down its single-show subscriptions, like Politics+ and Planet Money+. You can learn more about NPR+ here . See pcm.adswizz.com for information about our collection and use of personal data for sponso",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "How Democrats could shift AI policy | Machine Gods",
+     "link": "",
+     "published": "2026-11-26T17:00:00+00:00",
+     "summary": "Did a big tech backlash swing the midterms? And how are Democrats going to govern AI? Tech journalists Kevin Roose and Casey Newton tackle those questions in this episode of Machine Gods , the latest podcast from NPR. Twice a week, Kevin and Casey bring you news, analysis, and interviews with the people who are building the AI future. They call it 'the official podcast of the singularity' -- that hypothetical tipping point when AI outpaces our own human intelligence. Whether you believe in that future or not, Kevin and Casey will help you understand the people trying to build it and how their ",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "What to talk about this Thanksgiving (other than politics)",
+     "link": "https://www.npr.org/2026/11/25/nx-s1-6052460/what-to-talk-about-this-thanksgiving-other-than-politics",
+     "published": "2026-11-25T20:00:01+00:00",
+     "summary": "There's a time and a place to debate politics. The Thanksgiving dinner table might not be the best time or place. We discuss how to enjoy your Thanksgiving while avoiding arguments over politics. This episode: White House correspondent Deepa Shivaram, voting correspondent Ashley Lopez, and congressional correspondent Barbara Sprunt. This podcast was produced and edited by Casey Morell and Bria Suggs. Our executive producer is Muthoni Muturi. Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show\u2019s perks include bonus episodes and sponsor-free listening. Le",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Who wants to lead the Democrats?",
+     "link": "https://www.npr.org/2026/11/24/nx-s1-6052204/who-wants-to-lead-the-democrats",
+     "published": "2026-11-24T20:54:26+00:00",
+     "summary": "Sen. Chuck Schumer of New York has been the leader of Senate Democrats since 2017, and is angling to become Senate majority leader for a second time. But, some Democratic senators are calling for change, and backing the candidacy of Sen. Chris Van Hollen of Maryland. We look at why there's discord in the ranks, and why this matters to Democratic voters. This episode: White House correspondent Deepa Shivaram, political reporter Elena Moore, and senior national political correspondent Mara Liasson. This podcast was produced and edited by Casey Morell and Bria Suggs. Our executive producer is Mut",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "At Trump's behest, NVIDIA's CEO gets his job back",
+     "link": "https://www.npr.org/2026/11/23/nx-s1-6050883/at-trumps-behest-nvidias-ceo-gets-his-job-back",
+     "published": "2026-11-23T20:42:45+00:00",
+     "summary": "Huang, who resigned after admitting to an affair with someone suspected of being a spy for China, was reinstated as NVIDIA's CEO with the backing of one powerful figure: Donald Trump. We look at why Huang came back, what Trump's ties to NVIDIA & Huang are, and why national security experts have concerns about how the company has done business. This episode: White House correspondents Deepa Shivaram & Franco Ordo\u00f1ez, and justice department correspondent Ryan Lucas This podcast was produced and edited by Casey Morell and Bria Suggs. Our executive producer is Muthoni Muturi. Support public media ",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 1750
+  },
+  {
+   "id": "gd_politics",
+   "name": "GD Politics (Galen Druke)",
+   "lean": "center",
+   "kind": "podcast",
+   "url": "https://api.substack.com/feed/podcast/1603893/s/200151.rss",
+   "channel_title": "GD POLITICS",
+   "items": [
+    {
+     "title": "The 2026 Postmortem: A Blowout, A Polling Miss, And The Road To 2028",
+     "link": "https://www.gdpolitics.com/p/the-2026-postmortem-a-blowout-a-polling",
+     "published": "2026-11-23T21:07:51+00:00",
+     "summary": "This is a free preview of a paid episode. To hear more, visit www.gdpolitics.com Today\u2019s episode is a double feature, since we\u2019re off for Thanksgiving later this week. We spent two hours discussing what happened in 2026, how Democrats will use their newfound power in 2027, and what it all means for 2028. We got rowdier as we went, so make sure to stick around until the end! Also, for 20 percent off this holiday season, use code GDPFAM20 in the GD POLITICS merch store . Three weeks after the midterm elections, the votes are counted and the scale of what happened is clear. Democrats have won at ",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 175
+  },
+  {
+   "id": "hacks_on_tap",
+   "name": "Hacks on Tap",
+   "lean": "center",
+   "kind": "podcast",
+   "url": "https://feeds.megaphone.fm/VMP7545057845",
+   "channel_title": "Hacks On Tap",
+   "items": [
+    {
+     "title": "Thanksgiving Special: On with Kara Swisher",
+     "link": "",
+     "published": "2026-11-25T00:57:00+00:00",
+     "summary": "As Democrats solidify the size and scope of their House and Senate majorities after Tuesday\u2019s midterm blowout, the party is brainstorming how best to take advantage of its coming Congressional control. One area of focus will be passing AI regulations, an issue with some bipartisan support. But with Trump still in the White House \u2014 and warning lawmakers not to \u201ckill the golden goose\u201d \u2014 what can the party actually accomplish? Two Democrats who will be key to getting any AI bill passed are Texas Rep. Greg Casar, who chairs the Congressional Progressive Caucus and has introduced a series of populi",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 405
+  },
+  {
+   "id": "ruthless",
+   "name": "Ruthless",
+   "lean": "right",
+   "kind": "podcast",
+   "url": "https://feeds.megaphone.fm/FOXM5875505224",
+   "channel_title": "Ruthless Podcast",
+   "items": [
+    {
+     "title": "Ruthless Black Friday Special: Best of Our Thanksgiving Spectacular",
+     "link": "",
+     "published": "2026-11-27T10:00:00+00:00",
+     "summary": "It's a special Black Friday edition of Fun Time Friday as Ruthless looks back at the funniest and most outrageous moments from Thanksgiving specials past! The fellas revisit their legendary advice for surviving liberal relatives, dominating political arguments, and knowing exactly when to punt the turkey. Plus, a nostalgic look at Black Friday shopping, holiday traditions, and the unforgettable moments that made the Ruthless Thanksgiving Spectacular a yearly tradition. #RuthlessPodcast #BlackFriday #Thanksgiving #FunTimeFriday 0:00:00 Intro 0:03:35 Ruthless Revisits Thanksgiving Classics and B",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "How to DOMINATE Thanksgiving - Your Ruthless Thanksgiving Spectacular",
+     "link": "",
+     "published": "2026-11-26T10:00:00+00:00",
+     "summary": "It's the annual Ruthless Thanksgiving Spectacular! After Democrats' sweeping midterm victories, the fellas deliver their hilarious survival guide for navigating liberal relatives, political arguments, and awkward holiday dinners. From outrageous Thanksgiving table tactics and Grand Theft Auto 6 to revisiting the best listener comments from Thanksgivings past, the \u201cprogrum\u201d serves up a holiday tradition unlike any other. #RuthlessPodcast #Thanksgiving #Politics #ThanksgivingSpecial 0:00:00 Intro 0:04:13 The Ruthless Thanksgiving Survival Guide After Democrats' Midterm Victory 0:06:16 How to Ble",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Democrats Plan to Push Out DSA Candidates in 2028 with New Debate Rules",
+     "link": "",
+     "published": "2026-11-24T10:00:00+00:00",
+     "summary": "Ruthless breaks down the DNC\u2019s new 2028 presidential debate rules and its growing battle with the Democratic Socialists over the party\u2019s future. Plus, the fellas react to Jensen Huang\u2019s return to Nvidia and a bizarre story about an overweight leopard in China. Then comedian and actor Jamie Kennedy joins the progrum to discuss his Hollywood career, the decline of California\u2019s film industry, political censorship, and the changing world of entertainment. #RuthlessPodcast #JamieKennedy #Politics #Hollywood 0:00:00 Intro 0:03:37 Democrats Unveil 2028 Presidential Primary Debate Rules 0:07:35 DNC Pr",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 769
+  },
+  {
+   "id": "the_remnant",
+   "name": "The Remnant (The Dispatch)",
+   "lean": "center-right",
+   "kind": "podcast",
+   "url": "https://feeds.megaphone.fm/DISPME4897766830",
+   "channel_title": "The Remnant with Jonah Goldberg",
+   "items": [
+    {
+     "title": "Our Alienated 14th Amendment | Interview: David Upham",
+     "link": "",
+     "published": "2026-11-30T09:00:00+00:00",
+     "summary": "While Jonah Goldberg usually allows The Dispatch\u2019s niche in-house legal podcast to handle questions of constitutional law, some things are too important to leave in the hands of amateurs. Tune in as Jonah sits down with professor David Upham to discuss the 14th Amendment, originalism, citizenship, the meaning of \u201csubject to the jurisdiction,\u201d slavery, immigration, the significance of the law, FDR, progressivism, romanticism, the First Amendment, and the way a conservative ought to think. Show Notes: \u2014David Upham - Taking American Citizenship Seriously: The Recovery of the Fourteenth Amendment ",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "I Grew Up A Troubled Young Man \u2026 | Ruminant",
+     "link": "",
+     "published": "2026-11-28T08:00:00+00:00",
+     "summary": "Before rolling up his trousers, grabbing his walking stick, setting out for the Shire to celebrate his favorite holiday, Jonah (Baggins) Goldberg sits down to ruminate on keeping deadlines, the horseshoe of politics, the folly of binaries, Jensen Huang, alternative histories, state capitalism, violations of public trust, Trumpcare, Russia, and his own college story. Show Notes: \u2014Last week\u2019s Ruminant \u2014Thomas Chatterton Williams Remnant \u2014Verlan and Hyrum Lewis - The Myth of Left and Right \u2014Andrew Roberts Remnant \u2014The Rest Is History podcast - \u201cWhat If?\u201d \u2014Matt Pottinger on the School of War podca",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "Woodward and Bernstein Syndrome | Interview: Chris Stirewalt",
+     "link": "",
+     "published": "2026-11-25T08:00:00+00:00",
+     "summary": "What\u2019s that? You thought you were going to make it to Black Friday without hearing from punditry\u2019s favorite dynamic duo? Think again, news nerds. Chris Stirewalt joins Jonah Goldberg on today\u2019s Remnant to discuss Thanksgiving, sandwiches, Martin\u2019s Tavern, good news movies, the news business, midterms, hackery, the value of Kevin Williamson, the Trump legacy, Kansas, our new political era, ideological versus partisan thinking, future presidential candidates, the Teapot Dome scandal, J.D. Vance, James Bond, and Flashman. Show Notes: \u2014AO Podcast live in Houston \u2014AO Podcast live in Austin \u2014Last we",
+     "source_title": "",
+     "relevant": true
+    }
+   ],
+   "total_items": 1204
+  },
+  {
+   "id": "megyn_kelly",
+   "name": "The Megyn Kelly Show",
+   "lean": "right",
+   "kind": "podcast",
+   "url": "https://feeds.simplecast.com/RV1USAfC",
+   "channel_title": "The Megyn Kelly Show",
+   "items": [
+    {
+     "title": "Democrats' 2027 Agenda Revealed, Sec. Mullin Under Scrutiny, Spain Shifts Right: AM Update 11/30",
+     "link": "https://www.siriusxm.com",
+     "published": "2026-11-30T10:30:00+00:00",
+     "summary": "Democrat lawmakers outline their legislative priorities for the next Congress as newly released voter data reveals ideological divisions within the coalition that delivered their midterm victory. Homeland Security Secretary Markwayne Mullin reportedly faces growing frustration within the Trump administration over his public messaging, handling of recent technology outages, and foreign travel. Spain\u2019s conservative People\u2019s Party wins the national election, positioning the country\u2019s right-wing parties to end eight years of Socialist rule amid growing voter frustration over immigration and housin",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Thanks For a Great Year: Interviews with VP JD Vance, Andrew Huberman, Kelsey Grammer, and More",
+     "link": "https://www.siriusxm.com",
+     "published": "2026-11-26T12:00:00+00:00",
+     "summary": "Thanks for a great 2026! Enjoy this look back at Megyn Kelly's past interviews with Vice President JD Vance, Andrew Huberman, Kelsey Grammer, Russell Brand, John Hinckley Jr., and veteran Alan C. Mack. Blinds.com : Visit https://Blinds.com right now for an exclusive $50 off when you spend $500 or more with code MEGYN Herald Group: Learn more at https://GuardYourCard.com Birch Gold: Text MK to 989898 and get your free info kit on gold Byrna: Save up to $150 on select launchers and 20% on accessories, plus, get a free gift with your launcher purchase Black Friday through Cyber Monday. Visit http",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "Abrego Garcia Self-Deports, Iowa Army Detonation, British Royal Home Break-In: AM Update 11/25",
+     "link": "https://www.siriusxm.com",
+     "published": "2026-11-25T10:30:00+00:00",
+     "summary": "Kilmar Abrego Garcia voluntarily leaves the U.S. for Spain after nearly two years of legal battles over his deportation. The US Army moves forward with a controversial detonation of deteriorating explosives in Iowa amid fears of widespread toxic lead contamination. British police arrest two men following an apparent break-in at the country home of Prince William and Princess Kate. Newly published private diaries of Pope Francis reveal his accounts of encounters with the devil, a vision of hell, and his spiritual struggle against the temptations of power. Birch Gold: Text MK to 989898 and get y",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "How to Win the Battle Against AI, Jennifer Lopez\u2019s OUTRAGEOUS Grievance on Display, and More | Ep. 1448",
+     "link": "https://www.siriusxm.com",
+     "published": "2026-11-24T19:00:00+00:00",
+     "summary": "Megyn Kelly is joined by Nate Soares, president of the Machine Intelligence Research Institute, to discuss the rapid growth of artificial intelligence, the difference between OpenAI and ClosedAI, its potential to replace human jobs, the risks it could pose to humanity, the need to prevent the rapid development of superintelligence, how AI is already outperforming human capabilities, alarming projections about artificial intelligence, whether a kill switch could stop a dangerous AI system, why developers need to be careful as the technology advances, recent technology outages and what they reve",
+     "source_title": "",
+     "relevant": false
+    },
+    {
+     "title": "Backstory to Jensen Huang's Return, Iowa Explosives Dispute, Dems Reveal 2028 Plan: AM Update 11/24",
+     "link": "https://www.siriusxm.com",
+     "published": "2026-11-24T10:30:00+00:00",
+     "summary": "Jensen Huang returns to Nvidia following President Trump's intervention, as lawmakers raise national security concerns and federal investigations continue. A federal appeals court clears the way for the Army to detonate nearly five tons of hazardous explosives in Iowa, leaving the final decision dependent on the incoming governor's approval - former Navy JAG officer and federal prosecutor Don Brown weighs in. The DNC unveils its 2028 presidential primary debate schedule and new qualification requirements as the party prepares for a potentially crowded race. Anthropic's AI assistant Claude help",
+     "source_title": "",
+     "relevant": true
+    },
+    {
+     "title": "Trump Takes Credit For Jensen Huang's SHOCK Return as CEO of Nvidia, and the Dangers of Superintelligent AI, with Stu Burguiere | Ep. 1447",
+     "link": "https://www.siriusxm.com",
+     "published": "2026-11-23T20:13:56+00:00",
+     "summary": "Megyn Kelly is joined by Stu Burguiere, host of \"Predictable,\" to talk about the breaking news that Jensen Huang is making a shocking return as the CEO of Nvidia, President Trump taking credit for convincing the Nvidia board to bring Jensen back, the new legal questions regarding Nvidia\u2019s supply to China, Trump\u2019s very telling comments about \u201cprotecting geniuses\u201d like Jensen Huang, President Trump floating that China may have hired Huang to help their AI development if Nvidia didn\u2019t reinstall him, an interesting theory about why Trump wants Jensen back running Nvidia, the leverage Trump has gai",
+     "source_title": "",
+     "relevant": false
+    }
+   ],
+   "total_items": 2052
+  },
+  {
+   "id": "honestly",
+   "name": "Honestly with Bari Weiss",
+   "lean": "center-right",
+   "kind": "podcast",
+   "url": "https://feeds.megaphone.fm/RSV2347142881",
+   "channel_title": "Honestly with Bari Weiss",
+   "items": [],
+   "total_items": 362
+  },
+  {
+   "id": "politics_war_room",
+   "name": "Politics War Room",
+   "lean": "left",
+   "kind": "podcast",
+   "url": "https://audioboom.com/channels/5033739.rss",
+   "channel_title": "Politics War Room with James Carville & Al Hunt",
+   "items": [
+    {
+     "title": "398: Corruption Personified With Mark McKinnon & Ana Marie Cox",
+     "link": "https://audioboom.com/posts/8981813",
+     "published": "2026-11-26T10:00:00+00:00",
+     "summary": "James and guest host Mark McKinnon welcome social media pioneer and founding editor of Wonkette, Ana Marie Cox, to discuss keeping Texas blue going into the general, fixing healthcare and the prospects for Medicare for All after El-Sayed floated calling it TrumpCare to win over the president, and journalism\u2019s challenges in the social media and AI era. Then, Al Hunt joins James to expose the growth of corporate influence in politics, call out corruption, and help the Dem majority chart a course for their legislation and investigations in 2027 and beyond. Email your questions to James and Al at ",
+     "source_title": "",
+     "relevant": false
+    }
+   ],
+   "total_items": 399
+  }
+ ]
+}
