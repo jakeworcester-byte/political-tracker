@@ -180,7 +180,23 @@
  },
  "raw_poll_count": 3,
  "trend": "Stable",
- "signals": [],
+ "signals": [
+  {
+   "date": "2026-11-30",
+   "race": "HOU-MN-01",
+   "races": [
+    "HOU-MN-01"
+   ],
+   "type": "reporting",
+   "source": "MPR News",
+   "lean": "unrated",
+   "title": "Recount in Minnesota’s 1st Congressional District starts Monday",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVldHOXpLdHlNZTI2ZXdUR0s1bTNJdEw2NHJTOTEzdEl0T0JRb0tHVURuMERPSEx0M0xvQ2tuTjJiamxZV3V3cmFhMFhYcTRYejgtY296ODVrZ2hGTUo0UTRVb1JTSlQzWTlnZnZVTV9HOXVHb3BNN1hKc3BpT2hmZXVTdkFRY1NJaUJHa3dHaExnY1NOV01FRUtVN2ZHZHhlenkySEhrRkdpWmhZZnAyMlhZZHQ5NnBra2c?oc=5",
+   "summary": "",
+   "relevant": true,
+   "via": "Google News"
+  }
+ ],
  "site_url": "https://jakeworcester-byte.github.io/political-tracker/#race/HOU-MN-01",
  "history": [
   {
@@ -430,6 +446,11 @@
   },
   {
    "date": "2026-11-29",
+   "c": 2,
+   "p": -1.0
+  },
+  {
+   "date": "2026-11-30",
    "c": 2,
    "p": -1.0
   }
