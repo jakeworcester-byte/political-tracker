@@ -92,7 +92,23 @@
  "poll": null,
  "raw_poll_count": 8,
  "trend": "Stable",
- "signals": [],
+ "signals": [
+  {
+   "date": "2026-12-02",
+   "race": "HOU-AK-AL",
+   "races": [
+    "HOU-AK-AL"
+   ],
+   "type": "reporting",
+   "source": "The Tennessean",
+   "lean": "unrated",
+   "title": "2026 AK Election Results - U.S. House Alaska District At-Large",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEpxQ3ZWenJBTXl2MGRpQWlTV0ZYYnZaeFJTWHJTMFdXT01qOElaRG9reWM2VzF3RERtMmpZd0c0N3UtY2NxRGg0NVg2T3M2NkVLQ2pJZFFDdEtTRXVXaF9FQkwxaUc1a1JrUG1ySlZ4cUJPa1NucGxXNE16NFBwUVF3VjVTMmdhWGhET0NJZjFfYnhWSjRaUDhDTFVGYkJPZmJ4bFF1VVlvcXRVZ3h0LU1ST3VBRmQzNHNR?oc=5",
+   "summary": "",
+   "relevant": true,
+   "via": "Google News"
+  }
+ ],
  "site_url": "https://jakeworcester-byte.github.io/political-tracker/#race/HOU-AK-AL",
  "history": [
   {
@@ -357,6 +373,11 @@
   },
   {
    "date": "2026-12-02",
+   "c": 2,
+   "p": null
+  },
+  {
+   "date": "2026-12-03",
    "c": 2,
    "p": null
   }
