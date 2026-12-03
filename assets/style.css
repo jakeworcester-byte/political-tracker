@@ -205,3 +205,17 @@ li.flagged { border-left: 4px solid var(--flag); padding-left: 10px; }
 .subnav { margin: 4px 0 12px; }
 .subnav a { border: 1px solid var(--line); background: var(--surface); color: var(--text); padding: 6px 11px; border-radius: 999px; font-size: 13px; text-decoration: none; }
 .subnav a.on { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+/* second navigation row: the pages within a year */
+.subtabs { padding-top: 0; gap: 2px; }
+.subtabs[hidden] { display: none; }
+.subtabs a { padding: 5px 10px; font-size: 13px; font-weight: 500; }
+.subtabs a.active { background: var(--surface); color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
+/* 2028: market and polling bars */
+.mk { margin: 8px 0 6px; }
+.mk-row { display: grid; grid-template-columns: minmax(90px, 38%) 1fr 40px; gap: 8px; align-items: center; padding: 3px 0; font-size: 14px; }
+.mk-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mk-bar { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.mk-bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+.mk-bar.D > span { background: var(--dem); } .mk-bar.R > span { background: var(--rep); }
+.mk-pct { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+@media (min-width: 760px) { .two.three { grid-template-columns: repeat(3, 1fr); } }
