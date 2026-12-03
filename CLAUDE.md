@@ -25,7 +25,7 @@ data/raw/<date>/        raw pulls, kept for diagnosis
 data/bundle/<date>.md   the digest Claude reads before writing the brief (movers, tracked races, signals by lean)
 data/briefs/<date>.md   the brief Claude writes
 docs/                   the GitHub Pages site (index.html + assets/ + data/; Overview is the results dashboard, Pre-election holds the archived ratings pages). A workflow mirrors it to the gh-pages branch, which Pages serves
-.github/workflows/      pages.yml mirrors docs/ to gh-pages on push to main; deadman.yml opens an issue if no brief landed by 7:20 CT
+.github/workflows/      pages.yml mirrors docs/ to gh-pages on push to main; deadman.yml opens an issue if no brief landed by 7:20 CT (from Dec 4, 2026 only on `config/postelection.json` wind_down run dates)
 ROUTINE_PROMPT.md       the exact prompt the cloud Routine runs, version-controlled
 ```
 

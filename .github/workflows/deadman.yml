@@ -32,6 +32,11 @@ jobs:
           if [ "$CENTRAL_HOUR" != "07" ] && [ "${{ github.event_name }}" = "schedule" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Not 7 a.m. Central (it is $CENTRAL_HOUR); skipping."; exit 0
           fi
+          # Wind-down (config/postelection.json -> wind_down): after daily_through, check only on the scheduled run dates.
+          SCHEDULED=$(TODAY="$TODAY" python3 -c "import json,os;w=json.load(open('config/postelection.json')).get('wind_down') or {};t=os.environ['TODAY'];print('yes' if not w or t<=w.get('daily_through','') or t in w.get('run_dates',[]) else 'no')" 2>/dev/null || echo "yes")
+          if [ "$SCHEDULED" = "no" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "No run scheduled for $TODAY (wind-down); skipping."; exit 0
+          fi
           RUN_DATE=$(python3 -c "import json;print(json.load(open('docs/data/latest.json')).get('run_date',''))" 2>/dev/null || echo "")
           BRIEF_DATE=$(python3 -c "import json;b=json.load(open('docs/data/latest.json')).get('brief') or {};print(b.get('date',''))" 2>/dev/null || echo "")
           echo "today=$TODAY run_date=$RUN_DATE brief_date=$BRIEF_DATE"

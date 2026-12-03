@@ -1,6 +1,6 @@
 # Routine prompt: Midterm Tracker morning run
 
-This is the authoritative instruction set the cloud Routine follows every morning. Keep it in sync with the Routines at https://claude.ai/code/routines. Version: 2026-11-24a (post-election mode from 2026-11-04 with an evening edition through 2026-11-06; see the last section).
+This is the authoritative instruction set the cloud Routine follows every morning. Keep it in sync with the Routines at https://claude.ai/code/routines. Version: 2026-12-03a (post-election mode from 2026-11-04 with an evening edition through 2026-11-06; wind-down from 2026-12-04 with runs on Dec 9, 13 and 15 only; see the last two sections).
 
 ## How the routines are wired
 
@@ -11,6 +11,8 @@ Two routines, because a fresh routine session has no repository credential and n
 
 3. **Midterm Tracker evening run** (4:17 p.m. Central, November 4 to 6 only) fires into the same runner session and follows the post-election section below with `--edition pm`.
 4. **Midterm Tracker evening brief to phone** (4:57 p.m. Central, November 4 to 6) is a fresh-session routine like number 2 that fetches `docs/data/briefs/<today>-pm.md`.
+
+**Wind-down (set 2026-12-03):** routines 1 and 2 now fire only on Dec 9, 13 and 15, 2026 (cron `CRON_TZ=America/Chicago 7 5 9,13,15 12 *` and `47 5 9,13,15 12 *`), and are switched off after Dec 15. Routines 3 and 4 are disabled. See "Wind-down" at the end of this file.
 
 If the runner session is ever archived or expires, create a new session with `source_url` = the repository and `outcome_branch` = `main`, then rebind the morning routine to its id (`persistent_session_id`).
 
@@ -183,3 +185,11 @@ Push directly to `main`, as before. If rejected because `main` moved, `git pull 
 ### P6. Finish
 
 Output the full text of `data/briefs/<slug>.md` followed by `Coverage: results tables <ok/failed>, <n> race news queries, <errors> errors. Site updated. Notion updated.` (or the honest equivalent). The phone notifier delivers the published file about 40 minutes after the run starts. If a core step failed (no update written or the push failed twice), the final message is a short failure notice, as in step 6.
+
+## Wind-down (from 2026-12-04)
+
+Jake ended daily updates after the Dec 3 run. The morning run now fires only on the dates in `config/postelection.json` -> `wind_down.run_dates`: **Wed Dec 9** (after MN-01's recount certification on Dec 8), **Sun Dec 13** (after the Louisiana runoffs for HOU-LA-05 and HOU-LA-06 on Dec 12) and **Tue Dec 15** (the final update). Follow post-election mode exactly as above, with these changes:
+
+- **The previous update is the last one published, not yesterday's.** Say "since the last update (<Month D>)" rather than "overnight", and cover everything since then: calls, certification, recounts, legal action.
+- **Final run (`wind_down.final_run`).** End the Bottom line with one sentence saying this is the tracker's final scheduled election update and the site stays up as the 2026 archive. List any race still uncalled with its next known date. No separate closeout or retrospective piece (Jake, Dec 3). Include the Lessons learned section only if the weekly rule calls for it.
+- Everything else (verification, sourcing, Notion create-only, the phone notifier at 5:47) is unchanged.

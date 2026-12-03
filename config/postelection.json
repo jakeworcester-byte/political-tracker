@@ -2,6 +2,16 @@
   "_comment": "Post-election mode. From post_election_from (America/Chicago date) the routine runs scripts/results.py and writes election updates instead of pre-election briefs. Pre-election ratings are frozen at the last raw snapshot before that date.",
   "post_election_from": "2026-11-04",
   "evening_editions_through": "2026-11-06",
+  "wind_down": {
+    "_comment": "Jake, 2026-12-03: daily updates end after the Dec 3 run. The morning routine and phone notifier fire only on run_dates, then are switched off. deadman.yml checks only on run_dates after daily_through, so it stays quiet on skipped days and goes silent after the last date.",
+    "daily_through": "2026-12-03",
+    "run_dates": [
+      "2026-12-09",
+      "2026-12-13",
+      "2026-12-15"
+    ],
+    "final_run": "2026-12-15"
+  },
   "sources": {
     "house": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
     "senate": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
