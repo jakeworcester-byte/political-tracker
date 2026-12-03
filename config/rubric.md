@@ -103,3 +103,33 @@ From the date in `config/postelection.json` the morning brief becomes an **elect
 7. Lessons learned: once the digest's Scorecard says "ready," a short read on how forecasters, polls, and markets did, with one line on the governor ratings' record; then weekly. Before that, omit.
 8. Coverage note: sources that failed, table lag, and whether CourtListener court records were used (or why not: no token, token refused).
 9. Link to the site's Results tab.
+
+## 2028 (from 2026-12-16; config/2028.json)
+
+The tracker's live focus is the 2028 presidential race and every 2028 Senate race. The same guardrails apply: synthesize what forecasters, polls, markets and reporting say; never predict; every claim carries a source link; paraphrase only.
+
+### Alerts: push only when something significant happens (Jake, 2026-12-03)
+
+A routine checks every morning and stays **silent** unless at least one trigger below fires. No alert is ever sent to fill space. Jake's daily morning brief already covers general political news; a 2028 alert is only for things that change the 2028 picture.
+
+Automatic triggers (computed by `scripts/track2028.py`; thresholds in `config/2028.json` -> `alerts`):
+- **Markets:** a new leader for either party's nomination or the general election on Polymarket or Kalshi; or any candidate's price moves by `market_move_pts` or more since the last alert baseline, for a candidate at or above `market_floor_pct`.
+- **Trump approval:** the net approval average moves by `approval_move_pts` or more against the last alert baseline (no alerts for crossing round numbers, which flip back and forth).
+- **Primary polling:** a new leader in either party's national primary polling average, or a candidate gains or loses `primary_move_pts` or more.
+- **Senate ratings:** any forecaster publishes or changes a 2028 Senate rating, or the first ratings appear.
+
+News triggers (Claude judges these from the digest's leads, and each must be confirmed by a named, reputable outlet):
+- A person on the candidate list (or anyone with a top-10 market price) formally **declares, forms an exploratory committee, drops out, or rules out** a run.
+- A 2028 Senate incumbent **announces retirement** or a run for other office, or a major candidate enters a Senate race.
+- **Party rules:** DNC or RNC decisions on the primary calendar, debate rules, or delegate rules.
+- **Courts, Congress, executive action:** a ruling, a bill passed by a chamber, or an executive order that changes how the 2028 election is run (voting access, mail ballots, redistricting in effect for 2028, ballot eligibility, Electoral College procedure). Proposals, hearings and commentary do not count.
+- A **major scandal, health event, or indictment** involving a declared or leading potential candidate, reported by at least two reputable outlets.
+
+Not triggers: speculation pieces, "X visits Iowa/New Hampshire", fundraising emails, op-eds, a single poll that does not move an average, routine market noise below the thresholds.
+
+### Alert shape
+
+- Title: `# 2028 alert: <Weekday, Month D>`.
+- Sections as `## ` headings, in order: **What happened** (one to three bullets, each the trigger, sourced); **Why it matters** (two or three sentences, attributed: what forecasters, markets or reporters say it changes; no predictions); **The board** (one line each: market leaders for both nominations and the general with prices, Trump net approval, primary-poll leaders, with sources and dates); **Coverage note**. End with https://jakeworcester-byte.github.io/political-tracker/#2028
+- Under 350 words. Readable in one minute on a phone.
+- After an alert, the market, approval and primary baselines reset to that day's values, so the same move never alerts twice.

@@ -193,3 +193,51 @@ Jake ended daily updates after the Dec 3 run. The morning run now fires only on 
 - **The previous update is the last one published, not yesterday's.** Say "since the last update (<Month D>)" rather than "overnight", and cover everything since then: calls, certification, recounts, legal action.
 - **Final run (`wind_down.final_run`).** End the Bottom line with one sentence saying this is the tracker's final scheduled election update and the site stays up as the 2026 archive. List any race still uncalled with its next known date. No separate closeout or retrospective piece (Jake, Dec 3). Include the Lessons learned section only if the weekly rule calls for it.
 - Everything else (verification, sourcing, Notion create-only, the phone notifier at 5:47) is unchanged.
+
+## 2028 mode (from 2026-12-16)
+
+After the final midterm update on Dec 15 the tracker watches 2028: the presidential race and all 35 Senate races (34 regular seats plus the Tennessee special). It checks every morning and **stays silent unless something significant happened** (Jake, Dec 3). Jake's daily morning brief already covers general political news; a 2028 alert is only for things that change the 2028 picture. Read `config/rubric.md` section "2028" first; its triggers and guardrails govern.
+
+Two routines, wired like the midterm ones:
+
+1. **2028 Tracker morning check** fires into the persistent runner session at about 5:07 a.m. Central and does the steps below.
+2. **2028 alert to phone** (fresh session, about 5:47 a.m. Central) fetches `docs/data/2028/status.json` from raw GitHub. If `last_run` is not today, it notifies Jake that the morning check failed. If `alert` is today, it fetches `docs/data/2028/alerts/<today>.md` and pushes it verbatim. Otherwise it does nothing at all: no notification.
+
+### Y1. Get current and gather
+
+```bash
+git stash push -u -m "leftover before run" || true
+git checkout main && git pull --ff-only origin main
+python3 scripts/track2028.py        # about 2 to 4 minutes; never exits non-zero
+```
+
+### Y2. Decide: alert or silence
+
+Read `data/bundle/2028/<today>.md` in full.
+
+- **Automatic triggers** (top of the digest) are already measured against the last alert. Any listed means an alert, after you check the numbers against the source pages (a market glitch or a parsing error is not news: if a number looks wrong, say so in the Coverage note of the next alert and do not alert on it alone).
+- **News triggers**: go through the news leads and decide whether any meets a news trigger in the rubric. Open the article itself (WebFetch) and confirm it with the outlet's own reporting before relying on it; a headline alone is not enough. At most about 20 fetches.
+- If nothing qualifies, **write nothing, publish nothing, notify nothing.** Commit only the data files (`git add -A && git commit -m "2028 check <today>" && git push origin HEAD:main`), so the site's numbers stay current and `status.json` shows the check ran. Your final message is one line: `2028 check <today>: no alert (<n> leads reviewed, <ok>/<attempted> sources).`
+
+### Y3. Keep the record current (both cases)
+
+When a news lead confirms a change to the field or the Senate map, update `config/2028.json` in the same commit: a candidate's status (`declared`, `exploring`, `considering`, `mentioned`, `declined`, `withdrew`) with date and URL; a Senate seat's `status` (`running`, `retiring`, `other office`, `undecided`, `appointee`) with `status_url` and a short `status_note`; or a challenger. Every change carries a source URL; never add a name on speculation. Then rerun `python3 scripts/track2028.py --skip news` so the site reflects it.
+
+### Y4. Write and publish an alert (only when something qualifies)
+
+Write `data/alerts/2028/<today>.md` in the alert shape from the rubric (`# 2028 alert: <Weekday, Month D>`; What happened; Why it matters; The board; Coverage note; the site link). Under 350 words, every claim linked, no predictions. Then:
+
+```bash
+python3 scripts/publish2028.py      # validates, publishes, resets the trigger baseline
+git add -A && git commit -m "2028 alert <today>" && git push origin HEAD:main
+```
+
+If `publish2028.py` rejects the alert, fix what it names and run it again. Push before 5:45 a.m. Central; the phone routine reads at 5:47.
+
+### Y5. Notion (create-only)
+
+Only on alert days: create a Daily Briefs page titled `2028 alert <today>` with the alert as the body (Run status OK or Degraded), and Signals rows for the sources cited. Never update, delete or move. Inbox processing as in step 5.
+
+### Y6. Finish
+
+On an alert day, the final message is the full alert text plus `Coverage: <ok>/<attempted> sources.` On a silent day, the one line from Y2. If a core step failed (track2028.py crashed or the push failed twice), a short failure notice.
