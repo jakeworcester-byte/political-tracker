@@ -113,9 +113,9 @@ The tracker's live focus is the 2028 presidential race and every 2028 Senate rac
 A routine checks every morning and stays **silent** unless at least one trigger below fires. No alert is ever sent to fill space. Jake's daily morning brief already covers general political news; a 2028 alert is only for things that change the 2028 picture.
 
 Automatic triggers (computed by `scripts/track2028.py`; thresholds in `config/2028.json` -> `alerts`):
-- **Markets:** a new leader for either party's nomination or the general election on Polymarket or Kalshi; or any candidate's price moves by `market_move_pts` or more since the last alert baseline, for a candidate at or above `market_floor_pct`.
+- **Markets:** a new leader (ahead by at least `leader_margin_pts`) for either party's nomination or the general election, averaging Polymarket and Kalshi; or any candidate's price moves by `market_move_pts` or more since the last alert baseline, for a candidate at or above `market_floor_pct`.
 - **Trump approval:** the net approval average moves by `approval_move_pts` or more against the last alert baseline (no alerts for crossing round numbers, which flip back and forth).
-- **Primary polling:** a new leader in either party's national primary polling average, or a candidate gains or loses `primary_move_pts` or more.
+- **Primary polling:** a new leader (ahead by at least `leader_margin_pts`) in either party's national primary polling average, or a candidate gains or loses `primary_move_pts` or more.
 - **Senate ratings:** any forecaster publishes or changes a 2028 Senate rating, or the first ratings appear.
 
 News triggers (Claude judges these from the digest's leads, and each must be confirmed by a named, reputable outlet):

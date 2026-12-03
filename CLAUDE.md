@@ -1,6 +1,6 @@
 # Jake's Political Tracker
 
-A daily, automated intelligence feed on the 2026 midterms for Jake Worcester. A cloud Routine runs every morning in a persistent runner session: collect, analyze, write the brief, publish the site, update Notion. A second, tiny Routine then pushes the published brief to Jake's phone. See `ROUTINE_PROMPT.md` for how they are wired. This repository is the system of record. Notion is a reading layer so any Claude chat on Jake's phone or desktop can answer questions from current data.
+An automated political intelligence feed for Jake Worcester. It covered the 2026 midterms daily through Dec 15, 2026 (now an archive under the site's "2026 midterms" tab); from Dec 16, 2026 it watches the 2028 presidential race and all 35 Senate races on the 2028 ballot, checks every morning, and alerts only when something significant happens (`ROUTINE_PROMPT.md` "2028 mode", `config/rubric.md` "2028"). A cloud Routine runs every morning in a persistent runner session: collect, analyze, write the brief, publish the site, update Notion. A second, tiny Routine then pushes the published brief to Jake's phone. See `ROUTINE_PROMPT.md` for how they are wired. This repository is the system of record. Notion is a reading layer so any Claude chat on Jake's phone or desktop can answer questions from current data.
 
 **Firm rules.** Not a forecast: synthesize what forecasters, polls, markets, and reporting say; never predict. Every claim in a brief carries a source URL. Paraphrase only; never store or reproduce paywalled text. Never bypass a bot challenge, paywall, or terms of service. If a source fails, say so. Read `config/rubric.md` before writing anything for Jake.
 
@@ -10,7 +10,8 @@ A daily, automated intelligence feed on the 2026 midterms for Jake Worcester. A 
 config/sources.json     every source with a lean tag and an enabled flag; feeds, APIs, Google News template
 config/candidates.json  party map for candidates the analyzer cannot resolve from the incumbent (open seats)
 config/early_vote.json  early vote season, research states, registration baselines with sources
-config/rubric.md        scoring, thresholds, guardrails, brief shape (versioned; the routine reads it)
+config/rubric.md        scoring, thresholds, guardrails, brief shape, 2028 alert triggers (versioned; the routine reads it)
+config/2028.json        2028: Senate seats, candidate field, calendar, market IDs, approval and polling sources, alert thresholds
 scripts/collect.py      fetch everything -> data/raw/<date>/*.json + coverage.json   (stdlib only)
 scripts/analyze.py      raw -> docs/data/latest.json, history.json, races/*.json, data/bundle/<date>.md|json
 scripts/early_vote.py   NC report + raw ballot file, UF Election Lab CSV, routine research -> docs/data/early_vote.json + digest section

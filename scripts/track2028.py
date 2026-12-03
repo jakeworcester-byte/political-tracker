@@ -4,7 +4,8 @@
 Reads config/2028.json and pulls:
   * prediction markets by candidate: Polymarket (Gamma API) and Kalshi (public API) for each party's
     nomination and the general election
-  * Trump job approval: simple average of VoteHub approval polls (14 days, 30 if fewer than 3 polls)
+  * Trump job approval: Silver Bulletin's published average (its chart data), falling back to a simple
+    average of VoteHub approval polls (14 days, 30 if fewer than 3 polls)
   * national primary polling: Wikipedia's 2028 primary polling tables, averaged over recent polls
   * Senate: the seat list in config/2028.json, plus forecaster ratings from Wikipedia's
     2028 Senate page once any forecaster publishes them
@@ -83,6 +84,12 @@ def polymarket_event(slug):
             prices = []
         if not prices:
             continue
+        # Illiquid contracts show a meaningless midpoint (no bid, ask near 1): use the last trade, or skip.
+        bid, ask = float(m.get("bestBid") or 0), float(m.get("bestAsk") or 1)
+        if bid <= 0 or ask - bid > 0.10:
+            if m.get("lastTradePrice") in (None, "", 0, "0"):
+                continue
+            prices[0] = float(m["lastTradePrice"])
         name = m.get("groupItemTitle")
         if not name:
             q = re.match(r"Will (.+?) win", m.get("question") or "")
@@ -94,6 +101,7 @@ def polymarket_event(slug):
 def kalshi_event(event_ticker):
     """One Kalshi event -> [{name, pct}]. Prices come in cents (or dollars in newer fields)."""
     base = "https://api.elections.kalshi.com/trade-api/v2"
+    time.sleep(5)  # Kalshi answers too_many_requests when calls come less than ~3 seconds apart
     status, body = fetch(f"{base}/markets?event_ticker={urllib.parse.quote(event_ticker)}&limit=200", accept="application/json")
     if status != 200:
         raise RuntimeError(f"HTTP {status}")
@@ -154,18 +162,44 @@ def collect_markets(cov, raw_dir):
 
 # --------------------------------------------------------------------------- approval
 
-def collect_approval(cov, raw_dir, today):
+def silver_bulletin_approval():
+    """Silver Bulletin's published approval average (Datawrapper chart data): the chart page redirects to its
+    current version, whose dataset.csv holds the daily series (modeldate, approve, disapprove, ...)."""
+    import csv
+    import io
+    cfg = CFG["approval"]
+    status, body = fetch(cfg["chart_url"], accept="text/html")
+    if status != 200:
+        raise RuntimeError(f"chart page HTTP {status}")
+    ver = re.search(re.escape(cfg["chart_id"]) + r"/(\d+)/", body.decode("utf-8", "replace"))
+    if not ver:
+        raise RuntimeError("chart version not found")
+    status, body = fetch(f"https://datawrapper.dwcdn.net/{cfg['chart_id']}/{ver.group(1)}/dataset.csv")
+    if status != 200:
+        raise RuntimeError(f"dataset HTTP {status}")
+    series = []
+    for r in csv.DictReader(io.StringIO(body.decode("utf-8", "replace"))):
+        try:
+            d = dt.datetime.strptime(r["modeldate"], "%m/%d/%Y").date().isoformat()
+            series.append({"date": d, "approve": round(float(r["approve"]), 1), "disapprove": round(float(r["disapprove"]), 1)})
+        except (KeyError, ValueError):
+            continue
+    if not series:
+        raise RuntimeError("no rows in dataset")
+    series.sort(key=lambda x: x["date"])
+    last = series[-1]
+    return {"approve": last["approve"], "disapprove": last["disapprove"], "net": round(last["approve"] - last["disapprove"], 1),
+            "as_of": last["date"], "source": "Silver Bulletin", "source_url": cfg["page_url"], "method": "Silver Bulletin's polling average",
+            "series": [{"date": x["date"], "net": round(x["approve"] - x["disapprove"], 1)} for x in series[-400:]]}
+
+
+def votehub_approval(today):
     src = next(s for s in SOURCES["structured"] if s["id"] == "votehub_polls")
-    t0 = time.time()
-    try:
-        status, body = fetch(src["url"], accept="application/json", timeout=90)
-        if status != 200:
-            raise RuntimeError(f"HTTP {status}")
-        polls = [p for p in json.loads(body.decode("utf-8"))
-                 if p.get("poll_type") == "approval" and (p.get("subject") or "").lower() == "donald trump"]
-    except Exception as e:  # noqa: BLE001
-        cov.add("approval", "Trump approval (VoteHub)", False, f"{type(e).__name__}: {e}", seconds=time.time() - t0)
-        return None
+    status, body = fetch(src["url"], accept="application/json", timeout=90)
+    if status != 200:
+        raise RuntimeError(f"HTTP {status}")
+    polls = [p for p in json.loads(body.decode("utf-8"))
+             if p.get("poll_type") == "approval" and (p.get("subject") or "").lower() == "donald trump"]
 
     def ad(p):
         a = d = None
@@ -177,28 +211,35 @@ def collect_approval(cov, raw_dir, today):
                 d = x.get("pct")
         return (float(a), float(d)) if a is not None and d is not None else None
 
-    def window(days):
+    for days in (14, 30):
         since = (dt.date.fromisoformat(today) - dt.timedelta(days=days)).isoformat()
         rows = [p for p in polls if (p.get("end_date") or "") >= since and ad(p) and not p.get("internal")]
-        return rows, [ad(p) for p in rows]
+        if len(rows) >= 3:
+            break
+    if not rows:
+        raise RuntimeError("no recent approval polls")
+    vals = [ad(p) for p in rows]
+    a, d = round(statistics.mean(v[0] for v in vals), 1), round(statistics.mean(v[1] for v in vals), 1)
+    return {"approve": a, "disapprove": d, "net": round(statistics.mean(v[0] - v[1] for v in vals), 1),
+            "as_of": max(p["end_date"] for p in rows), "source": "VoteHub", "source_url": "https://votehub.com/polls/approval",
+            "method": f"simple average of {len(rows)} polls over {days} days (fallback source)"}
 
-    days = 14
-    rows, vals = window(days)
-    if len(vals) < 3:
-        days = 30
-        rows, vals = window(days)
-    out = {
-        "approve": round(statistics.mean(v[0] for v in vals), 1) if vals else None,
-        "disapprove": round(statistics.mean(v[1] for v in vals), 1) if vals else None,
-        "net": round(statistics.mean(v[0] - v[1] for v in vals), 1) if vals else None,
-        "n_polls": len(vals), "window_days": days, "source": "VoteHub", "source_url": "https://votehub.com/polls/approval",
-        "polls": [{"pollster": p.get("pollster"), "end_date": p.get("end_date"), "approve": ad(p)[0], "disapprove": ad(p)[1],
-                   "n": p.get("sample_size"), "population": p.get("population"), "url": p.get("url")}
-                  for p in sorted(rows, key=lambda p: p.get("end_date") or "", reverse=True)[:10]],
-    }
-    dump(out, os.path.join(raw_dir, "approval.json"))
-    cov.add("approval", "Trump approval (VoteHub)", bool(vals), f"{len(vals)} polls in {days} days", count=len(vals), seconds=time.time() - t0)
-    return out
+
+def collect_approval(cov, raw_dir, today):
+    """Silver Bulletin's average first; a simple VoteHub poll average only if that fails."""
+    errors = []
+    for name, fn in (("Silver Bulletin", silver_bulletin_approval), ("VoteHub", lambda: votehub_approval(today))):
+        t0 = time.time()
+        try:
+            out = fn()
+            dump(out, os.path.join(raw_dir, "approval.json"))
+            cov.add("approval", f"Trump approval ({name})", True, f"{out['approve']}/{out['disapprove']} as of {out['as_of']}"
+                    + (f"; primary source failed: {errors[0]}" if errors else ""), seconds=time.time() - t0)
+            return out
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{name}: {type(e).__name__}: {e}")
+    cov.add("approval", "Trump approval", False, "; ".join(errors))
+    return None
 
 
 # --------------------------------------------------------------------------- primary polls
@@ -369,7 +410,7 @@ def collect_news(cov, raw_dir, now, senate):
     out = {"national": {}, "candidates": {}, "senate": {}, "errors": []}
     jobs = [("national", q, q) for q in cfg["national_queries"]]
     for c in CFG["president"]["candidates"]:
-        if c.get("status") in ("declared", "exploring", "considering", "mentioned"):
+        if c.get("major", True):  # everyone notable, including those who ruled it out: a reversal is news
             jobs.append(("candidates", c["name"], cfg["candidate_query"].format(name=c["name"])))
     for s in senate["seats"]:
         jobs.append(("senate", s["key"], cfg["senate_query"].format(state=s["state"])))
@@ -423,6 +464,12 @@ def leader(d):
     return max(d, key=d.get) if d else None
 
 
+def clear_lead(d, th):
+    """A new leader counts only with a margin, so two names a point apart don't flip-flop alerts."""
+    top = sorted(d.values(), reverse=True)
+    return len(top) < 2 or top[0] - top[1] >= th.get("leader_margin_pts", 2)
+
+
 def detect(base, cur, th):
     """Automatic triggers: list of {type, text}. base is the snapshot at the last alert."""
     fired = []
@@ -431,7 +478,7 @@ def detect(base, cur, th):
             continue  # a failed source is a coverage problem, not a market move
         was = base.get("markets", {}).get(mid, {})
         label = next((m["label"] for m in CFG["markets"] if m["id"] == mid), mid)
-        if was and leader(now_m) != leader(was):
+        if was and leader(now_m) != leader(was) and clear_lead(now_m, th):
             fired.append({"type": "market leader", "text": f"{label}: new market leader {leader(now_m)} ({now_m[leader(now_m)]}%), previously {leader(was)} ({was.get(leader(was))}%)"})
         for name, pct in now_m.items():
             prev = was.get(name)
@@ -448,7 +495,7 @@ def detect(base, cur, th):
         was = base.get("primary", {}).get(party, {})
         if not now_p or not was:
             continue
-        if leader(now_p) != leader(was):
+        if leader(now_p) != leader(was) and clear_lead(now_p, th):
             fired.append({"type": "primary leader", "text": f"{PARTY_NAME[party]} primary polling: new leader {leader(now_p)} ({now_p[leader(now_p)]}%), previously {leader(was)}"})
         for name, pct in now_p.items():
             prev = was.get(name)
@@ -491,7 +538,7 @@ def write_digest(today, latest, fired, news, first_run, cov):
         w(f"- {m['label']}: {fmt_board(m)} ({srcs}; average of sources where both price a candidate)")
     ap = latest["approval"]
     if ap and ap.get("net") is not None:
-        w(f"- Trump approval: {ap['approve']}% approve / {ap['disapprove']}% disapprove, net {ap['net']:+.1f} ({ap['n_polls']} polls, {ap['window_days']} days, [VoteHub]({ap['source_url']}))")
+        w(f"- Trump approval: {ap['approve']}% approve / {ap['disapprove']}% disapprove, net {ap['net']:+.1f}, as of {ap['as_of']} ([{ap['source']}]({ap['source_url']}), {ap['method']})")
     else:
         w("- Trump approval: no average today")
     for party, p in (latest["primary"] or {}).items():
