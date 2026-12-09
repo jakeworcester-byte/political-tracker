@@ -88,71 +88,11 @@
  "ratings_source_url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
  "flip_votes": 0,
  "candidates": {
-  "D": [
-   "Todd Achilles"
-  ],
-  "R": [
-   "Jim Risch"
-  ]
+  "D": [],
+  "R": []
  },
- "poll": {
-  "average_margin": 4.0,
-  "average_label": "R+4.0",
-  "n_polls": 1,
-  "window_days": 45,
-  "latest": {
-   "pollster": "The Bullfinch Group",
-   "sponsors": [],
-   "partisan": null,
-   "start_date": "2026-08-04",
-   "end_date": "2026-08-07",
-   "sample_size": 608,
-   "population": "lv",
-   "margin": 4.0,
-   "margin_label": "R+4.0",
-   "answers": [
-    {
-     "choice": "Jim Risch",
-     "pct": 34.0
-    },
-    {
-     "choice": "Todd Achilles",
-     "pct": 30.0
-    },
-    {
-     "choice": "Matt Loesby",
-     "pct": 4.0
-    }
-   ],
-   "url": "https://www.thebullfinchgroup.com/post/for-immediate-release-independent-todd-achilles-within-4-points-among-likely-voters"
-  },
-  "polls": [
-   {
-    "pollster": "The Bullfinch Group",
-    "end_date": "2026-08-07",
-    "margin": 4.0,
-    "n": 608,
-    "population": "lv",
-    "partisan": null,
-    "url": "https://www.thebullfinchgroup.com/post/for-immediate-release-independent-todd-achilles-within-4-points-among-likely-voters",
-    "answers": [
-     {
-      "choice": "Jim Risch",
-      "pct": 34.0
-     },
-     {
-      "choice": "Todd Achilles",
-      "pct": 30.0
-     },
-     {
-      "choice": "Matt Loesby",
-      "pct": 4.0
-     }
-    ]
-   }
-  ]
- },
- "raw_poll_count": 1,
+ "poll": null,
+ "raw_poll_count": 0,
  "trend": "Stable",
  "signals": [],
  "site_url": "https://jakeworcester-byte.github.io/political-tracker/#race/SEN-ID",
@@ -426,6 +366,11 @@
    "date": "2026-12-03",
    "c": 4,
    "p": 4.0
+  },
+  {
+   "date": "2026-12-09",
+   "c": 4,
+   "p": null
   }
  ]
 }

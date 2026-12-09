@@ -140,7 +140,23 @@
  },
  "raw_poll_count": 1,
  "trend": "Stable",
- "signals": [],
+ "signals": [
+  {
+   "date": "2026-12-06",
+   "race": "HOU-CO-03",
+   "races": [
+    "HOU-CO-03"
+   ],
+   "type": "reporting",
+   "source": "Colorado Springs Gazette",
+   "lean": "unrated",
+   "title": "EDITORIAL: Jeff Hurd’s model for Colorado’s GOP",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ05mQ05UdzVjUjZuUk9DT196RmJfTEgzSTRkMkc5NG16UTNoYVVJWEhPUHlXQzA3dVg5dDJmWjJvZnFXSFc3V1VCRjA3dnpVMVBob3ZacVZDWkZuMHAwdUhnb05qOFpkbjkzTHo5LXJ6aFYxa2JzYU0wcFBjd1VNcHJn?oc=5",
+   "summary": "",
+   "relevant": true,
+   "via": "Google News"
+  }
+ ],
  "site_url": "https://jakeworcester-byte.github.io/political-tracker/#race/HOU-CO-03",
  "history": [
   {
@@ -410,6 +426,11 @@
   },
   {
    "date": "2026-12-03",
+   "c": 2,
+   "p": -1.0
+  },
+  {
+   "date": "2026-12-09",
    "c": 2,
    "p": -1.0
   }
