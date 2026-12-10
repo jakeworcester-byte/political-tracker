@@ -4,7 +4,7 @@
   const $app = document.getElementById("app");
   const $tabs = document.getElementById("tabs");
   const $footMeta = document.getElementById("foot-meta");
-  let DATA = null, HISTORY = null;
+  let DATA = null, HISTORY = null, FOOT_2026 = "";
   const raceCache = {};
   // Data lives in the tracker repo. When this page is served from the project path (or locally), read it
   // relatively; when served from the user site root (jakeworcester-byte.github.io/), read the raw files on main.
@@ -55,34 +55,49 @@
       if (!r.ok) throw new Error(`latest.json ${r.status}`);
       DATA = await r.json();
       fetch(dataUrl("history.json"), { cache: "no-store" }).then(x => x.ok ? x.json() : []).then(h => { HISTORY = h; if (location.hash.startsWith("#national") || location.hash === "#pre") route(); }).catch(() => {});
-      $footMeta.textContent = `Data as of ${new Date(DATA.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })}. Ratings compiled from the forecasters' published tables via Wikipedia; polls from VoteHub; markets from Polymarket. Built with Claude Code.`;
+      FOOT_2026 = `2026 data as of ${new Date(DATA.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })}. Ratings compiled from the forecasters' published tables via Wikipedia; polls from VoteHub; markets from Polymarket. Built with Claude Code.`;
       route();
     } catch (e) {
       $app.innerHTML = `<div class="error">Could not load data (${esc(e.message)}). Try again in a minute.</div>`;
     }
   }
 
-  function setTab(name) {
-    [...$tabs.querySelectorAll("a")].forEach(a => a.classList.toggle("active", a.dataset.tab === name));
+  // Two-level navigation: a year (2028 or the 2026 archive), then that year's pages.
+  const $subtabs = document.getElementById("subtabs");
+  const SUBTABS = {
+    "2028": [["2028", "Overview", "#2028"], ["president", "President", "#2028/president"], ["senate", "Senate", "#2028/senate"], ["alerts", "Alerts", "#2028/alerts"]],
+    "2026": [["overview", "Results", "#overview"], ["results", "Race detail", "#results"], ["brief", "Briefs", "#brief"], ["pre", "Pre-election", "#pre"]],
+  };
+  function setTab(top, sub) {
+    [...$tabs.querySelectorAll("a")].forEach(a => a.classList.toggle("active", a.dataset.tab === top));
+    const items = SUBTABS[top];
+    $subtabs.hidden = !items;
+    $subtabs.innerHTML = items ? items.map(([k, label, href]) => `<a href="${href}" class="${k === sub ? "active" : ""}">${label}</a>`).join("") : "";
   }
 
   function route() {
     if (!DATA) return;
-    const hash = location.hash.replace(/^#/, "") || "overview";
-    const [view, arg] = hash.split("/");
+    const hash = location.hash.replace(/^#/, "") || "2028";
+    const [view, arg, arg2] = hash.split("/");
+    $footMeta.textContent = view === "2028" ? "2028 data: Polymarket and Kalshi markets, Silver Bulletin's approval average, Wikipedia's primary polling tables and Senate page, and news searches. Built with Claude Code." : FOOT_2026;
     window.scrollTo({ top: 0 });
     switch (view) {
-      case "brief": setTab("brief"); return renderBrief();
-      case "briefs": setTab("brief"); return renderBriefArchive(arg);
-      case "pre": setTab("pre"); return renderPreElection();
-      case "senate": setTab("pre"); return renderChamber("Senate");
-      case "house": setTab("pre"); return renderChamber("House");
-      case "race": setTab("pre"); return renderRace(arg);
-      case "national": setTab("pre"); return renderNational();
-      case "early": setTab("pre"); return renderEarlyVote();
-      case "results": setTab("results"); return renderResults();
+      case "2028":
+        if (arg === "president") { setTab("2028", "president"); return render2028President(); }
+        if (arg === "senate") { setTab("2028", "senate"); return arg2 ? render2028SenateRace(arg2) : render2028Senate(); }
+        if (arg === "alerts") { setTab("2028", "alerts"); return render2028Alerts(arg2); }
+        setTab("2028", "2028"); return render2028Overview();
+      case "brief": setTab("2026", "brief"); return renderBrief();
+      case "briefs": setTab("2026", "brief"); return renderBriefArchive(arg);
+      case "pre": setTab("2026", "pre"); return renderPreElection();
+      case "senate": setTab("2026", "pre"); return renderChamber("Senate");
+      case "house": setTab("2026", "pre"); return renderChamber("House");
+      case "race": setTab("2026", "pre"); return renderRace(arg);
+      case "national": setTab("2026", "pre"); return renderNational();
+      case "early": setTab("2026", "pre"); return renderEarlyVote();
+      case "results": setTab("2026", "results"); return renderResults();
       case "about": setTab("about"); return renderAbout();
-      default: setTab("overview"); return renderOverview();
+      default: setTab("2026", "overview"); return renderOverview();
     }
   }
 
@@ -153,7 +168,7 @@
   async function renderOverview() {
     $app.innerHTML = `<h1>Results</h1><div class="loading">Loading…</div>`;
     await loadResults();
-    if (location.hash && location.hash !== "#overview") return;
+    if (location.hash !== "#overview") return;
     if (!RESULTS) { $app.innerHTML = `<h1>Results</h1><div class="callout">Results are not available right now. <a href="#pre">See the pre-election picture →</a></div>`; return; }
     const R = RESULTS, S = SCORE, h = R.house, s = R.senate, G = R.governors, races = R.races || {}, b = DATA.brief;
     const ss = s.seats_secured || { D: 0, R: 0, I: 0 }, nu = s.not_up || { D: 0, R: 0 };
@@ -555,13 +570,171 @@
     $app.innerHTML = `<h1>Past briefs</h1>${idx.dates.length ? `<div class="card"><ul class="list">${idx.dates.map(d => `<li><a href="#briefs/${d}" class="item-title">${fmtDate(d.slice(0, 10))}${d.endsWith("-pm") ? " (evening)" : ""}</a></li>`).join("")}</ul></div>` : '<div class="callout">No briefs archived yet.</div>'}`;
   }
 
+  // ------------------------------------------------------------------ 2028
+  let Y28 = null, Y28H = null;
+  async function load2028() {
+    if (!Y28) { try { const r = await fetch(dataUrl("2028/latest.json"), { cache: "no-store" }); Y28 = r.ok ? await r.json() : null; } catch (e) { Y28 = null; } }
+    if (!Y28H) { try { const r = await fetch(dataUrl("2028/history.json"), { cache: "no-store" }); Y28H = r.ok ? await r.json() : []; } catch (e) { Y28H = []; } }
+    return Y28;
+  }
+  const isHash = (prefix, exact) => exact ? location.hash === prefix : location.hash.startsWith(prefix);
+  const STATUS_LABEL = { declared: "Declared", exploring: "Exploratory committee", considering: "Reported considering", mentioned: "Widely mentioned", signaled_no: "Signaled not running", declined: "Ruled out", withdrew: "Withdrew" };
+  const SEAT_STATUS = { running: "Running", retiring: "Retiring", "other office": "Running for other office", undecided: "Undecided", appointee: "Appointed seat; special election" };
+  const srcLink = (url, label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>` : esc(label);
+
+  function boardBars(m, n = 6) {
+    if (!m || !m.board || !m.board.length) return `<div class="meta">No market prices today.</div>`;
+    const top = m.board[0].pct || 1;
+    const out = {}; ((Y28 && Y28.candidates) || []).filter(c => ["declined", "signaled_no", "withdrew"].includes(c.status)).forEach(c => { out[c.name.toLowerCase().replace(/[^a-z]/g, "")] = c.status; });
+    const flag = nm => { const st = out[nm.toLowerCase().replace(/[^a-z]/g, "")]; return st ? ` <span class="mk-flag" title="${esc(STATUS_LABEL[st])}">${st === "signaled_no" ? "signaled no" : "ruled out"}</span>` : ""; };
+    return `<div class="mk">${m.board.slice(0, n).map(b => `<div class="mk-row"><div class="mk-name">${esc(b.name)}${flag(b.name)}</div><div class="mk-bar"><span style="width:${Math.max(2, 100 * b.pct / Math.max(top, 50)).toFixed(1)}%"></span></div><div class="mk-pct">${b.pct < 1 ? "<1" : Math.round(b.pct)}%</div></div>`).join("")}</div>
+      <div class="meta">${m.sources.map(s => srcLink(s.url, s.source)).join(" · ")}${m.sources.length > 1 ? " · average where both price a candidate" : ""}</div>`;
+  }
+  function approvalSeries() {
+    const sb = Y28 && Y28.approval && Y28.approval.series;
+    if (sb && sb.length) return sb.slice(-180).map(p => ({ x: p.date, y: p.net }));
+    return (Y28H || []).filter(h => h.approval_net != null).map(h => ({ x: h.date, y: h.approval_net }));
+  }
+  const netFmt = v => v == null ? "n/a" : `${v > 0 ? "+" : ""}${v.toFixed(1)}`;
+  function alertCard(Y) {
+    if (Y.alert && Y.alert.date) return `<div class="card flag-card"><div class="label">Latest alert · ${fmtDate(Y.alert.date)}</div>${md(Y.alert.markdown.split(/\n## /).slice(0, 2).join("\n## ").replace(/^# .*\n/, ""))}<p><a href="#2028/alerts">All alerts →</a></p></div>`;
+    return `<div class="callout">No alerts yet. An alert goes out only when something significant happens: a candidate enters or exits, a market or polling leader changes, approval moves sharply, a Senate seat opens, or a rule or ruling changes how 2028 is run. <a href="#2028/alerts">How alerts work →</a></div>`;
+  }
+
+  async function render2028Overview() {
+    $app.innerHTML = `<h1>2028</h1><div class="loading">Loading…</div>`;
+    const Y = await load2028();
+    if (!isHash("#2028", true) && location.hash !== "") return;
+    if (!Y) { $app.innerHTML = `<h1>2028</h1><div class="callout">The 2028 tracker has not published data yet. <a href="#overview">See the 2026 midterm results →</a></div>`; return; }
+    const M = Y.markets || {}, ap = Y.approval, se = Y.senate || { seats: [] };
+    const open = se.seats.filter(s => s.status && s.status !== "running" && s.status !== "undecided");
+    const upD = se.seats.filter(s => s.party === "D").length, upR = se.seats.filter(s => s.party === "R").length;
+    const declared = (Y.candidates || []).filter(c => (c.status === "declared" || c.status === "exploring") && c.major !== false);
+    const minor = (Y.candidates || []).filter(c => (c.status === "declared" || c.status === "exploring") && c.major === false);
+    const series = approvalSeries();
+    $app.innerHTML = `
+      <h1>The 2028 race</h1>
+      <p class="sub">What prediction markets, polls and forecasters say, checked every morning. Updated ${new Date(Y.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })}. Not a forecast.</p>
+      ${alertCard(Y)}
+      <h2>Who markets favor</h2>
+      <div class="two three">
+        ${["dem_nominee", "rep_nominee", "winner"].filter(k => M[k]).map(k => `<div class="card"><div class="label">${esc(M[k].label)}</div>${boardBars(M[k], 5)}</div>`).join("")}
+      </div>
+      <p class="meta">Market prices are what traders pay for a contract that pays out if the person wins, read as an implied chance. They are not polls and not our estimate. <a href="#2028/president">Full presidential picture →</a></p>
+      <div class="cards" style="margin-top:12px">
+        <div class="card"><div class="label">Trump job approval</div><div class="big">${ap && ap.net != null ? netFmt(ap.net) : "n/a"}</div><div class="note">${ap && ap.net != null ? `net · ${ap.approve}% approve, ${ap.disapprove}% disapprove · ${srcLink(ap.source_url, ap.source)} average, ${fmtDate(ap.as_of)}` : "no approval average today"}</div>${series.length > 1 ? sparkline(series, false) : ""}</div>
+        <div class="card"><div class="label">Major declared candidates</div><div class="big">${declared.length}</div><div class="note">${declared.length ? declared.map(c => `${esc(c.name)} (${esc(c.party)})`).join(", ") : `No major candidate has declared yet${minor.length ? ` (${minor.length} minor ${minor.length === 1 ? "candidate has" : "candidates have"})` : ""}.`} <a href="#2028/president">Field →</a></div></div>
+        <div class="card"><div class="label">Senate 2028</div><div class="big">${se.seats.length} races</div><div class="note">Seats up now held by ${upD} D and ${upR} R. ${open.length} open or leaving so far. ${se.has_ratings ? "Forecaster ratings published." : "No forecaster ratings yet."} <a href="#2028/senate">All races →</a></div></div>
+      </div>
+      ${Y.triggers && Y.triggers.length ? `<h2>Thresholds crossed today</h2><div class="card"><ul class="list">${Y.triggers.map(t => `<li><div class="item-title">${esc(t.type)}</div><div class="item-meta">${esc(t.text)}</div></li>`).join("")}</ul></div>` : ""}
+      <p class="meta" style="margin-top:14px">Movement is measured against ${Y.last_alert ? `the last alert (${fmtDate(Y.last_alert)})` : `the baseline set on ${fmtDate(Y.baseline_date)}`}. Sources reporting today: ${Y.coverage.succeeded} of ${Y.coverage.attempted}${Y.coverage.failed_sources.length ? ` (failed: ${Y.coverage.failed_sources.map(esc).join(", ")})` : ""}.</p>`;
+  }
+
+  async function render2028President() {
+    $app.innerHTML = `<h1>President</h1><div class="loading">Loading…</div>`;
+    const Y = await load2028();
+    if (!isHash("#2028/president", true)) return;
+    if (!Y) { $app.innerHTML = `<h1>President</h1><div class="callout">No 2028 data yet.</div>`; return; }
+    const M = Y.markets || {}, P = Y.primary || {};
+    const byParty = p => (Y.candidates || []).filter(c => c.party === p);
+    const order = ["declared", "exploring", "considering", "mentioned", "signaled_no", "withdrew", "declined"];
+    const item = (c, p) => `<li><div class="item-title">${esc(c.name)} <span class="pill ${c.status === "declared" || c.status === "exploring" ? p : "gray"} sm">${esc(STATUS_LABEL[c.status] || c.status)}</span></div><div class="item-meta">${c.major === false ? "Minor candidate · " : ""}${esc(c.role || "")}${c.date ? ` · ${fmtDate(c.date)}` : ""}${c.note ? ` · ${esc(c.note)}` : ""}${c.url ? ` · ${srcLink(c.url, "source")}` : ""}</div></li>`;
+    const field = p => { const cs = byParty(p).sort((a, b) => (a.major === false) - (b.major === false) || order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name));
+      const main = cs.filter(c => ["declared", "exploring", "considering"].includes(c.status) && c.major !== false);
+      const groups = [["Widely mentioned", cs.filter(c => c.status === "mentioned")], ["Ruled out or signaled no", cs.filter(c => ["declined", "signaled_no", "withdrew"].includes(c.status))], ["Minor declared candidates", cs.filter(c => c.major === false)]];
+      if (!cs.length) return `<div class="meta">No one listed yet.</div>`;
+      return `${main.length ? `<ul class="list">${main.map(c => item(c, p)).join("")}</ul>` : `<div class="meta">No major figure has declared or said they are weighing a run.</div>`}
+        ${groups.filter(g => g[1].length).map(([t, g]) => `<details class="fold"><summary>${t} (${g.length})</summary><ul class="list">${g.map(c => item(c, p)).join("")}</ul></details>`).join("")}`; };
+    const pollCard = party => { const x = P[party]; if (!x) return `<div class="card"><div class="label">${party === "D" ? "Democratic" : "Republican"} primary polling</div><div class="meta">No polling average today.</div></div>`;
+      const top = x.average[0] ? x.average[0].pct : 1;
+      return `<div class="card"><div class="label">${party === "D" ? "Democratic" : "Republican"} primary polling</div>
+        <div class="mk">${x.average.slice(0, 7).map(a => `<div class="mk-row"><div class="mk-name">${esc(a.name)}</div><div class="mk-bar ${party}"><span style="width:${(100 * a.pct / Math.max(top, 40)).toFixed(1)}%"></span></div><div class="mk-pct">${Math.round(a.pct)}%</div></div>`).join("")}</div>
+        <div class="meta">Simple average of ${x.n_polls} national polls (last ${x.window_days} days, or the latest few); where a poll asked two versions, the first listed is used. ${x.latest_poll ? `Latest: ${esc(x.latest_poll.pollster)}, ${fmtDate(x.latest_poll.end_date)}.` : ""} ${srcLink(x.source_url, "Wikipedia polling table")}</div></div>`; };
+    $app.innerHTML = `
+      <h1>The presidential race</h1>
+      <p class="sub">Markets, polls, and who is in. The first primaries are more than a year away; early polls mostly measure name recognition.</p>
+      <h2>Markets</h2>
+      <div class="two three">${["dem_nominee", "rep_nominee", "winner"].filter(k => M[k]).map(k => `<div class="card"><div class="label">${esc(M[k].label)}</div>${boardBars(M[k], 8)}</div>`).join("")}</div>
+      ${M.party ? `<div class="card" style="margin-top:10px"><div class="label">${esc(M.party.label)}</div>${boardBars(M.party, 3)}</div>` : ""}
+      <h2>Primary polling</h2>
+      <div class="two">${pollCard("D")}${pollCard("R")}</div>
+      <h2>The field</h2>
+      <div class="two"><div class="card"><div class="label">Democrats</div>${field("D")}</div><div class="card"><div class="label">Republicans</div>${field("R")}</div></div>
+      ${byParty("I").length ? `<div class="card" style="margin-top:10px"><div class="label">Independent and third party</div>${field("I")}</div>` : ""}
+      ${(Y.calendar || []).length ? `<h2>Calendar and rules</h2><div class="card"><ul class="list">${Y.calendar.map(c => `<li><div class="item-title">${esc(c.title)}</div><div class="item-meta">${c.date ? esc(c.date) + " · " : ""}${esc(c.detail || "")}${c.url ? ` · ${srcLink(c.url, "source")}` : ""}</div></li>`).join("")}</ul></div>` : ""}
+      ${(Y.context || []).length ? `<h2>Rules, courts and Congress</h2><div class="card"><ul class="list">${Y.context.map(c => `<li><div class="item-title">${esc(c.title)}</div><div class="item-meta">${esc(c.detail || "")}${c.url ? ` · ${srcLink(c.url, "source")}` : ""}</div></li>`).join("")}</ul></div>` : ""}
+      <p class="meta" style="margin-top:12px">"Reported considering" and "widely mentioned" are what reputable outlets report, with a link; they are not our judgment of who will run.</p>`;
+  }
+
+  function seatClass(s) { return s.party === "D" ? "d-new" : s.party === "R" ? "r-new" : "o-new"; }
+  function seatLine(s) {
+    return `<b>${esc(s.state)}${s.special ? " (special)" : ""}</b>: ${esc(s.incumbent)} (${esc(s.party)}), ${esc(SEAT_STATUS[s.status] || s.status || "status not reported")}.${s.pres_2024 ? ` 2024 presidential: ${esc(s.pres_2024)}.` : ""}${s.consensus ? ` Consensus rating: ${esc(s.consensus)}.` : ""}`;
+  }
+  async function render2028Senate() {
+    $app.innerHTML = `<h1>Senate</h1><div class="loading">Loading…</div>`;
+    const Y = await load2028();
+    if (!isHash("#2028/senate", true)) return;
+    if (!Y || !Y.senate) { $app.innerHTML = `<h1>Senate</h1><div class="callout">No 2028 Senate data yet.</div>`; return; }
+    const se = Y.senate, seats = se.seats.slice().sort((a, b) => a.state.localeCompare(b.state));
+    const byAbbr = {}; seats.forEach(s => { byAbbr[s.key.split("-")[1]] = byAbbr[s.key.split("-")[1]] || s; });
+    const isOpen = s => s.status && s.status !== "running" && s.status !== "undecided";
+    const cells = Object.entries(TILES).map(([a, [c, r]]) => { const s = byAbbr[a];
+      return `<g class="tile ${s ? seatClass(s) : "none"}${s && isOpen(s) ? " flip" : ""}" data-st="${a}" tabindex="0"><title>${s ? seatLine(s).replace(/<[^>]+>/g, "") : a + ": no Senate race in 2028"}</title><rect x="${c * 20 + 1}" y="${r * 20 + 1}" width="18" height="18" rx="3"/><text x="${c * 20 + 10}" y="${r * 20 + 13.5}">${a}</text></g>`; }).join("");
+    const comp = se.composition;
+    $app.innerHTML = `
+      <h1>The 2028 Senate races</h1>
+      <p class="sub">${seats.length} seats are on the 2028 ballot. ${comp ? `The Senate now stands at ${esc(comp.text)} (${srcLink(comp.url, "source")}).` : ""} ${se.has_ratings ? `Ratings from ${se.forecasters.map(f => esc(f.name)).join(", ")}.` : "No forecaster has published 2028 Senate ratings yet; they will appear here when they do."}</p>
+      <div class="card">
+        <svg class="tiles" viewBox="0 0 220 160" role="img" aria-label="Map of 2028 Senate races">${cells}</svg>
+        <div class="legend"><span><i class="sw d-new"></i>Democratic seat up</span><span><i class="sw r-new"></i>Republican seat up</span><span><i class="sw none"></i>No race</span><span><i class="sw flip"></i>Open or leaving</span></div>
+        <div class="note" id="seat-detail">Tap a state for detail.</div>
+      </div>
+      <div class="filters subnav" id="seat-filter"><a href="javascript:void 0" data-f="all" class="on">All ${seats.length}</a><a href="javascript:void 0" data-f="open">Open or leaving</a><a href="javascript:void 0" data-f="D">Democratic seats</a><a href="javascript:void 0" data-f="R">Republican seats</a></div>
+      <div class="card"><ul class="list" id="seat-rows">${seats.map(s => `<li data-party="${esc(s.party)}" data-open="${isOpen(s) ? 1 : 0}">
+        <div class="seat-top"><div class="item-title">${esc(s.state)}${s.special ? ' <span class="pill gray sm">special</span>' : ""}</div><div>${s.consensus ? pill(s.consensus, "sm") : '<span class="meta">not rated</span>'}</div></div>
+        <div class="item-meta">${esc(s.incumbent)} ${partyPill(s.party)} · <b>${esc(SEAT_STATUS[s.status] || s.status || "Plans not reported")}</b>${s.status_note ? `: ${esc(s.status_note)}` : ""}${s.status_url ? ` · ${srcLink(s.status_url, "source")}` : ""} · 2024 pres. ${esc(s.pres_2024 || "n/a")}</div>
+        ${(s.challengers || []).length ? `<div class="item-meta">Field: ${s.challengers.map(c => `${esc(c.name)} (${esc(c.party)}, ${esc(c.status)})${c.url ? " " + srcLink(c.url, "↗") : ""}`).join("; ")}</div>` : ""}</li>`).join("")}</ul></div>
+      <p class="meta" style="margin-top:10px">Seat list and incumbents as of the last update to the tracker's config, checked against ${srcLink(se.source_url, "Wikipedia's 2028 Senate page")}. A status is shown only when reputable reporting says so. 2024 presidential margins give context, not a forecast.</p>`;
+    const det = document.getElementById("seat-detail");
+    $app.querySelectorAll(".tiles .tile").forEach(t => { const show = () => { const s = byAbbr[t.dataset.st]; $app.querySelectorAll(".tiles .tile.sel").forEach(x => x.classList.remove("sel")); t.classList.add("sel"); det.innerHTML = s ? seatLine(s) : `<b>${t.dataset.st}</b>: no Senate race in 2028.`; };
+      t.addEventListener("click", show); t.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } }); });
+    $app.querySelectorAll("#seat-filter a").forEach(a => a.addEventListener("click", () => {
+      $app.querySelectorAll("#seat-filter a").forEach(x => x.classList.toggle("on", x === a));
+      const f = a.dataset.f;
+      $app.querySelectorAll("#seat-rows li").forEach(tr => { tr.hidden = !(f === "all" || (f === "open" && tr.dataset.open === "1") || tr.dataset.party === f); });
+    }));
+  }
+  function render2028SenateRace() { location.hash = "#2028/senate"; }
+
+  async function render2028Alerts(date) {
+    $app.innerHTML = `<h1>Alerts</h1><div class="loading">Loading…</div>`;
+    if (date) {
+      try { const r = await fetch(dataUrl(`2028/alerts/${date}.md`), { cache: "no-store" }); const txt = r.ok ? await r.text() : "Alert not found."; $app.innerHTML = `<a class="back" href="#2028/alerts">← All alerts</a><div class="brief">${md(txt)}</div>`; } catch (e) { $app.innerHTML = `<div class="error">Could not load that alert.</div>`; }
+      return;
+    }
+    let idx = { dates: [] };
+    try { const r = await fetch(dataUrl("2028/alerts/index.json"), { cache: "no-store" }); if (r.ok) idx = await r.json(); } catch (e) { /* none yet */ }
+    if (!isHash("#2028/alerts", true)) return;
+    $app.innerHTML = `<h1>2028 alerts</h1>
+      <p class="sub">The tracker checks every morning and sends an alert only when something significant changes the 2028 picture. Quiet days send nothing.</p>
+      ${idx.dates.length ? `<div class="card"><ul class="list">${idx.dates.map(d => `<li><a href="#2028/alerts/${d.date}" class="item-title">${fmtDate(d.date)}: ${esc(d.title.replace(/^2028 alert:\s*/, ""))}</a><div class="item-meta">${esc(d.lead)}</div></li>`).join("")}</ul></div>` : '<div class="callout">No alerts yet.</div>'}
+      <h2>What triggers an alert</h2>
+      <div class="brief"><ul>
+        <li>A candidate declares, forms an exploratory committee, drops out, or rules out a run.</li>
+        <li>A new leader in either party's nomination market, the general-election market, or primary polling; or a large move for a leading name.</li>
+        <li>Trump's net approval average moves several points since the last alert.</li>
+        <li>A 2028 Senate incumbent retires or runs for other office, a major candidate enters a Senate race, or a forecaster publishes or changes a rating.</li>
+        <li>A party, court, Congress, or executive action changes how the 2028 election is run.</li>
+      </ul><p class="meta">Exact thresholds are in the tracker's <a href="https://github.com/jakeworcester-byte/political-tracker/blob/main/config/rubric.md" target="_blank" rel="noopener">rubric</a>.</p></div>`;
+  }
+
   // ------------------------------------------------------------------ about
   function renderAbout() {
     const c = DATA.coverage || {};
     $app.innerHTML = `
       <h1>About this tracker</h1>
       <div class="brief">
-        <p><strong>What it is.</strong> A daily, automated synthesis of what credible forecasters, public polls, prediction markets, and reporting say about the 2026 midterm elections, with movement over time. A cloud routine refreshes it every morning.</p>
+        <p><strong>What it is.</strong> An automated synthesis of what credible forecasters, public polls, prediction markets, and reporting say about US elections. Since December 2026 it follows the 2028 presidential race and all 35 Senate races on the 2028 ballot, checked every morning, with an alert only when something significant happens. The 2026 midterm tracker, including results and how the forecasts held up, is kept as an archive under "2026 midterms". The sources below describe the 2026 tracker; the 2028 sources are listed at the foot of each 2028 page.</p>
         <p><strong>What it is not.</strong> A forecast. Nothing here is a prediction by Jake or by the AI that assembles it. The consensus rating is the median of the forecasters' published calls; market numbers are prices, not probabilities we endorse.</p>
         <h2>Sources</h2>
         <ul>
