@@ -89,58 +89,8 @@
    "Michael Bouchard"
   ]
  },
- "poll": {
-  "average_margin": 0.0,
-  "average_label": "Even",
-  "n_polls": 1,
-  "window_days": 45,
-  "latest": {
-   "pollster": "Global Strategy Group",
-   "sponsors": [
-    "House Majority PAC"
-   ],
-   "partisan": "DEM",
-   "start_date": "2026-08-10",
-   "end_date": "2026-08-13",
-   "sample_size": 600,
-   "population": "lv",
-   "margin": 0.0,
-   "margin_label": "Even",
-   "answers": [
-    {
-     "choice": "Christina Hines",
-     "pct": 45.0
-    },
-    {
-     "choice": "Michael Bouchard",
-     "pct": 45.0
-    }
-   ],
-   "url": "https://hub.nationaljournal.com/welcome-to-the-trump-midterms"
-  },
-  "polls": [
-   {
-    "pollster": "Global Strategy Group",
-    "end_date": "2026-08-13",
-    "margin": 0.0,
-    "n": 600,
-    "population": "lv",
-    "partisan": "DEM",
-    "url": "https://hub.nationaljournal.com/welcome-to-the-trump-midterms",
-    "answers": [
-     {
-      "choice": "Christina Hines",
-      "pct": 45.0
-     },
-     {
-      "choice": "Michael Bouchard",
-      "pct": 45.0
-     }
-    ]
-   }
-  ]
- },
- "raw_poll_count": 1,
+ "poll": null,
+ "raw_poll_count": 0,
  "trend": "Stable",
  "signals": [],
  "site_url": "https://jakeworcester-byte.github.io/political-tracker/#race/HOU-MI-10",
@@ -419,6 +369,11 @@
    "date": "2026-12-09",
    "c": -2,
    "p": 0.0
+  },
+  {
+   "date": "2026-12-13",
+   "c": -2,
+   "p": null
   }
  ]
 }
