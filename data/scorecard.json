@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-09",
- "results_snapshot": "2026-12-09-am.json",
+ "run_date": "2026-12-13",
+ "results_snapshot": "2026-12-13-am.json",
  "ratings_frozen_from": "2026-11-03",
  "status": "ready",
  "competitive_called_pct": 100.0,
@@ -621,11 +621,11 @@
   "house": {
    "actual": {
     "D": 260,
-    "R": 173,
+    "R": 175,
     "I": 0,
     "Other": 0
    },
-   "called": 433,
+   "called": 435,
    "races": 435,
    "majority": 218,
    "forecasters": [
@@ -826,10 +826,17 @@
   ]
  },
  "polls": {
-  "races": 42,
-  "mean_abs_error": 4.4,
-  "mean_signed_error": -3.2,
+  "races": 44,
+  "mean_abs_error": 4.9,
+  "mean_signed_error": -3.8,
   "biggest_misses": [
+   {
+    "key": "HOU-CA-22",
+    "race": "CA-22",
+    "poll_avg": -10.0,
+    "actual": -36.4,
+    "error": -26.4
+   },
    {
     "key": "HOU-TX-15",
     "race": "TX-15",
@@ -848,8 +855,8 @@
     "key": "SEN-TX",
     "race": "Texas Senate",
     "poll_avg": -2.9,
-    "actual": -12.1,
-    "error": -9.2
+    "actual": -12.2,
+    "error": -9.3
    },
    {
     "key": "HOU-VA-02",
@@ -857,13 +864,6 @@
     "poll_avg": 0.0,
     "actual": -9.0,
     "error": -9.0
-   },
-   {
-    "key": "HOU-TX-34",
-    "race": "TX-34",
-    "poll_avg": -7.0,
-    "actual": -15.8,
-    "error": -8.8
    }
   ]
  },

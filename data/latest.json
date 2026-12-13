@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T11:09:08.186913+00:00",
- "run_date": "2026-12-09",
+ "generated_at": "2026-12-13T11:09:18.453879+00:00",
+ "run_date": "2026-12-13",
  "site_title": "Jake's Political Tracker",
  "disclaimer": "Not a forecast. A daily synthesis of what credible forecasters, public polls, prediction markets, and reporting say about the 2026 midterms, with movement over time.",
  "sources": {
@@ -72,7 +72,7 @@
    ],
    "source": "aggregates",
    "latest_poll_date": "2026-11-02",
-   "days_since_latest_poll": 37,
+   "days_since_latest_poll": 41,
    "polls_stale": true,
    "aggregates": [
     {
@@ -325,17 +325,7 @@
   },
   "house_seats": 435
  },
- "movers": [
-  {
-   "type": "poll shift",
-   "race": "National",
-   "name": "Presidential approval",
-   "text": "Net approval -30.8 -> -24.8",
-   "delta": 6.0,
-   "url": "https://jakeworcester-byte.github.io/political-tracker/#national",
-   "source": "VoteHub polls"
-  }
- ],
+ "movers": [],
  "races": [
   {
    "key": "SEN-AL",
@@ -556,7 +546,7 @@
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ak-poll-toplines.html"
     }
    },
-   "signal_count": 2
+   "signal_count": 1
   },
   {
    "key": "SEN-AR",
@@ -1485,7 +1475,7 @@
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ia-poll-toplines.html"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "SEN-KS",
@@ -2028,7 +2018,7 @@
     ]
    },
    "flip_votes": 0,
-   "raw_poll_count": 10,
+   "raw_poll_count": 8,
    "poll": null,
    "signal_count": 0
   },
@@ -2127,7 +2117,7 @@
     ]
    },
    "flip_votes": 0,
-   "raw_poll_count": 29,
+   "raw_poll_count": 28,
    "poll": {
     "average_margin": -5.3,
     "average_label": "D+5.3",
@@ -2156,7 +2146,7 @@
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html"
     }
    },
-   "signal_count": 3
+   "signal_count": 0
   },
   {
    "key": "SEN-MN",
@@ -2639,7 +2629,7 @@
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "SEN-NH",
@@ -2770,7 +2760,7 @@
      "url": "https://scholars.unh.edu/survey_center_polls/1011/"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "SEN-NJ",
@@ -3086,7 +3076,7 @@
     "R": []
    },
    "flip_votes": 11,
-   "raw_poll_count": 18,
+   "raw_poll_count": 16,
    "poll": null,
    "signal_count": 0
   },
@@ -3185,7 +3175,7 @@
     ]
    },
    "flip_votes": 5,
-   "raw_poll_count": 21,
+   "raw_poll_count": 20,
    "poll": {
     "average_margin": -3.9,
     "average_label": "D+3.9",
@@ -3660,7 +3650,7 @@
      "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/11/Resonance-final-SC-Poll-Memo-11-02-2026.pdf"
     }
    },
-   "signal_count": 0
+   "signal_count": 1
   },
   {
    "key": "SEN-SD",
@@ -4013,7 +4003,7 @@
     ]
    },
    "flip_votes": 4,
-   "raw_poll_count": 30,
+   "raw_poll_count": 29,
    "poll": {
     "average_margin": -2.9,
     "average_label": "D+2.9",
@@ -4536,7 +4526,7 @@
    "flip_votes": 0,
    "raw_poll_count": 5,
    "poll": null,
-   "signal_count": 0
+   "signal_count": 1
   },
   {
    "key": "HOU-AZ-01",
@@ -4956,7 +4946,7 @@
    "flip_votes": 10,
    "raw_poll_count": 0,
    "poll": null,
-   "signal_count": 0
+   "signal_count": 1
   },
   {
    "key": "HOU-AZ-08",
@@ -5136,7 +5126,7 @@
     ]
    },
    "flip_votes": 0,
-   "raw_poll_count": 2,
+   "raw_poll_count": 1,
    "poll": {
     "average_margin": 4.0,
     "average_label": "R+4.0",
@@ -6009,7 +5999,7 @@
      "url": "https://www.cpr.org/2026/10/23/could-democrats-make-gains-3rd-congressional-district/"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-CO-04",
@@ -6135,7 +6125,7 @@
      "url": "https://www.the-downballot.com/p/morning-digest-why-democrats-think-561"
     }
    },
-   "signal_count": 0
+   "signal_count": 2
   },
   {
    "key": "HOU-CO-05",
@@ -7358,7 +7348,7 @@
      "url": "https://pollvault.substack.com/p/levee-math"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-FL-15",
@@ -7890,9 +7880,9 @@
     "R": []
    },
    "flip_votes": 0,
-   "raw_poll_count": 1,
+   "raw_poll_count": 0,
    "poll": null,
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-FL-25",
@@ -9837,7 +9827,7 @@
     ]
    },
    "flip_votes": 8,
-   "raw_poll_count": 2,
+   "raw_poll_count": 1,
    "poll": {
     "average_margin": -8.0,
     "average_label": "D+8.0",
@@ -10048,37 +10038,8 @@
     ]
    },
    "flip_votes": 6,
-   "raw_poll_count": 1,
-   "poll": {
-    "average_margin": 0.0,
-    "average_label": "Even",
-    "n_polls": 1,
-    "window_days": 45,
-    "latest": {
-     "pollster": "Global Strategy Group",
-     "sponsors": [
-      "House Majority PAC"
-     ],
-     "partisan": "DEM",
-     "start_date": "2026-08-10",
-     "end_date": "2026-08-13",
-     "sample_size": 600,
-     "population": "lv",
-     "margin": 0.0,
-     "margin_label": "Even",
-     "answers": [
-      {
-       "choice": "Christina Hines",
-       "pct": 45.0
-      },
-      {
-       "choice": "Michael Bouchard",
-       "pct": 45.0
-      }
-     ],
-     "url": "https://hub.nationaljournal.com/welcome-to-the-trump-midterms"
-    }
-   },
+   "raw_poll_count": 0,
+   "poll": null,
    "signal_count": 0
   },
   {
@@ -12483,7 +12444,7 @@
    "flip_votes": 0,
    "raw_poll_count": 3,
    "poll": null,
-   "signal_count": 1
+   "signal_count": 2
   },
   {
    "key": "HOU-NY-23",
@@ -14788,7 +14749,7 @@
      "url": "https://www.muhlenberg.edu/muhlenberg-now/pa-7th-congressional-survey-october-2026/"
     }
    },
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-PA-08",
@@ -17629,7 +17590,7 @@
    "flip_votes": 10,
    "raw_poll_count": 0,
    "poll": null,
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-VA-05",
@@ -18350,7 +18311,7 @@
    "flip_votes": 9,
    "raw_poll_count": 0,
    "poll": null,
-   "signal_count": 1
+   "signal_count": 0
   },
   {
    "key": "HOU-WI-06",
@@ -18711,7 +18672,7 @@
  ],
  "national_signals": [
   {
-   "date": "2026-12-09",
+   "date": "2026-12-13",
    "race": "National",
    "races": [
     "National"
@@ -18719,13 +18680,13 @@
    "type": "reporting",
    "source": "New York Times Politics",
    "lean": "center-left",
-   "title": "Ocasio-Cortez’s Senate Bid Caps Her Arc From Insurgent to Insider",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html",
-   "summary": "The former waitress who took down an establishment incumbent and prized her outsider status has found her place in Congress and appears to want to stay there.",
+   "title": "TMZ Is Humanizing Congress, One iPhone Interview at a Time",
+   "url": "https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html",
+   "summary": "The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.",
    "relevant": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-13",
    "race": "National",
    "races": [
     "National"
@@ -18733,13 +18694,13 @@
    "type": "reporting",
    "source": "New York Times Politics",
    "lean": "center-left",
-   "title": "‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html",
-   "summary": "The progressive movement has momentum but no obvious front-runner for the next presidential contest after the congresswoman’s decision to run for the Senate.",
+   "title": "14 Numbers That Tell the Story of the 2026 Midterm Elections",
+   "url": "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html",
+   "summary": "A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.",
    "relevant": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-13",
    "race": "National",
    "races": [
     "National"
@@ -18747,13 +18708,13 @@
    "type": "reporting",
    "source": "New York Times Politics",
    "lean": "center-left",
-   "title": "What to Know About Trump’s Third-Country Deportations",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
-   "summary": "The Supreme Court will weigh the legality of a tactic that is central to the Trump administration’s mass deportation campaign.",
+   "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+   "summary": "Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.",
    "relevant": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-13",
    "race": "National",
    "races": [
     "National"
@@ -18761,27 +18722,13 @@
    "type": "reporting",
    "source": "New York Times Politics",
    "lean": "center-left",
-   "title": "How AOC Decided to Run for Senate Instead of for President",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
-   "summary": "The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.",
+   "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+   "summary": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
    "relevant": true
   },
   {
-   "date": "2026-12-09",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
-   "summary": "The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-09",
+   "date": "2026-12-13",
    "race": "National",
    "races": [
     "National"
@@ -18789,13 +18736,13 @@
    "type": "reporting",
    "source": "Wall Street Journal Politics",
    "lean": "center-right",
-   "title": "Sen. Elizabeth Warren (D., Mass) is set to argue in a speech Wednesday that the Jensen Huang saga highlights the dangers of allowing tech companies to self-regulate",
-   "url": "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f?mod=rss_socialpoliticsfeed",
-   "summary": "The incoming chair of the Senate Banking Committee, which oversees chip exports, laid out her most detailed AI policies.",
+   "title": "Republican candidates prevailed in House runoff elections held in Louisiana on Saturday, a rare piece of good news for the GOP, after it was swamped by a blue wave in the midterms",
+   "url": "https://www.wsj.com/politics/elections/democrats-finish-with-260-house-seats-after-gop-wins-final-races-in-louisiana-d9535f4c?mod=rss_socialpoliticsfeed",
+   "summary": "In taking back the majority, Democrats made major inroads into Republican strongholds in the South and Midwest, flipping dozens of seats.",
    "relevant": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-13",
    "race": "National",
    "races": [
     "National"
@@ -18803,13 +18750,154 @@
    "type": "reporting",
    "source": "NPR Politics",
    "lean": "center-left",
-   "title": "Legal and media coalition urges courts for access to denaturalization records",
-   "url": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
-   "summary": "The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help.",
+   "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+   "summary": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall their return.",
    "relevant": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-13",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "Pod Save America",
+   "lean": "left",
+   "title": "The Super Unintelligence of Trump’s AI Policy",
+   "url": "https://audioboom.com/posts/8991781",
+   "summary": "Tech journalist Kevin Roose joins Alex Wagner to wade through pile of sh*t that Jensen Huang and Nvidia have dumped on the rest of us. They dig into how Nvidia became the apex predator of Silicon Valley, the baffling loophole that allowed Chinese entities to access Nvidia chips, and the power strugg",
+   "relevant": false
+  },
+  {
+   "date": "2026-12-13",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "The Daily (NYT)",
+   "lean": "center-left",
+   "title": "2026 Was the Year of …",
+   "url": "https://www.nytimes.com/the-daily",
+   "summary": "As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived. On this episode,",
+   "relevant": false
+  },
+  {
+   "date": "2026-12-13",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NBC News",
+   "lean": "unrated",
+   "title": "Midterm Elections 2026: Congress Polls, Charts and More",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+   "summary": "",
+   "relevant": true,
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "New York Times Politics",
+   "lean": "center-left",
+   "title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
+   "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+   "summary": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "New York Times Politics",
+   "lean": "center-left",
+   "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+   "summary": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "New York Times Politics",
+   "lean": "center-left",
+   "title": "Trump Expands Use of Political Appointees Across Federal Government",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+   "summary": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "New York Times Politics",
+   "lean": "center-left",
+   "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+   "summary": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "Wall Street Journal Politics",
+   "lean": "center-right",
+   "title": "Congress needs to approve plans to replace a modest stone honoring Martin Luther King Jr., the Trump administration says, in contrast to many of the president’s projects",
+   "url": "https://www.wsj.com/politics/policy/to-replace-a-granite-slab-in-d-c-the-trump-administration-says-talk-to-congress-5a0b7a45?mod=rss_socialpoliticsfeed",
+   "summary": "Congress needs to approve plans to replace a modest stone honoring Martin Luther King Jr., officials say, in contrast to many of the president’s projects.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "Wall Street Journal Politics",
+   "lean": "center-right",
+   "title": "The Senate passed a stopgap spending bill late Friday to keep the government funded into March and avert a shutdown over the holidays",
+   "url": "https://www.wsj.com/politics/policy/senate-hits-speed-bump-in-passing-funding-bill-to-avert-shutdown-4b3a01c5?mod=rss_socialpoliticsfeed",
+   "summary": "The final vote had been held up for hours over a Florida senator’s demand to make daylight-saving time permanent.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "Wall Street Journal Politics",
+   "lean": "center-right",
+   "title": "Lawmakers from both parties are taking aim at Defense Secretary Pete Hegseth in a flurry of year-end legislation, marking an extraordinary rebuke of the Pentagon chief from a GOP-controlled Congress",
+   "url": "https://www.wsj.com/politics/national-security/hegseth-strategy-military-budget-9f2848aa?mod=rss_socialpoliticsfeed",
+   "summary": "Lawmakers are on track to limit the defense chief’s travel budget and stop him from renaming his department.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
    "race": "National",
    "races": [
     "National"
@@ -18817,13 +18905,167 @@
    "type": "reporting",
    "source": "NPR Politics",
    "lean": "center-left",
-   "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-   "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+   "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+   "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
    "relevant": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NPR Politics",
+   "lean": "center-left",
+   "title": "A majority of states will soon be led by Democratic governors",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors",
+   "summary": "In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NPR Politics",
+   "lean": "center-left",
+   "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+   "summary": "The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NPR Politics",
+   "lean": "center-left",
+   "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6070616/week-in-politics-government-spending-bill-passes-nvidia-ceo-testifies-to-house",
+   "summary": "We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-12",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "The Remnant (The Dispatch)",
+   "lean": "center-right",
+   "title": "The Cash Value of Ideas | Ruminant",
+   "url": "",
+   "summary": "We here at The Remnant know you’re just dying for more punditry about a possible government shutdown. Too bad, suckers! Jonah Goldberg will not oblige. Instead, he has served up a smorgasbord of ruminations on the new Israeli government, Bibi Netanyahu, genocide, Gadi Eisenkot, AOC, Chuck Schumer, D",
+   "relevant": false
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "New York Times Politics",
+   "lean": "center-left",
+   "title": "Democrats Embrace Generational Change — Just Not All at Once",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html",
+   "summary": "Democrats in Congress agreed to eventually impose term limits on committee leaders, but they also re-elected some of their longest-serving and oldest members for key posts.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "New York Times Politics",
+   "lean": "center-left",
+   "title": "Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
+   "summary": "The new map is the second time this month that Mississippi has capitalized on a weakened Voting Rights Act to increase the chances of flipping seats to Republicans.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "New York Times Politics",
+   "lean": "center-left",
+   "title": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html",
+   "summary": "Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "Wall Street Journal Politics",
+   "lean": "center-right",
+   "title": "Will the Senate avoid a government shutdown? Lawmakers’ biggest hurdle is the clock. And the Nvidia blame-game continues in Washington. Read more in today’s What’s News newsletter.",
+   "url": "https://www.wsj.com/politics/policy/the-senate-is-still-trying-to-avoid-a-government-shutdown-32c08932?mod=rss_socialpoliticsfeed",
+   "summary": "Plus, Trump’s 11th-hour Saudi nuclear deal demand, and a tech outage leaves some without access to their 401(k)s.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "Wall Street Journal Politics",
+   "lean": "center-right",
+   "title": "A lawyer for Federal Reserve governor Lisa Cook raised concerns Friday that a hearing at the White House on Monday looks like “an ambush” to build a criminal case against her",
+   "url": "https://www.wsj.com/politics/policy/lisa-cooks-lawyer-says-upcoming-white-house-hearing-could-be-an-ambush-1f26181a?mod=rss_socialpoliticsfeed",
+   "summary": "The Fed governor has said she won’t take part in Monday’s proceeding, citing concerns about fairness.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "Wall Street Journal Politics",
+   "lean": "center-right",
+   "title": "Commerce Secretary Howard Lutnick will battle with Senate lawmakers over his role in Nvidia’s chips being diverted to China, and he’s seeking to shift the blame to Treasury Secretary Scott Bessent",
+   "url": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc?mod=rss_socialpoliticsfeed",
+   "summary": "The commerce secretary has hired outside advisers and told lawmakers to scrutinize the Treasury secretary as he prepares for tough questions from committee.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "NPR Politics",
+   "lean": "center-left",
+   "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+   "summary": "The legislation extends most government funding at current levels for three months. Its passage came just hours ahead of a midnight shutdown deadline.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
    "race": "National",
    "races": [
     "National"
@@ -18831,13 +19073,55 @@
    "type": "punditry",
    "source": "National Review",
    "lean": "right",
-   "title": "Republicans Shouldn’t Give Away the Farm",
-   "url": "https://www.nationalreview.com/article/republicans-shouldn-t-give-away-the-farm",
-   "summary": "The Senate is ready to allow wasteful spending on food stamps for two more years in exchange for farm subsidies.",
+   "title": "Spanberger Sides with Teachers’ Unions Against Virginia Families",
+   "url": "https://www.nationalreview.com/article/spanberger-sides-with-teachers-unions-against-virginia-families",
+   "summary": "Unlike many Democratic leaders across the country, Virginia’s governor has opted out of a federal tax-credit scholarship program that would lower families’ educational costs.",
    "relevant": true
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "punditry",
+   "source": "The Dispatch",
+   "lean": "center-right",
+   "title": "Is Havana Syndrome Real?",
+   "url": "https://thedispatch.com/newsletter/morning/is-havana-syndrome-real/",
+   "summary": "Plus: the Senate votes today on a stopgap to avert a shutdown, Netanyahu’s tenure ends as Gadi Eisenkot is sworn in, and a tiny Christmas tree.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "punditry",
+   "source": "Silver Bulletin",
+   "lean": "center",
+   "title": "How popular is Donald Trump?",
+   "url": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin",
+   "summary": "Silver Bulletin approval ratings for President Trump — and all presidents since Truman.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "punditry",
+   "source": "Silver Bulletin",
+   "lean": "center",
+   "title": "How popular is the Iran War?",
+   "url": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
+   "summary": "Silver Bulletin approval ratings for the ongoing conflict.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
    "race": "National",
    "races": [
     "National"
@@ -18845,9 +19129,150 @@
    "type": "reporting",
    "source": "The Nevada Independent",
    "lean": "center",
-   "title": "Nevada officials want to reform data center tax breaks. The state just gave out $137M more.",
-   "url": "https://thenevadaindependent.com/article/nevada-officials-want-to-reform-data-center-tax-breaks-the-state-just-gave-out-137m-more",
-   "summary": "Monday's decision from the board of the Governor's Office of Economic marks the biggest tax break approved for data centers in a single day in more than a decade.",
+   "title": "Voter ID passed in Nevada. What other election changes might be in store ahead of the Legislature?",
+   "url": "https://thenevadaindependent.com/article/voted-id-passed-in-nevada-what-other-election-changes-might-be-in-store-ahead-of-the-legislature",
+   "summary": "Nevada Democrats are eyeing additional election reforms, many of which are aimed at boosting accessibility and transparency in the wake of the measure's passage. That includes changes to ballot curing and potentially free state IDs.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "Pod Save America",
+   "lean": "left",
+   "title": "Ossoff or OssON?",
+   "url": "https://audioboom.com/posts/8991474",
+   "summary": "Jon Ossoff cracks the door open to a possible presidential bid, while AOC closes hers, launching a campaign for Chuck Schumer's Senate seat instead. Jon and Dan handicap the likelihood of an Ossoff run and discusss the left's scramble to find a candidate to replace AOC in the 2028 field, before gett",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "The NPR Politics Podcast",
+   "lean": "center-left",
+   "title": "Third-country deportations examined at Supreme Court",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6073056/third-country-deportations-examined-at-supreme-court",
+   "summary": "The Supreme Court heard oral arguments challenging the third-country deportation policy that allows the federal government to deport people to countries where they have no ties. We look at the case and what's at stake. Then, the U.S.-China relationship will be under the microscope at the G20 summit ",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "Ruthless",
+   "lean": "right",
+   "title": "Mamdani’s Publicity Stunt Goes Off The Rails",
+   "url": "",
+   "summary": "Zohran Mamdani's big tax-the-rich event draws a thin crowd in Brooklyn, and the fellas tear into the socialist logic, a flight attendants' union boss's galaxy-brain take on money and the Maoists protesting outside. Plus, the Daily Caller's report on Anthony Fauci's messages with his special assistan",
+   "relevant": false
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "The Megyn Kelly Show",
+   "lean": "right",
+   "title": "J.Lo and Michelle Obama's Narcissist Podcast, Timberlake's Revealing New Doc, and Nicky Hilton's Apology, with Maureen Callahan | Ep. 1458",
+   "url": "https://www.siriusxm.com",
+   "summary": "Megyn Kelly is joined by Maureen Callahan, host of \"The Nerve,\" to discuss Jennifer Lopez and Ben Affleck’s toxic relationship shown in the 2024 documentary about them, J.Lo’s excessive narcissism on display, what the doc reveals about J.Lo's vibe now, J.Lo’s ridiculous interview with Michelle Obama",
+   "relevant": false
+  },
+  {
+   "date": "2026-12-11",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "reporting",
+   "source": "The Economist",
+   "lean": "unrated",
+   "title": "US midterms 2026: live results",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5veVBJOU1BQW5yR0p6MVlhaEMxZkZCQnVqNjZQemw4M0VJMEpsdmZnWWdmLW9EbWtyUUhFNjJrNnlWU3R4NGZOLWR6blp6RGlfby1QRzQ3UFlfNGNXNG9raWw2Rm95UXctMkN0UGM1c2FLQnZ3bVJhNnNR?oc=5",
+   "summary": "",
+   "relevant": true,
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-10",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "punditry",
+   "source": "Silver Bulletin",
+   "lean": "center",
+   "title": "The B team can’t replace AOC",
+   "url": "https://www.natesilver.net/p/the-b-team-cant-replace-aoc",
+   "summary": "There’s a lot of political talent on the left. But you aren’t guaranteed a slot in the finals if your best candidates don’t run. Plus, Still Counting EP16.",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-10",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "The NPR Politics Podcast",
+   "lean": "center-left",
+   "title": "Congress stares down another shutdown",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6071621/congress-stares-down-another-shutdown",
+   "summary": "Lawmakers have until Friday to fund the government. If they don't, the 119th Congress will oversee its fourth government shutdown. We look at the sticking points in the latest funding fight, and the likelihood of a fix. This episode: voting correspondent Miles Parks, congressional reporter Sam Gring",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-10",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "GD Politics (Galen Druke)",
+   "lean": "center",
+   "title": "Who Looks Most Electable In 2028?",
+   "url": "https://www.gdpolitics.com/p/who-looks-most-electable-in-2028",
+   "summary": "This is a free preview of a paid episode. To hear more, visit www.gdpolitics.com You’re invited to the GD Politics virtual holiday party ! Join me and some of your GD Politics faves on Sunday, December 20 at 7:30 p.m. ET for a livestream for paid subscribers at gdpolitics.com . Bring a festive drink",
+   "relevant": false
+  },
+  {
+   "date": "2026-12-10",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "Ruthless",
+   "lean": "right",
+   "title": "Why the DSA is panicking",
+   "url": "",
+   "summary": "AOC is skipping the White House to chase Chuck Schumer's Senate seat, and the fellas break down what that means for a Democratic bench already scrambling for 2028, from Zohran Mamdani's allies reportedly stress-testing a run he's constitutionally barred from to Abdul El-Sayed, Chris Van Hollen and t",
+   "relevant": true
+  },
+  {
+   "date": "2026-12-10",
+   "race": "National",
+   "races": [
+    "National"
+   ],
+   "type": "podcast",
+   "source": "Politics War Room",
+   "lean": "left",
+   "title": "400: Trump’s Long Winter with Mark McKinnon",
+   "url": "https://audioboom.com/posts/8990929",
+   "summary": "James and Mark drill down into the corruption saturating our political system, explain how it has compromised the Republican Party after actions by the president and his administration, and explore the post-midterm political landscape. Then, James and Al celebrate Pelosi’s legacy as Trump continues ",
    "relevant": true
   },
   {
@@ -18871,12 +19296,12 @@
     "National"
    ],
    "type": "podcast",
-   "source": "The Daily (NYT)",
+   "source": "The NPR Politics Podcast",
    "lean": "center-left",
-   "title": "Inside the Freakout Over Encryption",
-   "url": "https://www.nytimes.com/the-daily",
-   "summary": "In a set of coordinated warnings, America’s intelligence agencies and its major technology companies are sounding the alarm over the security of the encryption systems that protect money, messages and national security. Dustin Volz, a cybersecurity reporter for The New York Times, reveals what’s beh",
-   "relevant": false
+   "title": "SCOTUS weighs changing voter registration rules",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6070603/scotus-weighs-changing-voter-registration-rules",
+   "summary": "A Supreme Court case out of Arizona is testing the limits of states' power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections. We explain the case and discuss what's at stake. This episode: White House correspondent Deepa Shivar",
+   "relevant": true
   },
   {
    "date": "2026-12-09",
@@ -18891,357 +19316,6 @@
    "url": "",
    "summary": "For months, a single question has gripped Jonah Goldberg’s mind: Has the last fighter pilot been born? Although Jonah does not find an answer to that question on today’s Remnant, he learns plenty more about the state of U.S. drone development and the future of war. Tune in to listen to Jonah and Pen",
    "relevant": false
-  },
-  {
-   "date": "2026-12-09",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "The Megyn Kelly Show",
-   "lean": "right",
-   "title": "AOC 2028 Lane Rumblings, Biden Presidential Library Drama, Killer Tiger on the Loose: AM Update 12/9",
-   "url": "https://www.siriusxm.com",
-   "summary": "Alexandria Ocasio-Cortez’s Senate bid shakes up the 2028 presidential race as progressives scramble to find another candidate to champion their agenda. Former President Joe Biden’s foundation selects an existing public library in Wilmington, Delaware as the site of his presidential library - but the",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-09",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "NBC News",
-   "lean": "unrated",
-   "title": "Midterm Elections 2026: Congress Polls, Charts and More",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-   "summary": "",
-   "relevant": true,
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html",
-   "summary": "Democrats warned that the agreement would set a dangerous precedent and undermine decades of efforts to prevent the spread of nuclear weapons.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html",
-   "summary": "The New York progressive wasted little time in announcing her big 2028 decision.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "Ocasio-Cortez returned to a familiar restaurant for her Senate announcement.",
-   "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement",
-   "summary": "The congresswoman sat at a wooden table at the Queensboro in her video posted on social media.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html",
-   "summary": "A recent poll found Alexandria Ocasio-Cortez was viewed more favorably than either of New York’s sitting senators.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
-   "summary": "Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "AOC is Running for Senate. Who Could Replace Her in the House?",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html",
-   "summary": "Among the names that political insiders believe could run for Representative Alexandria Ocasio-Cortez’s seat are several members of the New York City Council.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "AOC’s Senate Run Could Set Up Pricey New York Democratic Primary",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html",
-   "summary": "Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go all-out to challenge her?",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
-   "summary": "Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been dominated by seniority.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "New York Democrats Start Clearing the Field for Ocasio-Cortez",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html",
-   "summary": "The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html",
-   "summary": "The city’s chapter of the Democratic Socialists of America had hoped that Representative Alexandria Ocasio-Cortez would run for president instead of the Senate.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "New York Times Politics",
-   "lean": "center-left",
-   "title": "Here’s the latest.",
-   "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
-   "summary": "The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "Wall Street Journal Politics",
-   "lean": "center-right",
-   "title": "The U.S. accused a Chinese executive of helping divert Nvidia chips to China and the White House communications director is stepping down. Read more in today’s What’s News newsletter:",
-   "url": "https://www.wsj.com/politics/policy/nvidia-chip-smuggling-case-widens-as-u-s-charges-chinese-executive-fd1247a5?mod=rss_socialpoliticsfeed",
-   "summary": "Plus, the White House communications director is stepping down, and the Senate struggles to pass a megabill as a government shutdown looms.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "Wall Street Journal Politics",
-   "lean": "center-right",
-   "title": "Steven Cheung, President Trump’s pugnacious longtime adviser and communications director, is leaving the White House at the start of the new year",
-   "url": "https://www.wsj.com/politics/trump-communications-director-steven-cheung-701d2794?mod=rss_socialpoliticsfeed",
-   "summary": "Steven Cheung has been a longtime adviser to the president and gained a reputation as a fierce defender of the administration.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "Wall Street Journal Politics",
-   "lean": "center-right",
-   "title": "President Trump will depart the White House on Saturday for Mar-a-Lago, his Florida club, and isn’t scheduled to return to Washington for more than three weeks, according to administration officials",
-   "url": "https://www.wsj.com/politics/policy/trump-to-spend-23-days-in-florida-longest-stretch-of-his-presidency-daa2220d?mod=rss_socialpoliticsfeed",
-   "summary": "The president will host world leaders in the Miami area and spend the holidays in Palm Beach.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "Wall Street Journal Politics",
-   "lean": "center-right",
-   "title": "Rep. Alexandria Ocasio-Cortez’s decision to seek a seat in the Senate, rather than the presidential nomination, opens a scramble to claim her populist mantle",
-   "url": "https://www.wsj.com/politics/elections/how-aoc-blew-the-2028-democratic-race-wide-open-3383dbae?mod=rss_socialpoliticsfeed",
-   "summary": "The New York congresswoman’s decision to seek a seat in the Senate opens a scramble to claim her populist mantle.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "NPR Politics",
-   "lean": "center-left",
-   "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-   "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "NPR Politics",
-   "lean": "center-left",
-   "title": "How AOC 'exploded the possibility' of who can be in politics",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
-   "summary": "NPR's Sacha Pfeiffer talks with journalist Rebecca Traister, who has covered Alexandria Ocasio-Cortez in Congress, about the announcement that she will run for Senate in 2028.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "NPR Politics",
-   "lean": "center-left",
-   "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
-   "summary": "Alexandria Ocasio Cortez put an end to speculation about her political future on Tuesday, announcing her plans to run for U.S. Senate in 2028.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "NPR Politics",
-   "lean": "center-left",
-   "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-   "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "NPR Politics",
-   "lean": "center-left",
-   "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-   "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-   "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "punditry",
-   "source": "Silver Bulletin",
-   "lean": "center",
-   "title": "How popular is the Iran War?",
-   "url": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
-   "summary": "Silver Bulletin approval ratings for the ongoing conflict.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "punditry",
-   "source": "Silver Bulletin",
-   "lean": "center",
-   "title": "How popular is Donald Trump?",
-   "url": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin",
-   "summary": "Silver Bulletin approval ratings for President Trump — and all presidents since Truman.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "punditry",
-   "source": "Center for NC Politics (Michael Bitzer)",
-   "lean": "center",
-   "title": "NC’s 2026 Election Analysis: Democrats Lead in Turnout, While Unaffiliated Voters Cast the Most Ballots",
-   "url": "https://ncpoliticscenter.substack.com/p/ncs-2026-election-analysis-democrats",
-   "summary": "North Carolina's 2026 election produced a significant departure from historical turnout patterns. A closer look also reveals an intriguing relationship between unaffiliated voters and Cooper’s vote.",
-   "relevant": true
   },
   {
    "date": "2026-12-08",
@@ -19300,35 +19374,6 @@
    "relevant": false
   },
   {
-   "date": "2026-12-08",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "The Economist",
-   "lean": "unrated",
-   "title": "US House of Representatives 2026: live results",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SeUJ6a1lZd0JSc2ppOW1mNHZtc01yaWVKS3RGWTZaQ0taTnFmaWRKWGxhMzhiVTZlOXRKMUxTMWU4VUc2OTBTTXlzNTRsTE9MM212YmFKdGdvbTdOeHFScE1CaERxc25mZzkteF9femtnNDRqbzlJ?oc=5",
-   "summary": "",
-   "relevant": true,
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-07",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "punditry",
-   "source": "National Review",
-   "lean": "right",
-   "title": "Congress’s Data Center Incoherence",
-   "url": "https://www.nationalreview.com/article/congress-s-data-center-incoherence",
-   "summary": "Build them or block them: Which is it?",
-   "relevant": true
-  },
-  {
    "date": "2026-12-07",
    "race": "National",
    "races": [
@@ -19369,160 +19414,6 @@
    "url": "",
    "summary": "As part of Jonah Goldberg’s relentless quest to avoid real work until the new year, he’s searched college libraries, honky-tonks, and hookah bars to compile a motley crew of December Remnant guests. Topping Jonah’s list of ne’er-do-wells is fan favorite David Bahnsen, who joins Jonah to chew the fat",
    "relevant": false
-  },
-  {
-   "date": "2026-12-06",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "reporting",
-   "source": "Wall Street Journal Politics",
-   "lean": "center-right",
-   "title": "Battle brewing: Several Democratic governors contemplating 2028 presidential bids got a chance to size each other up this weekend at the Democratic Governors Association’s winter meeting",
-   "url": "https://www.wsj.com/politics/elections/democratic-governors-mingleand-prepare-to-battle-in-presidential-primary-b82cbcd6?mod=rss_socialpoliticsfeed",
-   "summary": "A gathering that included likely future rivals remained mostly polite, but a family fight looms just around the corner.",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-06",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "Pod Save America",
-   "lean": "left",
-   "title": "How Democrats Can Meet The Moment",
-   "url": "https://audioboom.com/posts/8989033",
-   "summary": "Data whiz David Shor of Blue Rose Research joins Dan to break down what powered the Democrats’ biggest win since Watergate and why the party must stay laser-focused on affordability. They also cover the importance of message discipline across the ideological spectrum, why polling accuracy is no long",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-05",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "The Remnant (The Dispatch)",
-   "lean": "center-right",
-   "title": "Vance, the Hillbilly Obama | Ruminant",
-   "url": "",
-   "summary": "Just as the ancient Greeks traveled to Delphi to hear the oracle speak, so listeners can turn to the Ruminant to hear Jonah Goldberg prognosticate about 2028. Click play to hear Jonah muse about how we commemorate the dead, Jensen Huang, defensive briefings, pleading the Fifth, Trump and the GOP, po",
-   "relevant": false
-  },
-  {
-   "date": "2026-12-04",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "Pod Save America",
-   "lean": "left",
-   "title": "Two Huangs Don’t Make a Right",
-   "url": "https://audioboom.com/posts/8984689",
-   "summary": "Democrats and Republicans on the Senate Banking Committee grill Nvidia CEO Jensen Huang over his affair with an alleged Chinese spy accused of smuggling the company’s chips into China. Dan and Jon break down Huang’s pitiful testimony, discuss Commerce Secretary Howard Lutnick’s upcoming congressiona",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-04",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "The Ezra Klein Show",
-   "lean": "center-left",
-   "title": "We Outlawed Animal Cruelty. Except Where It’s Most Common.",
-   "url": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
-   "summary": "Most of us already know that the way we treat animals in industrial agriculture is wrong. In polls, Americans overwhelmingly find many standard factory farming practices unacceptable. But the system continues because it’s very out of sight, out of mind. So for our giving episode – a December traditi",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-04",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "The NPR Politics Podcast",
-   "lean": "center-left",
-   "title": "Senators grill Huang; SCOTUS talks about guns",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6064838/senators-grill-huang-scotus-talks-about-guns",
-   "summary": "Embattled NVIDIA CEO Jensen Huang faced tough bipartisan questioning from senators this week as they continue to investigate how AI chips his company makes ended up in China and elsewhere. We discuss what happened. Then, the Supreme Court heard oral arguments on whether assault-style rifles can be b",
-   "relevant": false
-  },
-  {
-   "date": "2026-12-03",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "The NPR Politics Podcast",
-   "lean": "center-left",
-   "title": "The brouhaha over BAAJA",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6063480/the-brouhaha-over-baaja",
-   "summary": "President Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA, today. It's being hailed by supporters as a massive effort to make it easier for energy projects to be built. But critics say the environmental impacts of the bill will do more harm than good. We unpack what the law",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-03",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "GD Politics (Galen Druke)",
-   "lean": "center",
-   "title": "How Bad Is The Nvidia Scandal For Trump?",
-   "url": "https://www.gdpolitics.com/p/how-bad-is-the-nvidia-scandal-for",
-   "summary": "This is a free preview of a paid episode. To hear more, visit www.gdpolitics.com The full episode is available to paid subscribers. Once you become a paid subscriber, you can connect your account to your preferred podcast player here . We sat down to record today’s podcast just as Nvidia CEO Jensen ",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-03",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "Ruthless",
-   "lean": "right",
-   "title": "The Looming Battle for the Republican Party",
-   "url": "",
-   "summary": "Ruthless breaks down JD Vance’s vision for 2028 and the growing battle between traditional conservatives and the populist wing over the future of the Republican Party. The fellas debate Vance’s economic message, his departure from conservative orthodoxy, and what Republicans need to win again. Plus,",
-   "relevant": true
-  },
-  {
-   "date": "2026-12-03",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "Politics War Room",
-   "lean": "left",
-   "title": "399: Getting Dirt On Republicans with Judd Legum & Mark McKinnon",
-   "url": "https://audioboom.com/posts/8984067",
-   "summary": "James and Al reflect on the passing of Warren Buffett and discuss Nvidia’s national security risk, the Democratic leadership, and the Epstein files before welcoming writer and founder of Popular Information Judd Legum. They expose the scope of MAGA’s corruption, looking at DOGE’s actions, the effect",
-   "relevant": false
-  },
-  {
-   "date": "2026-12-02",
-   "race": "National",
-   "races": [
-    "National"
-   ],
-   "type": "podcast",
-   "source": "The NPR Politics Podcast",
-   "lean": "center-left",
-   "title": "Dems look to exert newfound power",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061818/dems-look-to-exert-newfound-power",
-   "summary": "The midterms gave Democrats six new state-level trifectas: situations where they control the governorship and both houses of the state's legislature. How will they look to use their new majorities in the new year? This episode: voting correspondent Miles Parks, senior political correspondent Tamara ",
-   "relevant": true
   }
  ],
  "coverage": {
@@ -19532,16 +19423,16 @@
   "failed_sources": []
  },
  "brief": {
-  "date": "2026-12-09",
-  "title": "Election update: Wednesday, December 9 (morning)",
+  "date": "2026-12-13",
+  "title": "Election update: Sunday, December 13 (morning)",
   "edition": "am",
-  "slug": "2026-12-09",
-  "markdown": "# Election update: Wednesday, December 9 (morning)\n\n## Bottom line\n**AP has called MN-01 for Democrat Jake Johnson**, so the House now stands at 433 of 435 races called: D 260, R 173, with 218 needed for a majority ([House table](https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections)). Two races remain, the Louisiana runoffs on Saturday, Dec. 12. Every Senate race is called: D 56, R 44, counting seats not up ([Senate table](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections)). Governorships are final at D 30, R 20 of 50, counting the 14 states with no race this year, with six flips, all to Democrats ([governor table](https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections)). This update covers everything since the last one, on Dec. 3.\n\n## Called since the last update (Dec. 3)\n- **HOU-MN-01** (Lean R, flip, D gain): AP called the race for Jake Johnson (D) on Dec. 3 after the hand recount left him ahead of Rep. Brad Finstad (R) by 317 votes, CP24 reports, carrying AP's story ([CP24/AP](https://www.cp24.com/news/world/2026/12/04/democrat-wins-minnesota-us-house-district-following-recount-flipping-gop-held-seat/)). The State Canvassing Board certified the result on Dec. 8, MPR News reports ([MPR News](https://news.google.com/rss/articles/CBMivgFBVV95cUxNalNnLVYtQkpMNUNwb0hQMWdiNmFULWpOaXBhTVZIczBhbTlBajNGUjJyMHhzSEd4T0wwQkJlQXUzN1REX1VUMWhYUWdsVExmTkNDNE5HREFFdlBjY0xHeW1BQ2V3NlFQajVpb1AxczJkSEt3MUZhd3pqZGNEb2F4QWN3djhqU1FLam9CMnRFLTBCdzh5NU1XQ1F2RS1DamZRR0I1RkZ0RnctUEhvQU1haFRrbmp0a09oT0ZCbHVn?oc=5)), and Finstad released a statement acknowledging the loss, KTTC reports ([KTTC](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3JJM0xYZTZEeW84aVMxRmd4YzZaVFJ2SlNwZWdtRnE4MzZBdWREaV9aWGpWQzJ5dS1PX19LYWdWMWx6OVBTNWhoLWZCUjlHdVZOZTBnSnE3S3RBVDdOSU1JNjVwS0lRM1NvQXN4Nm5pdUcwc1B5SEhVU2pqVkQzam94UWVjN01JN0UtVGREeXJJdEFkdkdsM1ZzbThmNS00dm1CbWR0VEFpZVVCa1JN0gHDAUFVX3lxTE4zTDlLVUZoMVBCQnUtczk2OEs5Y3hvU3ZPWUQxTkpyQ0hkSkxVUHBNSzdxQU43RHVKWHE0U0Vqc1FKQ1N4SndSaGx6QmxEMGF4ZmhzYzRHQ3BOZGptRVF2a2xRSGsxVnU2eVhQSFNSTERGdmVudmhzaHBiUHNBRzd5Q09nRGxiYlUwU1Vsb192eURlSmZ3RXpzNzNQLWZqcEQ5aTZPQzlIUWRiV1hfMG05Nm94clJVamMzZjQ2N2pQWXRnSQ?oc=5)). Forecasters' final consensus was Lean R.\n\n## Still uncalled\n- **HOU-LA-05** (unrated): runoff Saturday, Dec. 12, between state Reps. Pat Moore (D) and Gabe Firment (R). Louisiana Republicans are working to shore up turnout ahead of the runoffs, The Hill reports ([The Hill](https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE0tTnVoNklwUUFUbEhrV1hiU056QjFWY3NQTGoyckJlMW1zajBHU1FYX0xhQ1NfQU1Tc2xDUS1fUUVXaGZEYk85Y2tkWnlrMllWZWdUQTJWYWE4Q2RkZzE2R05XU0U3ZG82aHprOGVZcjFJQ01xTjFfLWoyazI1N1pBOFFpM0Q2cGl0Qnc1ZEs3dw?oc=5)).\n- **HOU-LA-06** (unrated): runoff Dec. 12 between Chauna Banks (D) and Blake Miguez (R). ABC News describes both parties competing for the two deep-red seats in the last races of the midterms ([ABC News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXBVRlRfcm01YUR3M3hBdjc3aXdRbDZmbDBzWHlOS0tPNWVpTUduclhLT3N3VnpWU0pWRk42WE5RNUFKZmFnZG4zanlDQWhYbXdzcHhXZUxUaUl4ejVoVnVoTnNyWTZpZ2F5RXItSEpUa1drVEhuMl9PTEZIR1hGWXlMVWNLcmpQUEFra2J1SmpLVlNtVU02N0NOMHZueURmSWM2RWQ1RkpUOUHSAbABQVVfeXFMTnB1d3lXdGg3VlMxaWZyLUV2cXQzaXNhbkxJN0kwdmMxc0hXbnk3dWFzbFVmVFpkS0wzVkJhakdySWNIMUM3VE92Nmo4TDk1LTZRWXg2SFEwejhQN2piSmladE5wOUFpbEtPb0tIZDE3a2g1YXprUEZmTmhfOVVnMFdjUEROVkV2aTdMdWJNS09kTkdpZ0E4M2pxNlFtdG9FcnJiQm9CTkxaUk1kMTVnb1A?oc=5)).\n\n## Recounts and certification\n- **Ohio, Lucas County:** the county's top election officials offered to resign after the ballot-counting error, the Toledo Blade reports ([Toledo Blade](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2dTeDl4NlNwNHpUel9XeFU5X1VoRkhjWjNyQU4xZTFxeDlZRUY5RGNyMG9pVTc1Zk44Um5LaElXc3h2SkxIYTJXS2YzOHQ0Tnk5aXV5VVM1S0dqazJpOVIzdDgyQ1gwb25ySDFZNE9LOUo5bmNKNkZVRFdBMWM2SUlmS0R4bzVKSEN0ZzU2Qks5cDhmODFCQm1mS0s3STdZMVVTZndNUExMSWxldzN4Y0FsMTVMZUNOTTFlcDdmR202b09CWjY2bmtWQ3E?oc=5)), and state House leaders are defending Ohio's elections after the county certified the wrong candidate, the Ohio Capital Journal reports ([Ohio Capital Journal](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWnNjNUR5UkVUUFN6OWFCTDNVbFo4dVNNbU16eW4tV1RPYVUyUGFGa0VaUVVSeE9xOTFwTWpNeHhCa2FKMTU5V0UxcjgtYmR0bjk4NjROVlByWHhncmc4MWJGREVZMnNnV2d4SFEwMmFTY2VscGhmcE9GekJSenFKbmh1MDgzWWZvUUxfWDhMN1lHenJ1S25MOHJtT0xxc0tHd1VPZWxLV2YzT25mQndid1VMYVdnNGd6OUk5ZjA1OE1uZEYwdFBnVGQ0REZJVnVsU1pzNFhB?oc=5)). The District 44 recount result is not in today's leads.\n- **Ohio, OH-08:** Democrat Vanessa Enoch's recount request in the district she lost to Rep. Warren Davidson (R) is under way, WHIO reports ([WHIO](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY1lrME9DczdCTTlvTEFvb0p2aWYzYkFkZmRqem44aWVQZHFWdlBtaUtMaVJGZHE2b01tTlNSNjlRM2M1ckk2eFdHdVo1aUdsc0NHQXpfaWIyNXhjd1BzZkRBa2N6QWxmX2J5ZTVCV080blJ6OWRRS1BJWENnRFM3ZS1qQlJYNVhEUkNYSlliZHpEU0c5NGNrRGMtUnZuekhXZmFuYWM2dFk5Wmwzc0o4ZlUzWEVSbmJVT0ZLUEVhLU5JX3IyMVc5UFhMdEdxRmxTRC1zYjJUY1hUcVk?oc=5)); the race stays called for Davidson.\n- **Indiana:** state Senate Republican leader Garten kept his election lead after a recount, attorneys told the Indiana Capital Chronicle ([Indiana Capital Chronicle](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSjhUSU5xVENyanpKNVhHWnBSdGI0TW1KRnBDdGNCMjlHVFRBLVVrYnBMdVNyLWY5dW5uYWt4T3dOdm1SUzk2SGNId3hDV1pkM0tXZlZZRXNYRXBVTzVGYU9JLTRELWVwOXB1OG81dzJveWx4WTlJbnlDelVYWHFQdjJmeFdxZVR3dzQ3MVlldDdKUDZMZHZ2a2ZKSzlEUFo0M29KRkRiNjZYaTFkVEhBV1lEMWVCaU1WU2s1VlNUcFVRd2hvQzJBSEhlWjdOa1lM?oc=5)), and Democrats withdrew their petition in Senate District 45 after a recount showed too few changes to alter the outcome, FOX59 reports ([FOX59](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb3RBR19KSHF0clpQUnNJVVBmZkZlRXlTTFhJbUdPVjhGbXN6LUl6dVc3eHRZd25vZi1DM2Q1VjVrdnNCOW5uMGZvR1F6TWlrWlBFWmhQb01ONWxuT1VVZlJpR2tlQVBFdmszSUNvU3dMZ1NZVXc5U3NPZFA1ZXlyUFVfa1E0Qk5LMUY5c0tyVUEtR2swRnVJdzdSNVNVT28tVXZuMXM4SDVERExJSWIzNnNmRS1QcXlWSEFybk5mZzBNbUdtUFZBNNIBzgFBVV95cUxPQm5TQklmME8ydUpwVUVKTnhxMnFzQXdscXVjTHFLaEEtMnQzRWxfRHlGUlFWYnBoX1NfZzNyb1lPeV95Wm5sTGpyOGpQSFVucFd1NlBHLWdPUnJVM3lhSG1weGRzaG9TeGRBR2tYaTctanFpaDFfNTMwM2E4R0s0ejdzcnM0TE5wdDEtSVFHSzBYdnNyaFlwVFRlOEhRSVB0eTBZc2VReVA3dVp0dzZKWUpqNEV5SEVua00ybXE3US1PU0p1QkJ1bmFGUlhhUQ?oc=5)).\n- **Texas:** Democrats raised concerns about the fairness of the Collin County recount in a state House race separated by seven votes, KERA reports ([KERA](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQanpxeVFHMGkzZloyN3Z2T0VOUENkd2xGRHFlTFRlbVNiX1BsRUY3VDNycEdoOFpjb3VvNWhDaEdUWHFjeVFjQjdJR3h4dlktWXc4a19qOTFKcTJnWW1rNE5OVzVnaWhzUjRjb0lHNU5mYjNuYzd3TFdQSmVOVVJLeHJqRFpOMV9PNlI2SWNsd3U4SVBXRTAtamI0NERhYVdlUE02OXJjVko3ektWYk16YWZDbjQ2bUJka2ZINzA0WTlyZDhrR3BPMHZwWkRpLVR4eUtfWDFyYjg?oc=5)).\n- **Alaska:** the state's results report is unchanged since Nov. 23, with Peltola at 50.14% of first-choice votes ([state report](https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf)).\n\n## Legal and federal action\n- **Voter-fraud cases:** President Trump and his allies plan to pursue voter fraud cases in the year ahead despite their Election Day losses, Votebeat reports ([Votebeat](https://news.google.com/rss/articles/CBMilAFBVV95cUxPb1pwTTl6NEZDRzNxclltLUdWem9wU1BSanE4Uk9BTEdQeUhsRHB0cVlYQW9nWlZfQlhmdHV0bmxuaXR5QVZqelpKY19xQmtiNVUzV1VkYUpDWGFLeWs4Wl9CWVhVX09zVzZ1R3gyV0xqLXRDRHJ0MG0zZm1XZTM0TlpfWDd3S0lieng1OGtUV0xWdDJi?oc=5)).\n- **Federal dockets:** CourtListener shows filings in 36 election-related federal dockets since Dec. 6 ([CourtListener](https://www.courtlistener.com/docket/75279309/klein-v-dahlstrom/)).\n\n## What voters said\n- **Turnout drivers (analysis, center-left):** G. Elliott Morris's Strength In Numbers finds democracy and deportations were the biggest drivers of Democratic turnout and vote-switching ([Strength In Numbers](https://news.google.com/rss/articles/CBMid0FVX3lxTE9xVHRPSTZKZEV4eDZBVDExVGhCSzYwRVJZSEpzd21xSElqeW1WRlBNWkJrR0ZYeDhDdUEyZVFUTzVzaU9zU2ZiX0dxQWdybHU3NC12UnVGTTNPZUY3WWczVVpDVWdSRmx3UlVpMEc4MlgwSEJWdlc4?oc=5)).\n- **Approval (polls):** President Trump's net approval in the VoteHub polling average moved from -30.8 to -24.8 since the last run ([tracker](https://jakeworcester-byte.github.io/political-tracker/#national)). No new voter-file read from Ralston or Bitzer is in today's leads.\n\n## Lessons learned\nWeekly update, from the tracker's scorecard; every race rated Lean D to Lean R is now called ([scorecard](https://jakeworcester-byte.github.io/political-tracker/#results)):\n- **Forecasters:** the consensus rating was right in 141 races and wrong in 22, up one miss with MN-01 (Lean R, D won). Every listed miss was a race rated toward Republicans that Democrats won, and Democrats won 16 of the 17 races rated Tossup.\n- **By forecaster:** RealClearPolling scored highest, at 93.2% of non-Tossup calls, but left 33 Tossups; Silver Bulletin hit 89.0% with only 8. The Economist was lowest, at 84.5%.\n- **Polls:** with 42 tracked races now scored (up from 23), polls missed by 4.4 points on average, and 3.2 points of that was toward underestimating Democrats. The biggest miss is TX-15, where the average showed D+10.0 and the count shows D+24.6.\n- **Markets and governors are unchanged:** Polymarket's final prices gave Democrats 94.5% for the House and 76.5% for the Senate, and Democrats won both. The governor consensus got 32 of 34 non-Tossup races right, missing Kansas and Texas.\n\n## Coverage note\n- **Counting basis:** MN-01 came off the not-yet-called-by-AP list after confirming AP's Dec. 3 call. The site now shows the House at 433 of 435 called.\n- **Parser:** the House (435 rows) and Senate (35) tables parsed, and the health check is clean.\n- **Schedule:** updates now run only on Dec. 9, 13 (after the Louisiana runoffs) and 15 (final).\n- **Court records:** CourtListener used (4 requests; 36 election dockets, no new opinions).\n\nhttps://jakeworcester-byte.github.io/political-tracker/#results",
-  "published_at": "2026-12-09T11:12:31.534015+00:00",
+  "slug": "2026-12-13",
+  "markdown": "# Election update: Sunday, December 13 (morning)\n\n## Bottom line\n**Every House race is now called.** Republicans won both Louisiana runoffs on Saturday, AP reports, which sets the final House at D 260, R 175, an 85-seat Democratic majority ([AP via KNOE](https://www.knoe.com/2026/12/13/republicans-win-2-louisiana-runoffs-last-us-house-contests-midterms/); [House table](https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections)). Every Senate race is called: D 56, R 44, counting seats not up ([Senate table](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections)). Governorships are final at D 30, R 20 of 50, counting the 14 states with no race this year, with six flips, all to Democrats ([governor table](https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections)). Democrats flipped 49 House seats in all, CBS News counts ([CBS News](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdURNLUYxNXFnZWE2ektfNDRBQ09WcUltaVIxNnNWLXo0bDgxOHFNb0FkdmFXTElESUFKRHFUa2lMX1AtZVFwVGNUa2pNdU1pQTMzXzF1dVhXM2hVdXdjdUF5dllnZ1FZbXl0M3FLNThDaWFaTmx4OXdhUXREUXFHbGVR?oc=5)). This update covers everything since the last one, on Dec. 9.\n\n## Called since the last update (Dec. 9)\n- **HOU-LA-06** (unrated, flip, R gain): state Sen. Blake Miguez (R) defeated Chauna Banks (D), AP reports ([AP via KNOE](https://www.knoe.com/2026/12/13/republicans-win-2-louisiana-runoffs-last-us-house-contests-midterms/)). The seat was held by Rep. Cleo Fields (D) and was redrawn to Republicans' advantage after the Supreme Court's ruling on Louisiana's majority-Black district, NBC News reports ([NBC News](https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304)); the flip reflects the new map, not a swing against the rating. Miguez has 56.3% in the results table.\n- **HOU-LA-05** (unrated, R hold): state Rep. Gabe Firment (R) defeated state Rep. Pat Moore (D) for the seat Sen.-elect Julia Letlow is leaving, AP reports ([AP via KNOE](https://www.knoe.com/2026/12/13/republicans-win-2-louisiana-runoffs-last-us-house-contests-midterms/)).\n\n## Still uncalled\n- None. All 435 House races, 35 Senate races and 36 governor races are called.\n\n## Recounts and certification\n- **Indiana:** a recount confirmed the state Senate president's seat, Axios reports ([Axios](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdnc2VUd5d3BVUER0UVpCaVZMZnlpNm8wSnVyYVo5QlJlMFQ5bW5iWTk0LTN4aHJxZTMxY1Y2NmdVZEc3X0pCMHVEVXp4ckdjaVBMVVZGR2xqVVNIanlxUlA4Rnc2OWh6Sm40OGk3R2pMVU9PSHVrMDhzMTN6aDVmNTFON1lvblJIUi1ZWmhWV3JlVTlzamVhRWlSN0kwTkxJZVBSOHdQNzdjdw?oc=5)).\n- **Ohio, OH-08:** Democrat Vanessa Enoch requested a partial recount in the race she lost to Rep. Warren Davidson (R), WHIO reports ([WHIO](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY1lrME9DczdCTTlvTEFvb0p2aWYzYkFkZmRqem44aWVQZHFWdlBtaUtMaVJGZHE2b01tTlNSNjlRM2M1ckk2eFdHdVo1aUdsc0NHQXpfaWIyNXhjd1BzZkRBa2N6QWxmX2J5ZTVCV080blJ6OWRRS1BJWENnRFM3ZS1qQlJYNVhEUkNYSlliZHpEU0c5NGNrRGMtUnZuekhXZmFuYWM2dFk5Wmwzc0o4ZlUzWEVSbmJVT0ZLUEVhLU5JX3IyMVc5UFhMdEdxRmxTRC1zYjJUY1hUcVk?oc=5)); no result is in today's leads, and the race stays called for Davidson.\n- **Alaska:** the state's results report is unchanged since Nov. 23, with Peltola at 50.14% of first-choice votes ([state report](https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf)).\n\n## Legal and federal action\n- **California:** a judge will appoint a special master in the federal voting case, a setback to the Justice Department's bid to intervene quickly, ABC News reports ([ABC News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbU45bDBhZEtnZ3FUdkZFUS1oZGllcUpvZXdCOURNYUk4NWJPQUticG5JSnhlVUhqWGlJdVU1b2paaXVPVG1rMHpRTkFNN0l3QktXRjk4NmZfd2tTZWE4WVpmSnh3UWpQRUZhLTJQNVNhTkdyQV9OTU53QkxsWFRhdkRJeFNuaVNyMXJ1ZjB2SmdlY0JtU1lrS1lrSzZpZ3ZRaVpDV1NzOU10eFXSAbABQVVfeXFMTjFkSE9NRHltb3VkRUVJd1R2a2s4YUs4YnRBanp3NnQ0YjF2NjB1NnBLNWstemN3NEk2RlJzbUxTQ2ZFOUlhbi0tQkt1RVpSTGRzeFAyTmlLOFZ0VHFwQ2pSbGhGZFlBdUZtQmVwWVRWVnlKcXdzeFhKeTFTcmMxTGk5X21wNzc4OW8tZ2NZWWJ5bXNTMTkxeU1sVkczNGhmME9oZmlFMEJ3TVRqYmJYMm8?oc=5)).\n- **Federal dockets:** CourtListener shows filings in 35 election-related federal dockets since Dec. 10 ([CourtListener](https://www.courtlistener.com/docket/75279309/klein-v-dahlstrom/)).\n\n## What voters said\n- **The national picture:** The New York Times published its breakdown of how Americans voted in 2026 ([NYT](https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1Jxc0lSUzI0NVB6SGd3d0tlX2R1akVfdmR6ejBVcndPNTFkNS1EQ1ZkNmJsRGh1bHZjZmlzeW0ySjRxcnpuY1FNY0RncVBwX2J3SmRzaGZGUFRUaG5ndEdhLWo0VVdTQmI1SHFqLTJxUkhSZUhIekNpN3FqOHhYV09fRQ?oc=5)) and 14 numbers that tell the story of the midterms ([NYT](https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html)).\n- **Young voters:** college students turned out in Virginia's 2026 elections, VPM reports ([VPM](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0c4MlJzdko0VDd3ek9tMjQtMjYxWm1kTUQ1TWZMbWxRaTZiU2NYNmJVRjVGUlBhZFVhaFo2by13c0xRSWRMbDVhbmJOVTg4TlZIQU50eXVMMk9oTUN0eHVuRFVWdzNfaXR3ZWN0M2Rhcy16RHpORVExU3ZBa1F6Um9PVUFxdmFfenJrSjZuclRDc2pFUUJRbVNTVlJfdVg4VWR4VWl4bXVJb0l6S0JMdkJtWQ?oc=5)). No new voter-file read from Ralston or Bitzer is in today's leads.\n\n## Coverage note\n- **Parser:** the House (435 rows) and Senate (35) tables parsed, and the health check is clean; the table shows all 435 House races called, matching AP's report of the final runoffs.\n- **Schedule:** the final scheduled update runs Tuesday, Dec. 15.\n- **Court records:** CourtListener used (4 requests; 35 election dockets, no new opinions).\n\nhttps://jakeworcester-byte.github.io/political-tracker/#results",
+  "published_at": "2026-12-13T11:11:29.934367+00:00",
   "checks": []
  },
  "_previous_snapshot": {
-  "run_date": "2026-12-03",
+  "run_date": "2026-12-09",
   "national": {
    "generic_ballot": {
     "average_margin": -8.6,
@@ -19563,7 +19454,7 @@
     ],
     "source": "aggregates",
     "latest_poll_date": "2026-11-02",
-    "days_since_latest_poll": 31,
+    "days_since_latest_poll": 37,
     "polls_stale": true,
     "aggregates": [
      {
@@ -19607,55 +19498,55 @@
     "aggregates_updated": "2026-11-03"
    },
    "approval": {
-    "approve": 33.4,
-    "disapprove": 64.2,
-    "net": -30.8,
+    "approve": 36.2,
+    "disapprove": 61.0,
+    "net": -24.8,
     "n_polls": 5,
     "polls": [
      {
-      "pollster": "YouGov",
-      "end_date": "2026-11-23",
-      "approve": 35.0,
-      "disapprove": 63.0,
-      "n": 1360,
+      "pollster": "Prolific",
+      "end_date": "2026-12-01",
+      "approve": 33.0,
+      "disapprove": 65.0,
+      "n": 1509,
+      "population": "a",
+      "url": "https://www.prolific.com/polling/tracker-president-trump-approval"
+     },
+     {
+      "pollster": "Prolific",
+      "end_date": "2026-12-01",
+      "approve": 34.0,
+      "disapprove": 64.0,
+      "n": null,
       "population": "rv",
-      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_6RSfRkJ.pdf#page=19"
+      "url": "https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit"
      },
      {
       "pollster": "YouGov",
-      "end_date": "2026-11-23",
-      "approve": 33.0,
-      "disapprove": 63.0,
-      "n": 1623,
+      "end_date": "2026-11-30",
+      "approve": 37.0,
+      "disapprove": 60.0,
+      "n": 1633,
       "population": "a",
-      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_6RSfRkJ.pdf#page=19"
+      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econtoplines_pJSTasF.pdf"
+     },
+     {
+      "pollster": "ActiVote",
+      "end_date": "2026-11-30",
+      "approve": 36.0,
+      "disapprove": 59.0,
+      "n": 816,
+      "population": "rv",
+      "url": "https://www.activote.net/analysis/trumps-approval-falls-to-a-new-second-term-low/"
      },
      {
       "pollster": "Morning Consult",
-      "end_date": "2026-11-22",
-      "approve": 40.0,
+      "end_date": "2026-11-29",
+      "approve": 41.0,
       "disapprove": 57.0,
-      "n": 2201,
+      "n": 2205,
       "population": "rv",
-      "url": "https://eyokley.com/read/outlook-2026-11-23/?return=%2Fread%2F%23archive"
-     },
-     {
-      "pollster": "American Research Group",
-      "end_date": "2026-11-21",
-      "approve": 30.0,
-      "disapprove": 70.0,
-      "n": 1001,
-      "population": "rv",
-      "url": "https://americanresearchgroup.com/economy#11-21-2026"
-     },
-     {
-      "pollster": "American Research Group",
-      "end_date": "2026-11-21",
-      "approve": 29.0,
-      "disapprove": 68.0,
-      "n": 1100,
-      "population": "a",
-      "url": "https://americanresearchgroup.com/economy#11-21-2026"
+      "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/09/MCPI-PI-Weekly.html"
      }
     ]
    },
@@ -20429,38 +20320,7 @@
       "name": "Split Ticket"
      }
     },
-    "poll": {
-     "average_margin": 4.0,
-     "average_label": "R+4.0",
-     "n_polls": 1,
-     "window_days": 45,
-     "latest": {
-      "pollster": "The Bullfinch Group",
-      "sponsors": [],
-      "partisan": null,
-      "start_date": "2026-08-04",
-      "end_date": "2026-08-07",
-      "sample_size": 608,
-      "population": "lv",
-      "margin": 4.0,
-      "margin_label": "R+4.0",
-      "answers": [
-       {
-        "choice": "Jim Risch",
-        "pct": 34.0
-       },
-       {
-        "choice": "Todd Achilles",
-        "pct": 30.0
-       },
-       {
-        "choice": "Matt Loesby",
-        "pct": 4.0
-       }
-      ],
-      "url": "https://www.thebullfinchgroup.com/post/for-immediate-release-independent-todd-achilles-within-4-points-among-likely-voters"
-     }
-    }
+    "poll": null
    },
    {
     "key": "SEN-IL",
@@ -30256,37 +30116,7 @@
       "name": "RealClearPolling"
      }
     },
-    "poll": {
-     "average_margin": -8.0,
-     "average_label": "D+8.0",
-     "n_polls": 2,
-     "window_days": 21,
-     "latest": {
-      "pollster": "Bedrock Polling",
-      "sponsors": [
-       "The Next 50",
-       "Iron Workers International"
-      ],
-      "partisan": "DEM",
-      "start_date": "2026-08-07",
-      "end_date": "2026-08-10",
-      "sample_size": 866,
-      "population": "lv",
-      "margin": -8.0,
-      "margin_label": "D+8.0",
-      "answers": [
-       {
-        "choice": "Max Miller",
-        "pct": 35.0
-       },
-       {
-        "choice": "Brian Poindexter",
-        "pct": 43.0
-       }
-      ],
-      "url": "https://www.axios.com/2026/08/11/max-miller-ohio-brian-poindexter-democrats-2026"
-     }
-    }
+    "poll": null
    },
    {
     "key": "HOU-OH-08",

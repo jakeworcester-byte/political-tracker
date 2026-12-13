@@ -88,7 +88,23 @@
  "poll": null,
  "raw_poll_count": 0,
  "trend": "Stable",
- "signals": [],
+ "signals": [
+  {
+   "date": "2026-12-09",
+   "race": "HOU-AZ-06",
+   "races": [
+    "HOU-AZ-06"
+   ],
+   "type": "reporting",
+   "source": "Wisevoter",
+   "lean": "unrated",
+   "title": "Democrat JoAnna Mendoza Flips Arizona's 6th Congressional District From Republican Control",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXpGdFA4Y1JqWklWbWQzemVsUWZiWWEwcll5Z3pXVFJ0T19MZl85Q29abUlvRDVROUJHcVJkQ0U1S0tsT0NHTmR1bGlvX3dlRXNwQ3Z0aXNWLVQ0SnZDQm93OGVXcWhXRGtkOFBRTkJXTV9UQTg1OWJHT1dzU05LZUZvd1BsQQ?oc=5",
+   "summary": "",
+   "relevant": true,
+   "via": "Google News"
+  }
+ ],
  "site_url": "https://jakeworcester-byte.github.io/political-tracker/#race/HOU-AZ-06",
  "history": [
   {
@@ -363,6 +379,11 @@
   },
   {
    "date": "2026-12-09",
+   "c": -2,
+   "p": null
+  },
+  {
+   "date": "2026-12-13",
    "c": -2,
    "p": null
   }

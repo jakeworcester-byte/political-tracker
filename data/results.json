@@ -1,8 +1,8 @@
 {
- "run_date": "2026-12-09",
+ "run_date": "2026-12-13",
  "edition": "am",
- "generated_at": "2026-12-09T11:11:53.928476+00:00",
- "previous_snapshot": "2026-12-03-am",
+ "generated_at": "2026-12-13T11:10:02.447004+00:00",
+ "previous_snapshot": "2026-12-09-am",
  "ratings_frozen_from": "2026-11-03",
  "sources": {
   "house": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
@@ -12,14 +12,14 @@
  },
  "house": {
   "races": 435,
-  "called": 433,
+  "called": 435,
   "won": {
    "D": 260,
-   "R": 173,
+   "R": 175,
    "I": 0,
    "Other": 0
   },
-  "uncalled": 2,
+  "uncalled": 0,
   "reported": {
    "D": 0,
    "R": 0,
@@ -29,7 +29,7 @@
   "reported_count": 0,
   "won_incl_reported": {
    "D": 260,
-   "R": 173,
+   "R": 175,
    "I": 0,
    "Other": 0
   },
@@ -75,12 +75,10 @@
   "majority": 51
  },
  "newly_called": [
-  "HOU-MN-01"
- ],
- "uncalled_competitive": [
   "HOU-LA-05",
   "HOU-LA-06"
  ],
+ "uncalled_competitive": [],
  "pending_safe": [],
  "reverted_to_uncalled": [],
  "close_margins": [
@@ -106,26 +104,30 @@
   "HOU-NC-10",
   "HOU-SC-02",
   "HOU-OK-05",
+  "HOU-CA-23",
   "HOU-NC-08",
   "HOU-TX-02",
   "HOU-TN-07",
+  "HOU-TX-27",
   "HOU-AZ-08",
   "HOU-NC-06",
-  "HOU-TX-27",
   "HOU-GA-01",
-  "HOU-TX-05",
   "HOU-TX-32",
+  "HOU-TX-05",
   "HOU-TN-06",
   "HOU-AZ-05",
   "HOU-FL-18",
   "HOU-TX-22",
   "HOU-OH-08",
+  "HOU-CA-07",
   "HOU-FL-02",
   "HOU-GA-12",
   "HOU-TX-38",
   "HOU-MD-01",
   "HOU-TX-06",
   "HOU-OK-01",
+  "HOU-CA-04",
+  "HOU-CA-40",
   "HOU-TN-05"
  ],
  "reported_called": [],
@@ -1157,6 +1159,11 @@
    },
    {
     "snapshot": "2026-12-09-am",
+    "competitive_called": 103,
+    "new": 0
+   },
+   {
+    "snapshot": "2026-12-13-am",
     "competitive_called": 103,
     "new": 0
    }
@@ -2275,14 +2282,14 @@
      "name": "Mike McGuire",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 59.0,
      "winner": true
     },
     {
      "name": "James Gallagher",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 41.0,
      "winner": false
     }
    ],
@@ -2292,12 +2299,18 @@
     "name": "Mike McGuire",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 59.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Mike McGuire",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 59.0,
+    "winner": true
+   },
+   "margin_pts": 18.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2317,14 +2330,14 @@
      "name": "Jared Huffman",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 66.6,
      "winner": true
     },
     {
      "name": "Robin Littau",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 33.4,
      "winner": false
     }
    ],
@@ -2334,12 +2347,18 @@
     "name": "Jared Huffman",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 66.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Jared Huffman",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 66.6,
+    "winner": true
+   },
+   "margin_pts": 33.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2359,14 +2378,14 @@
      "name": "Ami Bera",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 58.8,
      "winner": true
     },
     {
      "name": "Robb Tucker",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 41.2,
      "winner": false
     }
    ],
@@ -2376,12 +2395,18 @@
     "name": "Ami Bera",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 58.8,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Ami Bera",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 58.8,
+    "winner": true
+   },
+   "margin_pts": 17.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2401,14 +2426,14 @@
      "name": "Eric Jones",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 52.5,
      "winner": true
     },
     {
      "name": "Mike Thompson",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 47.5,
      "winner": false
     }
    ],
@@ -2418,19 +2443,26 @@
     "name": "Eric Jones",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 52.5,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Eric Jones",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 52.5,
+    "winner": true
+   },
+   "margin_pts": 5.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
-   "rated_safe_now_close": false,
+   "rated_safe_now_close": true,
    "upset_watch": false,
    "won_against_rating": false,
    "flip": false,
+   "flagged_since": "2026-12-13 am",
    "reported_call": null
   },
   "HOU-CA-05": {
@@ -2443,14 +2475,14 @@
      "name": "Tom McClintock",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 55.6,
      "winner": true
     },
     {
      "name": "Michael Masuda",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 44.4,
      "winner": false
     }
    ],
@@ -2460,12 +2492,18 @@
     "name": "Tom McClintock",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 55.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Tom McClintock",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 55.6,
+    "winner": true
+   },
+   "margin_pts": 11.2,
+   "has_results": true,
    "final_rating": "Solid R",
    "final_score": 4,
    "competitive": false,
@@ -2485,14 +2523,14 @@
      "name": "Richard Pan",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 58.9,
      "winner": true
     },
     {
      "name": "Kevin Kiley",
      "party": "I",
      "party_label": "Independent",
-     "pct": null,
+     "pct": 41.1,
      "winner": false
     }
    ],
@@ -2502,12 +2540,18 @@
     "name": "Richard Pan",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 58.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Richard Pan",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 58.9,
+    "winner": true
+   },
+   "margin_pts": 17.8,
+   "has_results": true,
    "final_rating": "Solid D",
    "final_score": -4,
    "competitive": false,
@@ -2527,14 +2571,14 @@
      "name": "Doris Matsui",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 52.1,
      "winner": true
     },
     {
      "name": "Mai Vang",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 47.9,
      "winner": false
     }
    ],
@@ -2544,19 +2588,26 @@
     "name": "Doris Matsui",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 52.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Doris Matsui",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 52.1,
+    "winner": true
+   },
+   "margin_pts": 4.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
-   "rated_safe_now_close": false,
+   "rated_safe_now_close": true,
    "upset_watch": false,
    "won_against_rating": false,
    "flip": false,
+   "flagged_since": "2026-12-13 am",
    "reported_call": null
   },
   "HOU-CA-08": {
@@ -2569,14 +2620,14 @@
      "name": "John Garamendi",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 73.6,
      "winner": true
     },
     {
      "name": "Rudy Recile",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 26.4,
      "winner": false
     }
    ],
@@ -2586,12 +2637,18 @@
     "name": "John Garamendi",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 73.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "John Garamendi",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 73.6,
+    "winner": true
+   },
+   "margin_pts": 47.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2611,14 +2668,14 @@
      "name": "Josh Harder",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 67.3,
      "winner": true
     },
     {
      "name": "John McBride",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 32.7,
      "winner": false
     }
    ],
@@ -2628,12 +2685,18 @@
     "name": "Josh Harder",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 67.3,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Josh Harder",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 67.3,
+    "winner": true
+   },
+   "margin_pts": 34.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2653,14 +2716,14 @@
      "name": "Mark DeSaulnier",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 69.8,
      "winner": true
     },
     {
      "name": "Jeff Frese",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 30.2,
      "winner": false
     }
    ],
@@ -2670,12 +2733,18 @@
     "name": "Mark DeSaulnier",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 69.8,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Mark DeSaulnier",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 69.8,
+    "winner": true
+   },
+   "margin_pts": 39.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2695,14 +2764,14 @@
      "name": "Scott Wiener",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 53.3,
      "winner": true
     },
     {
      "name": "Connie Chan",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 46.7,
      "winner": false
     }
    ],
@@ -2712,12 +2781,18 @@
     "name": "Scott Wiener",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 53.3,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Scott Wiener",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 53.3,
+    "winner": true
+   },
+   "margin_pts": 6.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2737,14 +2812,14 @@
      "name": "Lateefah Simon",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 80.4,
      "winner": true
     },
     {
      "name": "Jamie Joyce",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 19.6,
      "winner": false
     }
    ],
@@ -2754,12 +2829,18 @@
     "name": "Lateefah Simon",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 80.4,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Lateefah Simon",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 80.4,
+    "winner": true
+   },
+   "margin_pts": 60.8,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2779,14 +2860,14 @@
      "name": "Adam Gray",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 62.9,
      "winner": true
     },
     {
      "name": "Kevin Lincoln",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 37.1,
      "winner": false
     }
    ],
@@ -2796,12 +2877,18 @@
     "name": "Adam Gray",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 62.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Adam Gray",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 62.9,
+    "winner": true
+   },
+   "margin_pts": 25.8,
+   "has_results": true,
    "final_rating": "Likely D",
    "final_score": -3,
    "competitive": true,
@@ -2821,14 +2908,14 @@
      "name": "Aisha Wahab",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 57.6,
      "winner": true
     },
     {
      "name": "Melissa Hernandez",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 42.4,
      "winner": false
     }
    ],
@@ -2838,12 +2925,18 @@
     "name": "Aisha Wahab",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 57.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Aisha Wahab",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 57.6,
+    "winner": true
+   },
+   "margin_pts": 15.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2863,14 +2956,14 @@
      "name": "Kevin Mullin",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 80.0,
      "winner": true
     },
     {
      "name": "Charles Hoelter",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 20.0,
      "winner": false
     }
    ],
@@ -2880,12 +2973,18 @@
     "name": "Kevin Mullin",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 80.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Kevin Mullin",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 80.0,
+    "winner": true
+   },
+   "margin_pts": 60.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2905,14 +3004,14 @@
      "name": "Sam Liccardo",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 78.0,
      "winner": true
     },
     {
      "name": "Peter Soulé",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 22.0,
      "winner": false
     }
    ],
@@ -2922,12 +3021,18 @@
     "name": "Sam Liccardo",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 78.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Sam Liccardo",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 78.0,
+    "winner": true
+   },
+   "margin_pts": 56.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2947,14 +3052,14 @@
      "name": "Ro Khanna",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 72.8,
      "winner": true
     },
     {
      "name": "Ritesh Tandon",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 27.2,
      "winner": false
     }
    ],
@@ -2964,12 +3069,18 @@
     "name": "Ro Khanna",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 72.8,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Ro Khanna",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 72.8,
+    "winner": true
+   },
+   "margin_pts": 45.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -2989,14 +3100,14 @@
      "name": "Zoe Lofgren",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 73.1,
      "winner": true
     },
     {
      "name": "Shane Lewis",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 26.9,
      "winner": false
     }
    ],
@@ -3006,12 +3117,18 @@
     "name": "Zoe Lofgren",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 73.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Zoe Lofgren",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 73.1,
+    "winner": true
+   },
+   "margin_pts": 46.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3031,14 +3148,14 @@
      "name": "Jimmy Panetta",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 72.1,
      "winner": true
     },
     {
      "name": "Peter Coe Verbica",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 27.9,
      "winner": false
     }
    ],
@@ -3048,12 +3165,18 @@
     "name": "Jimmy Panetta",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 72.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Jimmy Panetta",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 72.1,
+    "winner": true
+   },
+   "margin_pts": 44.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3073,14 +3196,14 @@
      "name": "Vince Fong",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 61.0,
      "winner": true
     },
     {
      "name": "Sandra Van Scotter",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 39.0,
      "winner": false
     }
    ],
@@ -3090,12 +3213,18 @@
     "name": "Vince Fong",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 61.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Vince Fong",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 61.0,
+    "winner": true
+   },
+   "margin_pts": 22.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3115,14 +3244,14 @@
      "name": "Jim Costa",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 65.1,
      "winner": true
     },
     {
      "name": "Kyle Kirkland",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 34.9,
      "winner": false
     }
    ],
@@ -3132,12 +3261,18 @@
     "name": "Jim Costa",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 65.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Jim Costa",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 65.1,
+    "winner": true
+   },
+   "margin_pts": 30.2,
+   "has_results": true,
    "final_rating": "Solid D",
    "final_score": -4,
    "competitive": false,
@@ -3157,14 +3292,14 @@
      "name": "Randy Villegas",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 68.2,
      "winner": true
     },
     {
      "name": "David Valadao",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 31.8,
      "winner": false
     }
    ],
@@ -3174,12 +3309,18 @@
     "name": "Randy Villegas",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 68.2,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Randy Villegas",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 68.2,
+    "winner": true
+   },
+   "margin_pts": 36.4,
+   "has_results": true,
    "final_rating": "Lean D",
    "final_score": -2,
    "competitive": true,
@@ -3199,14 +3340,14 @@
      "name": "Jay Obernolte",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 50.7,
      "winner": true
     },
     {
      "name": "Tessa Lynn Hodge",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 49.3,
      "winner": false
     }
    ],
@@ -3216,19 +3357,26 @@
     "name": "Jay Obernolte",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 50.7,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Jay Obernolte",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 50.7,
+    "winner": true
+   },
+   "margin_pts": 1.4,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
-   "rated_safe_now_close": false,
+   "rated_safe_now_close": true,
    "upset_watch": false,
    "won_against_rating": false,
    "flip": false,
+   "flagged_since": "2026-12-13 am",
    "reported_call": null
   },
   "HOU-CA-24": {
@@ -3241,14 +3389,14 @@
      "name": "Salud Carbajal",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 66.6,
      "winner": true
     },
     {
      "name": "Bob Smith",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 34.4,
      "winner": false
     }
    ],
@@ -3258,12 +3406,18 @@
     "name": "Salud Carbajal",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 66.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Salud Carbajal",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 66.6,
+    "winner": true
+   },
+   "margin_pts": 32.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3283,14 +3437,14 @@
      "name": "Raul Ruiz",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 66.2,
      "winner": true
     },
     {
      "name": "Joe Males",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 33.8,
      "winner": false
     }
    ],
@@ -3300,12 +3454,18 @@
     "name": "Raul Ruiz",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 66.2,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Raul Ruiz",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 66.2,
+    "winner": true
+   },
+   "margin_pts": 32.4,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3325,14 +3485,14 @@
      "name": "Jacqui Irwin",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 63.5,
      "winner": true
     },
     {
      "name": "Sam Gallucci",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 36.5,
      "winner": false
     }
    ],
@@ -3342,12 +3502,18 @@
     "name": "Jacqui Irwin",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 63.5,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Jacqui Irwin",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 63.5,
+    "winner": true
+   },
+   "margin_pts": 27.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3367,14 +3533,14 @@
      "name": "George T. Whitesides",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 64.2,
      "winner": true
     },
     {
      "name": "Jason Gibbs",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 35.8,
      "winner": false
     }
    ],
@@ -3384,12 +3550,18 @@
     "name": "George T. Whitesides",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 64.2,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "George T. Whitesides",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 64.2,
+    "winner": true
+   },
+   "margin_pts": 28.4,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3409,14 +3581,14 @@
      "name": "Judy Chu",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 69.6,
      "winner": true
     },
     {
      "name": "April Verlato",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 30.4,
      "winner": false
     }
    ],
@@ -3426,12 +3598,18 @@
     "name": "Judy Chu",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 69.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Judy Chu",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 69.6,
+    "winner": true
+   },
+   "margin_pts": 39.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3451,14 +3629,14 @@
      "name": "Luz Rivas",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 57.3,
      "winner": true
     },
     {
      "name": "Angelica Dueñas",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 42.7,
      "winner": false
     }
    ],
@@ -3468,12 +3646,18 @@
     "name": "Luz Rivas",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 57.3,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Luz Rivas",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 57.3,
+    "winner": true
+   },
+   "margin_pts": 14.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3493,14 +3677,14 @@
      "name": "Laura Friedman",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 77.6,
      "winner": true
     },
     {
      "name": "Scott Meyers",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 22.4,
      "winner": false
     }
    ],
@@ -3510,12 +3694,18 @@
     "name": "Laura Friedman",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 77.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Laura Friedman",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 77.6,
+    "winner": true
+   },
+   "margin_pts": 55.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3535,14 +3725,14 @@
      "name": "Gil Cisneros",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 66.4,
      "winner": true
     },
     {
      "name": "Eric Ching",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 33.6,
      "winner": false
     }
    ],
@@ -3552,12 +3742,18 @@
     "name": "Gil Cisneros",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 66.4,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Gil Cisneros",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 66.4,
+    "winner": true
+   },
+   "margin_pts": 32.8,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3577,14 +3773,14 @@
      "name": "Brad Sherman",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 67.1,
      "winner": true
     },
     {
      "name": "Larry Thompson",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 32.9,
      "winner": false
     }
    ],
@@ -3594,12 +3790,18 @@
     "name": "Brad Sherman",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 67.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Brad Sherman",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 67.1,
+    "winner": true
+   },
+   "margin_pts": 34.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3619,14 +3821,14 @@
      "name": "Pete Aguilar",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 69.1,
      "winner": true
     },
     {
      "name": "Stephanie Vargas",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 30.9,
      "winner": false
     }
    ],
@@ -3636,12 +3838,18 @@
     "name": "Pete Aguilar",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 69.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Pete Aguilar",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 69.1,
+    "winner": true
+   },
+   "margin_pts": 38.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3661,14 +3869,14 @@
      "name": "Angela Gonzales-Torres",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 62.2,
      "winner": true
     },
     {
      "name": "Jimmy Gomez",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 37.8,
      "winner": false
     }
    ],
@@ -3678,12 +3886,18 @@
     "name": "Angela Gonzales-Torres",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 62.2,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Angela Gonzales-Torres",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 62.2,
+    "winner": true
+   },
+   "margin_pts": 24.4,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3703,14 +3917,14 @@
      "name": "Norma Torres",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 66.9,
      "winner": true
     },
     {
      "name": "Mike Cargile",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 33.1,
      "winner": false
     }
    ],
@@ -3720,12 +3934,18 @@
     "name": "Norma Torres",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 66.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Norma Torres",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 66.9,
+    "winner": true
+   },
+   "margin_pts": 33.8,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3745,14 +3965,14 @@
      "name": "Ted Lieu",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 73.0,
      "winner": true
     },
     {
      "name": "Houston Brignano",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 27.0,
      "winner": false
     }
    ],
@@ -3762,12 +3982,18 @@
     "name": "Ted Lieu",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 73.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Ted Lieu",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 73.0,
+    "winner": true
+   },
+   "margin_pts": 46.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3787,14 +4013,14 @@
      "name": "Sydney Kamlager-Dove",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 60.8,
      "winner": true
     },
     {
      "name": "Samantha Mota",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 39.2,
      "winner": false
     }
    ],
@@ -3804,12 +4030,18 @@
     "name": "Sydney Kamlager-Dove",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 60.8,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Sydney Kamlager-Dove",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 60.8,
+    "winner": true
+   },
+   "margin_pts": 21.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3829,14 +4061,14 @@
      "name": "Hilda Solis",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 67.5,
      "winner": true
     },
     {
      "name": "Pedro Casas",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 32.5,
      "winner": false
     }
    ],
@@ -3846,12 +4078,18 @@
     "name": "Hilda Solis",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 67.5,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Hilda Solis",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 67.5,
+    "winner": true
+   },
+   "margin_pts": 35.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3871,14 +4109,14 @@
      "name": "Mark Takano",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 69.5,
      "winner": true
     },
     {
      "name": "Steve Manos",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 30.5,
      "winner": false
     }
    ],
@@ -3888,12 +4126,18 @@
     "name": "Mark Takano",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 69.5,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Mark Takano",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 69.5,
+    "winner": true
+   },
+   "margin_pts": 39.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3913,14 +4157,14 @@
      "name": "Ken Calvert",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 52.5,
      "winner": true
     },
     {
      "name": "Young Kim",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 47.5,
      "winner": false
     }
    ],
@@ -3930,19 +4174,26 @@
     "name": "Ken Calvert",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 52.5,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Ken Calvert",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 52.5,
+    "winner": true
+   },
+   "margin_pts": 5.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
-   "rated_safe_now_close": false,
+   "rated_safe_now_close": true,
    "upset_watch": false,
    "won_against_rating": false,
    "flip": false,
+   "flagged_since": "2026-12-13 am",
    "reported_call": null
   },
   "HOU-CA-41": {
@@ -3955,14 +4206,14 @@
      "name": "Linda Sánchez",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 67.6,
      "winner": true
     },
     {
      "name": "Mitch Clemmons",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 32.4,
      "winner": false
     }
    ],
@@ -3972,12 +4223,18 @@
     "name": "Linda Sánchez",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 67.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Linda Sánchez",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 67.6,
+    "winner": true
+   },
+   "margin_pts": 35.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -3997,14 +4254,14 @@
      "name": "Robert Garcia",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 62.0,
      "winner": true
     },
     {
      "name": "Brian Burley",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 38.0,
      "winner": false
     }
    ],
@@ -4014,12 +4271,18 @@
     "name": "Robert Garcia",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 62.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Robert Garcia",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 62.0,
+    "winner": true
+   },
+   "margin_pts": 24.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -4039,14 +4302,14 @@
      "name": "Maxine Waters",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 83.0,
      "winner": true
     },
     {
      "name": "Cristian Morales",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 17.0,
      "winner": false
     }
    ],
@@ -4056,12 +4319,18 @@
     "name": "Maxine Waters",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 83.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Maxine Waters",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 83.0,
+    "winner": true
+   },
+   "margin_pts": 66.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -4081,14 +4350,14 @@
      "name": "Nanette Barragán",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 81.8,
      "winner": true
     },
     {
      "name": "Genevieve Angel",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 18.2,
      "winner": false
     }
    ],
@@ -4098,12 +4367,18 @@
     "name": "Nanette Barragán",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 81.8,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Nanette Barragán",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 81.8,
+    "winner": true
+   },
+   "margin_pts": 63.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -4123,14 +4398,14 @@
      "name": "Derek Tran",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 61.0,
      "winner": true
     },
     {
      "name": "Chuong Vo",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 39.0,
      "winner": false
     }
    ],
@@ -4140,12 +4415,18 @@
     "name": "Derek Tran",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 61.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Derek Tran",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 61.0,
+    "winner": true
+   },
+   "margin_pts": 22.0,
+   "has_results": true,
    "final_rating": "Solid D",
    "final_score": -4,
    "competitive": false,
@@ -4165,14 +4446,14 @@
      "name": "Lou Correa",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 71.6,
      "winner": true
     },
     {
      "name": "David Pan",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 28.4,
      "winner": false
     }
    ],
@@ -4182,12 +4463,18 @@
     "name": "Lou Correa",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 71.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Lou Correa",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 71.6,
+    "winner": true
+   },
+   "margin_pts": 43.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -4207,14 +4494,14 @@
      "name": "Dave Min",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 58.6,
      "winner": true
     },
     {
      "name": "Jenny Le Roux",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 41.4,
      "winner": false
     }
    ],
@@ -4224,12 +4511,18 @@
     "name": "Dave Min",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 58.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Dave Min",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 58.6,
+    "winner": true
+   },
+   "margin_pts": 17.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -4249,14 +4542,14 @@
      "name": "Marni von Wilpert",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 59.9,
      "winner": true
     },
     {
      "name": "Jim Desmond",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 40.1,
      "winner": false
     }
    ],
@@ -4266,12 +4559,18 @@
     "name": "Marni von Wilpert",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 59.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Marni von Wilpert",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 59.9,
+    "winner": true
+   },
+   "margin_pts": 19.8,
+   "has_results": true,
    "final_rating": "Likely D",
    "final_score": -3,
    "competitive": true,
@@ -4291,14 +4590,14 @@
      "name": "Mike Levin",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 59.6,
      "winner": true
     },
     {
      "name": "Armen Kurdian",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 40.4,
      "winner": false
     }
    ],
@@ -4308,12 +4607,18 @@
     "name": "Mike Levin",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 59.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Mike Levin",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 59.6,
+    "winner": true
+   },
+   "margin_pts": 19.2,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -4333,14 +4638,14 @@
      "name": "Scott Peters",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 63.8,
      "winner": true
     },
     {
      "name": "Steve Cohen",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 36.2,
      "winner": false
     }
    ],
@@ -4350,12 +4655,18 @@
     "name": "Scott Peters",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 63.8,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Scott Peters",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 63.8,
+    "winner": true
+   },
+   "margin_pts": 27.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -4375,14 +4686,14 @@
      "name": "Sara Jacobs",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 66.3,
      "winner": true
     },
     {
      "name": "Ricardo Cabrera",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 33.7,
      "winner": false
     }
    ],
@@ -4392,12 +4703,18 @@
     "name": "Sara Jacobs",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 66.3,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Sara Jacobs",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 66.3,
+    "winner": true
+   },
+   "margin_pts": 32.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -4417,14 +4734,14 @@
      "name": "Juan Vargas",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 71.9,
      "winner": true
     },
     {
      "name": "Jeff Belle",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 28.1,
      "winner": false
     }
    ],
@@ -4434,12 +4751,18 @@
     "name": "Juan Vargas",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 71.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Juan Vargas",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 71.9,
+    "winner": true
+   },
+   "margin_pts": 43.8,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -5223,7 +5546,7 @@
      "name": "Sarah McBride",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 64.3,
+     "pct": 64.4,
      "winner": true
     },
     {
@@ -5240,17 +5563,17 @@
     "name": "Sarah McBride",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 64.3,
+    "pct": 64.4,
     "winner": true
    },
    "leader": {
     "name": "Sarah McBride",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 64.3,
+    "pct": 64.4,
     "winner": true
    },
-   "margin_pts": 28.7,
+   "margin_pts": 28.8,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -5843,7 +6166,7 @@
      "name": "Kimberly Overman",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 45.9,
+     "pct": 46.0,
      "winner": false
     },
     {
@@ -5870,7 +6193,7 @@
     "pct": 52.7,
     "winner": true
    },
-   "margin_pts": 6.8,
+   "margin_pts": 6.7,
    "has_results": true,
    "final_rating": "Likely R",
    "final_score": 3,
@@ -6476,7 +6799,7 @@
      "name": "Oliver Gilbert",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 80.6,
+     "pct": 80.7,
      "winner": true
     },
     {
@@ -6493,17 +6816,17 @@
     "name": "Oliver Gilbert",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 80.6,
+    "pct": 80.7,
     "winner": true
    },
    "leader": {
     "name": "Oliver Gilbert",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 80.6,
+    "pct": 80.7,
     "winner": true
    },
-   "margin_pts": 61.3,
+   "margin_pts": 61.4,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -7219,7 +7542,7 @@
      "name": "John Cowan",
      "party": "R",
      "party_label": "Republican",
-     "pct": 55.3,
+     "pct": 55.4,
      "winner": true
     },
     {
@@ -7236,17 +7559,17 @@
     "name": "John Cowan",
     "party": "R",
     "party_label": "Republican",
-    "pct": 55.3,
+    "pct": 55.4,
     "winner": true
    },
    "leader": {
     "name": "John Cowan",
     "party": "R",
     "party_label": "Republican",
-    "pct": 55.3,
+    "pct": 55.4,
     "winner": true
    },
-   "margin_pts": 10.7,
+   "margin_pts": 10.8,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -7310,7 +7633,7 @@
    "key": "HOU-GA-13",
    "name": "GA-13",
    "chamber": "House",
-   "status_text": "Incumbent lost nomination. Democratic hold.",
+   "status_text": "Incumbent was elected to fill the expiring term in a special election held after the regular primary, which he already lost to Clark. Democratic hold.",
    "candidates": [
     {
      "name": "Jasmine Clark",
@@ -7955,7 +8278,7 @@
      "name": "La Shawn Ford",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 89.4,
+     "pct": 89.3,
      "winner": true
     },
     {
@@ -7972,17 +8295,17 @@
     "name": "La Shawn Ford",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 89.4,
+    "pct": 89.3,
     "winner": true
    },
    "leader": {
     "name": "La Shawn Ford",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 89.4,
+    "pct": 89.3,
     "winner": true
    },
-   "margin_pts": 78.8,
+   "margin_pts": 78.7,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -8051,14 +8374,14 @@
      "name": "Daniel Biss",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 76.9,
+     "pct": 77.0,
      "winner": true
     },
     {
      "name": "John Elleson",
      "party": "R",
      "party_label": "Republican",
-     "pct": 23.1,
+     "pct": 23.0,
      "winner": false
     }
    ],
@@ -8068,17 +8391,17 @@
     "name": "Daniel Biss",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 76.9,
+    "pct": 77.0,
     "winner": true
    },
    "leader": {
     "name": "Daniel Biss",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 76.9,
+    "pct": 77.0,
     "winner": true
    },
-   "margin_pts": 53.8,
+   "margin_pts": 54.0,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -8099,7 +8422,7 @@
      "name": "Brad Schneider",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 70.5,
+     "pct": 70.4,
      "winner": true
     },
     {
@@ -8116,17 +8439,17 @@
     "name": "Brad Schneider",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 70.5,
+    "pct": 70.4,
     "winner": true
    },
    "leader": {
     "name": "Brad Schneider",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 70.5,
+    "pct": 70.4,
     "winner": true
    },
-   "margin_pts": 41.0,
+   "margin_pts": 40.9,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -8195,14 +8518,14 @@
      "name": "Mike Bost",
      "party": "R",
      "party_label": "Republican",
-     "pct": 69.5,
+     "pct": 69.4,
      "winner": true
     },
     {
      "name": "Julie Fortier",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 30.5,
+     "pct": 30.6,
      "winner": false
     }
    ],
@@ -8212,17 +8535,17 @@
     "name": "Mike Bost",
     "party": "R",
     "party_label": "Republican",
-    "pct": 69.5,
+    "pct": 69.4,
     "winner": true
    },
    "leader": {
     "name": "Mike Bost",
     "party": "R",
     "party_label": "Republican",
-    "pct": 69.5,
+    "pct": 69.4,
     "winner": true
    },
-   "margin_pts": 39.0,
+   "margin_pts": 38.8,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -8243,14 +8566,14 @@
      "name": "Nikki Budzinski",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 62.7,
+     "pct": 63.0,
      "winner": true
     },
     {
      "name": "Jeff Wilson",
      "party": "R",
      "party_label": "Republican",
-     "pct": 37.3,
+     "pct": 37.0,
      "winner": false
     }
    ],
@@ -8260,17 +8583,17 @@
     "name": "Nikki Budzinski",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 62.7,
+    "pct": 63.0,
     "winner": true
    },
    "leader": {
     "name": "Nikki Budzinski",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 62.7,
+    "pct": 63.0,
     "winner": true
    },
-   "margin_pts": 25.4,
+   "margin_pts": 26.0,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -8339,14 +8662,14 @@
      "name": "Mary Miller",
      "party": "R",
      "party_label": "Republican",
-     "pct": 66.9,
+     "pct": 66.7,
      "winner": true
     },
     {
      "name": "Jennifer Todd",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 33.1,
+     "pct": 33.3,
      "winner": false
     }
    ],
@@ -8356,17 +8679,17 @@
     "name": "Mary Miller",
     "party": "R",
     "party_label": "Republican",
-    "pct": 66.9,
+    "pct": 66.7,
     "winner": true
    },
    "leader": {
     "name": "Mary Miller",
     "party": "R",
     "party_label": "Republican",
-    "pct": 66.9,
+    "pct": 66.7,
     "winner": true
    },
-   "margin_pts": 33.8,
+   "margin_pts": 33.4,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -8387,14 +8710,14 @@
      "name": "Darin LaHood",
      "party": "R",
      "party_label": "Republican",
-     "pct": 58.7,
+     "pct": 58.6,
      "winner": true
     },
     {
      "name": "Paul Nolley",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 41.3,
+     "pct": 41.4,
      "winner": false
     }
    ],
@@ -8404,17 +8727,17 @@
     "name": "Darin LaHood",
     "party": "R",
     "party_label": "Republican",
-    "pct": 58.7,
+    "pct": 58.6,
     "winner": true
    },
    "leader": {
     "name": "Darin LaHood",
     "party": "R",
     "party_label": "Republican",
-    "pct": 58.7,
+    "pct": 58.6,
     "winner": true
    },
-   "margin_pts": 17.4,
+   "margin_pts": 17.2,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -8435,14 +8758,14 @@
      "name": "Eric Sorensen",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 60.2,
+     "pct": 60.3,
      "winner": true
     },
     {
      "name": "Dillan Vancil",
      "party": "R",
      "party_label": "Republican",
-     "pct": 39.8,
+     "pct": 39.7,
      "winner": false
     }
    ],
@@ -8452,17 +8775,17 @@
     "name": "Eric Sorensen",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 60.2,
+    "pct": 60.3,
     "winner": true
    },
    "leader": {
     "name": "Eric Sorensen",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 60.2,
+    "pct": 60.3,
     "winner": true
    },
-   "margin_pts": 20.4,
+   "margin_pts": 20.6,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -8895,7 +9218,7 @@
      "name": "Tonya Hudson",
      "party": "Libertarian",
      "party_label": "Libertarian",
-     "pct": 2.5,
+     "pct": 2.4,
      "winner": false
     }
    ],
@@ -9204,7 +9527,7 @@
      "name": "Derek Schmidt",
      "party": "R",
      "party_label": "Republican",
-     "pct": 51.0,
+     "pct": 51.1,
      "winner": true
     },
     {
@@ -9228,17 +9551,17 @@
     "name": "Derek Schmidt",
     "party": "R",
     "party_label": "Republican",
-    "pct": 51.0,
+    "pct": 51.1,
     "winner": true
    },
    "leader": {
     "name": "Derek Schmidt",
     "party": "R",
     "party_label": "Republican",
-    "pct": 51.0,
+    "pct": 51.1,
     "winner": true
    },
-   "margin_pts": 5.8,
+   "margin_pts": 5.9,
    "has_results": true,
    "final_rating": "Likely R",
    "final_score": 3,
@@ -9527,7 +9850,7 @@
      "name": "Melissa Strange",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 40.9,
+     "pct": 40.8,
      "winner": false
     },
     {
@@ -9554,7 +9877,7 @@
     "pct": 54.2,
     "winner": true
    },
-   "margin_pts": 13.3,
+   "margin_pts": 13.4,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -9780,8 +10103,8 @@
     },
     {
      "name": "Renada Collins",
-     "party": "D",
-     "party_label": "Democratic",
+     "party": "I",
+     "party_label": "Independent",
      "pct": 1.2,
      "winner": false
     },
@@ -9863,8 +10186,8 @@
     },
     {
      "name": "Tia LeBrun",
-     "party": "D",
-     "party_label": "Democratic",
+     "party": "I",
+     "party_label": "Independent",
      "pct": 1.8,
      "winner": false
     }
@@ -9969,7 +10292,7 @@
    "key": "HOU-LA-05",
    "name": "LA-05",
    "chamber": "House",
-   "status_text": "Incumbent retired to run for U.S. Senate.",
+   "status_text": "Incumbent retired to run for U.S. Senate. Republican hold.",
    "candidates": [
     {
      "name": "Patricia Moore",
@@ -10038,45 +10361,41 @@
      "name": "Gabe Firment",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
-     "winner": false
+     "pct": 57.9,
+     "winner": true
     },
     {
      "name": "Patricia Moore",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 42.1,
      "winner": false
     }
    ],
    "incumbent_party": "R",
-   "called": false,
-   "winner": null,
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "called": true,
+   "winner": {
+    "name": "Gabe Firment",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 57.9,
+    "winner": true
+   },
+   "leader": {
+    "name": "Gabe Firment",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 57.9,
+    "winner": true
+   },
+   "margin_pts": 15.8,
+   "has_results": true,
    "runoff": {
     "names": [
      "Patricia Moore",
      "Gabe Firment"
     ],
-    "decided": false,
-    "candidates": [
-     {
-      "name": "Patricia Moore",
-      "party": "D",
-      "party_label": "Democratic",
-      "pct": 17.9,
-      "winner": true
-     },
-     {
-      "name": "Gabe Firment",
-      "party": "R",
-      "party_label": "Republican",
-      "pct": 17.2,
-      "winner": true
-     }
-    ]
+    "decided": true
    },
    "final_rating": null,
    "final_score": null,
@@ -10085,15 +10404,13 @@
    "upset_watch": false,
    "won_against_rating": false,
    "flip": false,
-   "reported_call": null,
-   "headline_call_lead": false,
-   "headline_uncertain": false
+   "reported_call": null
   },
   "HOU-LA-06": {
    "key": "HOU-LA-06",
    "name": "LA-06",
    "chamber": "House",
-   "status_text": "Incumbent retired to run for Louisiana State Senate.",
+   "status_text": "Incumbent retired to run for Louisiana State Senate. Republican gain.",
    "candidates": [
     {
      "name": "Chauna Banks",
@@ -10166,48 +10483,44 @@
      "winner": false
     },
     {
-     "name": "Chauna Banks",
-     "party": "D",
-     "party_label": "Democratic",
-     "pct": null,
-     "winner": false
-    },
-    {
      "name": "Blake Miguez",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 56.3,
+     "winner": true
+    },
+    {
+     "name": "Chauna Banks",
+     "party": "D",
+     "party_label": "Democratic",
+     "pct": 43.7,
      "winner": false
     }
    ],
    "incumbent_party": "D",
-   "called": false,
-   "winner": null,
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "called": true,
+   "winner": {
+    "name": "Blake Miguez",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 56.3,
+    "winner": true
+   },
+   "leader": {
+    "name": "Blake Miguez",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 56.3,
+    "winner": true
+   },
+   "margin_pts": 12.6,
+   "has_results": true,
    "runoff": {
     "names": [
      "Chauna Banks",
      "Blake Miguez"
     ],
-    "decided": false,
-    "candidates": [
-     {
-      "name": "Chauna Banks",
-      "party": "D",
-      "party_label": "Democratic",
-      "pct": 19.4,
-      "winner": true
-     },
-     {
-      "name": "Blake Miguez",
-      "party": "R",
-      "party_label": "Republican",
-      "pct": 19.2,
-      "winner": true
-     }
-    ]
+    "decided": true
    },
    "final_rating": null,
    "final_score": null,
@@ -10215,10 +10528,8 @@
    "rated_safe_now_close": false,
    "upset_watch": false,
    "won_against_rating": false,
-   "flip": false,
-   "reported_call": null,
-   "headline_call_lead": false,
-   "headline_uncertain": true
+   "flip": true,
+   "reported_call": null
   },
   "HOU-ME-01": {
    "key": "HOU-ME-01",
@@ -14054,7 +14365,7 @@
      "name": "Seamus O'Toole",
      "party": "I",
      "party_label": "Independent",
-     "pct": 1.5,
+     "pct": 1.6,
      "winner": false
     }
    ],
@@ -14521,14 +14832,14 @@
      "name": "Nick LaLota",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 50.6,
      "winner": true
     },
     {
      "name": "Chris Gallant",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 49.3,
      "winner": false
     }
    ],
@@ -14538,12 +14849,18 @@
     "name": "Nick LaLota",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 50.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Nick LaLota",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 50.6,
+    "winner": true
+   },
+   "margin_pts": 1.3,
+   "has_results": true,
    "final_rating": "Likely R",
    "final_score": 3,
    "competitive": true,
@@ -14563,14 +14880,14 @@
      "name": "Andrew Garbarino",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 51.1,
      "winner": true
     },
     {
      "name": "Patrick Halpin",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 48.8,
      "winner": false
     }
    ],
@@ -14580,12 +14897,18 @@
     "name": "Andrew Garbarino",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 51.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Andrew Garbarino",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 51.1,
+    "winner": true
+   },
+   "margin_pts": 2.3,
+   "has_results": true,
    "final_rating": "Likely R",
    "final_score": 3,
    "competitive": true,
@@ -14605,14 +14928,14 @@
      "name": "Tom Suozzi",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 55.1,
      "winner": true
     },
     {
      "name": "Mike LiPetri",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 44.6,
      "winner": false
     }
    ],
@@ -14622,12 +14945,18 @@
     "name": "Tom Suozzi",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 55.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Tom Suozzi",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 55.1,
+    "winner": true
+   },
+   "margin_pts": 10.5,
+   "has_results": true,
    "final_rating": "Likely D",
    "final_score": -3,
    "competitive": true,
@@ -14647,21 +14976,21 @@
      "name": "Laura Gillen",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 56.4,
      "winner": true
     },
     {
      "name": "Jeanine Driscoll",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 43.2,
      "winner": false
     },
     {
      "name": "Blay Tarnoff",
      "party": "Libertarian",
      "party_label": "Libertarian",
-     "pct": null,
+     "pct": 0.3,
      "winner": false
     }
    ],
@@ -14671,12 +15000,18 @@
     "name": "Laura Gillen",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 56.4,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Laura Gillen",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 56.4,
+    "winner": true
+   },
+   "margin_pts": 13.2,
+   "has_results": true,
    "final_rating": "Likely D",
    "final_score": -3,
    "competitive": true,
@@ -14696,14 +15031,14 @@
      "name": "Gregory Meeks",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 80.6,
      "winner": true
     },
     {
      "name": "George Marsh",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 19.1,
      "winner": false
     }
    ],
@@ -14713,12 +15048,18 @@
     "name": "Gregory Meeks",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 80.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Gregory Meeks",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 80.6,
+    "winner": true
+   },
+   "margin_pts": 61.5,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -14738,14 +15079,14 @@
      "name": "Grace Meng",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 68.9,
      "winner": true
     },
     {
      "name": "Joseph Chou",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 30.3,
      "winner": false
     }
    ],
@@ -14755,12 +15096,18 @@
     "name": "Grace Meng",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 68.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Grace Meng",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 68.9,
+    "winner": true
+   },
+   "margin_pts": 38.6,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -14780,21 +15127,21 @@
      "name": "Claire Valdez",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 83.7,
      "winner": true
     },
     {
      "name": "Melvin Rivera",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 14.6,
      "winner": false
     },
     {
      "name": "Priscilla Ghaznavi",
      "party": "I",
      "party_label": "Independent",
-     "pct": null,
+     "pct": 1.3,
      "winner": false
     }
    ],
@@ -14804,12 +15151,18 @@
     "name": "Claire Valdez",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 83.7,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Claire Valdez",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 83.7,
+    "winner": true
+   },
+   "margin_pts": 69.1,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -14829,14 +15182,14 @@
      "name": "Hakeem Jeffries",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 78.9,
      "winner": true
     },
     {
      "name": "Lewis Mizrahi",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 19.8,
      "winner": false
     }
    ],
@@ -14846,12 +15199,18 @@
     "name": "Hakeem Jeffries",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 78.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Hakeem Jeffries",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 78.9,
+    "winner": true
+   },
+   "margin_pts": 59.1,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -14871,14 +15230,14 @@
      "name": "Yvette Clarke",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 82.1,
      "winner": true
     },
     {
      "name": "Joel Azumah",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 17.0,
      "winner": false
     }
    ],
@@ -14888,12 +15247,18 @@
     "name": "Yvette Clarke",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 82.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Yvette Clarke",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 82.1,
+    "winner": true
+   },
+   "margin_pts": 65.1,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -14913,14 +15278,14 @@
      "name": "Brad Lander",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 83.4,
      "winner": true
     },
     {
      "name": "Jennifer Moore",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 15.7,
      "winner": false
     }
    ],
@@ -14930,12 +15295,18 @@
     "name": "Brad Lander",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 83.4,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Brad Lander",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 83.4,
+    "winner": true
+   },
+   "margin_pts": 67.7,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -14955,14 +15326,14 @@
      "name": "Nicole Malliotakis",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 55.6,
      "winner": true
     },
     {
-     "name": "Michael DeCillis",
+     "name": "Mike DeCillis",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 44.3,
      "winner": false
     }
    ],
@@ -14972,12 +15343,18 @@
     "name": "Nicole Malliotakis",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 55.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Nicole Malliotakis",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 55.6,
+    "winner": true
+   },
+   "margin_pts": 11.3,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -14997,28 +15374,28 @@
      "name": "Micah Lasher",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 77.1,
      "winner": true
     },
     {
      "name": "Caroline Shinkle",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 20.0,
      "winner": false
     },
     {
      "name": "Karen Ortiz",
      "party": "I",
      "party_label": "Independent",
-     "pct": null,
+     "pct": 1.4,
      "winner": false
     },
     {
      "name": "Wilneida Negron",
      "party": "I",
      "party_label": "Independent",
-     "pct": null,
+     "pct": 1.1,
      "winner": false
     }
    ],
@@ -15028,12 +15405,18 @@
     "name": "Micah Lasher",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 77.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Micah Lasher",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 77.1,
+    "winner": true
+   },
+   "margin_pts": 57.1,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15053,14 +15436,14 @@
      "name": "Darializa Avila Chevalier",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 87.6,
      "winner": true
     },
     {
      "name": "Jomo Williams",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 11.3,
      "winner": false
     }
    ],
@@ -15070,12 +15453,18 @@
     "name": "Darializa Avila Chevalier",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 87.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Darializa Avila Chevalier",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 87.6,
+    "winner": true
+   },
+   "margin_pts": 76.3,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15095,14 +15484,14 @@
      "name": "Alexandria Ocasio-Cortez",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 78.4,
      "winner": true
     },
     {
      "name": "Diamant Hysenaj",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 21.4,
      "winner": false
     }
    ],
@@ -15112,12 +15501,18 @@
     "name": "Alexandria Ocasio-Cortez",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 78.4,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Alexandria Ocasio-Cortez",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 78.4,
+    "winner": true
+   },
+   "margin_pts": 57.0,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15137,35 +15532,35 @@
      "name": "Ritchie Torres",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 76.7,
      "winner": true
     },
     {
      "name": "Stylo Sapaskis",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 10.6,
      "winner": false
     },
     {
      "name": "Andre Easton",
      "party": "PSL",
      "party_label": "PSL",
-     "pct": null,
+     "pct": 8.9,
      "winner": false
     },
     {
      "name": "Jose Vega",
      "party": "I",
      "party_label": "Independent",
-     "pct": null,
+     "pct": 1.9,
      "winner": false
     },
     {
      "name": "Gonzalo Duran",
      "party": "Conservative",
      "party_label": "Conservative",
-     "pct": null,
+     "pct": 1.7,
      "winner": false
     }
    ],
@@ -15175,12 +15570,18 @@
     "name": "Ritchie Torres",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 76.7,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Ritchie Torres",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 76.7,
+    "winner": true
+   },
+   "margin_pts": 66.1,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15200,14 +15601,14 @@
      "name": "George Latimer",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 75.8,
      "winner": true
     },
     {
      "name": "Joseph Cinquemani",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 23.9,
      "winner": false
     }
    ],
@@ -15217,12 +15618,18 @@
     "name": "George Latimer",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 75.8,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "George Latimer",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 75.8,
+    "winner": true
+   },
+   "margin_pts": 51.9,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15242,14 +15649,14 @@
      "name": "Cait Conley",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 53.0,
      "winner": true
     },
     {
      "name": "Mike Lawler",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 46.9,
      "winner": false
     }
    ],
@@ -15259,12 +15666,18 @@
     "name": "Cait Conley",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 53.0,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Cait Conley",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 53.0,
+    "winner": true
+   },
+   "margin_pts": 6.1,
+   "has_results": true,
    "final_rating": "Lean D",
    "final_score": -2,
    "competitive": true,
@@ -15284,14 +15697,14 @@
      "name": "Pat Ryan",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 63.2,
      "winner": true
     },
     {
-     "name": "Jacqueline Auringer",
+     "name": "Jackie Auringer",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 36.7,
      "winner": false
     }
    ],
@@ -15301,12 +15714,18 @@
     "name": "Pat Ryan",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 63.2,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Pat Ryan",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 63.2,
+    "winner": true
+   },
+   "margin_pts": 26.5,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15326,14 +15745,14 @@
      "name": "Josh Riley",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 57.9,
      "winner": true
     },
     {
      "name": "Peter Oberacker",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 42.0,
      "winner": false
     }
    ],
@@ -15343,12 +15762,18 @@
     "name": "Josh Riley",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 57.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Josh Riley",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 57.9,
+    "winner": true
+   },
+   "margin_pts": 15.9,
+   "has_results": true,
    "final_rating": "Solid D",
    "final_score": -4,
    "competitive": false,
@@ -15368,14 +15793,14 @@
      "name": "Paul Tonko",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 63.9,
      "winner": true
     },
     {
      "name": "Ralph Ambrosio",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 36.1,
      "winner": false
     }
    ],
@@ -15385,12 +15810,18 @@
     "name": "Paul Tonko",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 63.9,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Paul Tonko",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 63.9,
+    "winner": true
+   },
+   "margin_pts": 27.8,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15410,14 +15841,14 @@
      "name": "Anthony Constantino",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 50.6,
      "winner": true
     },
     {
      "name": "Blake Gendebien",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 49.2,
      "winner": false
     }
    ],
@@ -15427,12 +15858,18 @@
     "name": "Anthony Constantino",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 50.6,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Anthony Constantino",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 50.6,
+    "winner": true
+   },
+   "margin_pts": 1.4,
+   "has_results": true,
    "final_rating": "Lean R",
    "final_score": 2,
    "competitive": true,
@@ -15452,14 +15889,14 @@
      "name": "John Mannion",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 58.7,
      "winner": true
     },
     {
      "name": "Kailee Buller",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 41.2,
      "winner": false
     }
    ],
@@ -15469,12 +15906,18 @@
     "name": "John Mannion",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 58.7,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "John Mannion",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 58.7,
+    "winner": true
+   },
+   "margin_pts": 17.5,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15494,14 +15937,14 @@
      "name": "Nick Langworthy",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 60.1,
      "winner": true
     },
     {
      "name": "Aaron Gies",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 39.9,
      "winner": false
     }
    ],
@@ -15511,12 +15954,18 @@
     "name": "Nick Langworthy",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 60.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Nick Langworthy",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 60.1,
+    "winner": true
+   },
+   "margin_pts": 20.2,
+   "has_results": true,
    "final_rating": "Solid R",
    "final_score": 4,
    "competitive": false,
@@ -15536,14 +15985,14 @@
      "name": "Claudia Tenney",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 60.1,
      "winner": true
     },
     {
      "name": "Alissa Ellman",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 39.8,
      "winner": false
     }
    ],
@@ -15553,12 +16002,18 @@
     "name": "Claudia Tenney",
     "party": "R",
     "party_label": "Republican",
-    "pct": null,
+    "pct": 60.1,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Claudia Tenney",
+    "party": "R",
+    "party_label": "Republican",
+    "pct": 60.1,
+    "winner": true
+   },
+   "margin_pts": 20.3,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15578,14 +16033,14 @@
      "name": "Joseph Morelle",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 63.2,
      "winner": true
     },
     {
      "name": "Virginia McIntyre",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 36.5,
      "winner": false
     }
    ],
@@ -15595,12 +16050,18 @@
     "name": "Joseph Morelle",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 63.2,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Joseph Morelle",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 63.2,
+    "winner": true
+   },
+   "margin_pts": 26.7,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -15620,14 +16081,14 @@
      "name": "Tim Kennedy",
      "party": "D",
      "party_label": "Democratic",
-     "pct": null,
+     "pct": 66.2,
      "winner": true
     },
     {
      "name": "Dennis Hannon",
      "party": "R",
      "party_label": "Republican",
-     "pct": null,
+     "pct": 33.7,
      "winner": false
     }
    ],
@@ -15637,12 +16098,18 @@
     "name": "Tim Kennedy",
     "party": "D",
     "party_label": "Democratic",
-    "pct": null,
+    "pct": 66.2,
     "winner": true
    },
-   "leader": null,
-   "margin_pts": null,
-   "has_results": false,
+   "leader": {
+    "name": "Tim Kennedy",
+    "party": "D",
+    "party_label": "Democratic",
+    "pct": 66.2,
+    "winner": true
+   },
+   "margin_pts": 32.5,
+   "has_results": true,
    "final_rating": null,
    "final_score": null,
    "competitive": false,
@@ -17646,14 +18113,14 @@
      "name": "Val Hoyle",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 53.7,
+     "pct": 53.6,
      "winner": true
     },
     {
      "name": "Monique DeSpain",
      "party": "R",
      "party_label": "Republican",
-     "pct": 42.7,
+     "pct": 42.8,
      "winner": false
     },
     {
@@ -17670,17 +18137,17 @@
     "name": "Val Hoyle",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 53.7,
+    "pct": 53.6,
     "winner": true
    },
    "leader": {
     "name": "Val Hoyle",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 53.7,
+    "pct": 53.6,
     "winner": true
    },
-   "margin_pts": 11.0,
+   "margin_pts": 10.8,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -17756,7 +18223,7 @@
      "name": "Andrea Salinas",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 58.5,
+     "pct": 58.4,
      "winner": true
     },
     {
@@ -17773,17 +18240,17 @@
     "name": "Andrea Salinas",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 58.5,
+    "pct": 58.4,
     "winner": true
    },
    "leader": {
     "name": "Andrea Salinas",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 58.5,
+    "pct": 58.4,
     "winner": true
    },
-   "margin_pts": 17.1,
+   "margin_pts": 17.0,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -19913,14 +20380,14 @@
      "name": "Pat Fallon",
      "party": "R",
      "party_label": "Republican",
-     "pct": 56.0,
+     "pct": 55.9,
      "winner": true
     },
     {
      "name": "Jason Pearce",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 44.0,
+     "pct": 44.1,
      "winner": false
     }
    ],
@@ -19930,17 +20397,17 @@
     "name": "Pat Fallon",
     "party": "R",
     "party_label": "Republican",
-    "pct": 56.0,
+    "pct": 55.9,
     "winner": true
    },
    "leader": {
     "name": "Pat Fallon",
     "party": "R",
     "party_label": "Republican",
-    "pct": 56.0,
+    "pct": 55.9,
     "winner": true
    },
-   "margin_pts": 12.0,
+   "margin_pts": 11.8,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -20059,7 +20526,7 @@
      "name": "Lizzie Fletcher",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 70.8,
+     "pct": 70.9,
      "winner": true
     },
     {
@@ -20073,7 +20540,7 @@
      "name": "Espoir Ngabo",
      "party": "Green",
      "party_label": "Green",
-     "pct": 1.7,
+     "pct": 1.6,
      "winner": false
     }
    ],
@@ -20083,17 +20550,17 @@
     "name": "Lizzie Fletcher",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 70.8,
+    "pct": 70.9,
     "winner": true
    },
    "leader": {
     "name": "Lizzie Fletcher",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 70.8,
+    "pct": 70.9,
     "winner": true
    },
-   "margin_pts": 43.3,
+   "margin_pts": 43.4,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -20210,14 +20677,14 @@
      "name": "Chris Gober",
      "party": "R",
      "party_label": "Republican",
-     "pct": 53.8,
+     "pct": 53.7,
      "winner": true
     },
     {
      "name": "Caitlin Rourk",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 46.2,
+     "pct": 46.3,
      "winner": false
     }
    ],
@@ -20227,17 +20694,17 @@
     "name": "Chris Gober",
     "party": "R",
     "party_label": "Republican",
-    "pct": 53.8,
+    "pct": 53.7,
     "winner": true
    },
    "leader": {
     "name": "Chris Gober",
     "party": "R",
     "party_label": "Republican",
-    "pct": 53.8,
+    "pct": 53.7,
     "winner": true
    },
-   "margin_pts": 7.6,
+   "margin_pts": 7.4,
    "has_results": true,
    "final_rating": "Solid R",
    "final_score": 4,
@@ -20642,14 +21109,14 @@
      "name": "Tom Sell",
      "party": "R",
      "party_label": "Republican",
-     "pct": 69.5,
+     "pct": 69.4,
      "winner": true
     },
     {
      "name": "Kyle Rable",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 30.5,
+     "pct": 30.6,
      "winner": false
     }
    ],
@@ -20659,17 +21126,17 @@
     "name": "Tom Sell",
     "party": "R",
     "party_label": "Republican",
-    "pct": 69.5,
+    "pct": 69.4,
     "winner": true
    },
    "leader": {
     "name": "Tom Sell",
     "party": "R",
     "party_label": "Republican",
-    "pct": 69.5,
+    "pct": 69.4,
     "winner": true
    },
-   "margin_pts": 39.0,
+   "margin_pts": 38.8,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -20835,14 +21302,14 @@
      "name": "Katy Padilla Stout",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 52.1,
+     "pct": 52.2,
      "winner": true
     },
     {
      "name": "Brandon Herrera",
      "party": "R",
      "party_label": "Republican",
-     "pct": 44.0,
+     "pct": 43.9,
      "winner": false
     },
     {
@@ -20859,17 +21326,17 @@
     "name": "Katy Padilla Stout",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 52.1,
+    "pct": 52.2,
     "winner": true
    },
    "leader": {
     "name": "Katy Padilla Stout",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 52.1,
+    "pct": 52.2,
     "winner": true
    },
-   "margin_pts": 8.1,
+   "margin_pts": 8.3,
    "has_results": true,
    "final_rating": "Lean R",
    "final_score": 2,
@@ -21041,7 +21508,7 @@
      "name": "Michael Cloud",
      "party": "R",
      "party_label": "Republican",
-     "pct": 51.2,
+     "pct": 51.1,
      "winner": true
     },
     {
@@ -21058,17 +21525,17 @@
     "name": "Michael Cloud",
     "party": "R",
     "party_label": "Republican",
-    "pct": 51.2,
+    "pct": 51.1,
     "winner": true
    },
    "leader": {
     "name": "Michael Cloud",
     "party": "R",
     "party_label": "Republican",
-    "pct": 51.2,
+    "pct": 51.1,
     "winner": true
    },
-   "margin_pts": 2.4,
+   "margin_pts": 2.3,
    "has_results": true,
    "final_rating": "Solid R",
    "final_score": 4,
@@ -21248,7 +21715,7 @@
      "name": "Justin Early",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 44.8,
+     "pct": 44.9,
      "winner": false
     },
     {
@@ -21275,7 +21742,7 @@
     "pct": 53.8,
     "winner": true
    },
-   "margin_pts": 9.0,
+   "margin_pts": 8.9,
    "has_results": true,
    "final_rating": "Solid R",
    "final_score": 4,
@@ -21296,14 +21763,14 @@
      "name": "Jace Yarbrough",
      "party": "R",
      "party_label": "Republican",
-     "pct": 51.5,
+     "pct": 51.4,
      "winner": true
     },
     {
      "name": "Dan Barrios",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 48.5,
+     "pct": 48.6,
      "winner": false
     }
    ],
@@ -21313,17 +21780,17 @@
     "name": "Jace Yarbrough",
     "party": "R",
     "party_label": "Republican",
-    "pct": 51.5,
+    "pct": 51.4,
     "winner": true
    },
    "leader": {
     "name": "Jace Yarbrough",
     "party": "R",
     "party_label": "Republican",
-    "pct": 51.5,
+    "pct": 51.4,
     "winner": true
    },
-   "margin_pts": 3.0,
+   "margin_pts": 2.8,
    "has_results": true,
    "final_rating": "Solid R",
    "final_score": 4,
@@ -21455,14 +21922,14 @@
      "name": "Johnny Garcia",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 55.4,
+     "pct": 55.5,
      "winner": true
     },
     {
      "name": "Carlos De La Cruz",
      "party": "R",
      "party_label": "Republican",
-     "pct": 44.6,
+     "pct": 44.5,
      "winner": false
     }
    ],
@@ -21472,17 +21939,17 @@
     "name": "Johnny Garcia",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 55.4,
+    "pct": 55.5,
     "winner": true
    },
    "leader": {
     "name": "Johnny Garcia",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 55.4,
+    "pct": 55.5,
     "winner": true
    },
-   "margin_pts": 10.8,
+   "margin_pts": 11.0,
    "has_results": true,
    "final_rating": "Tossup",
    "final_score": 0,
@@ -21503,14 +21970,14 @@
      "name": "Brian Babin",
      "party": "R",
      "party_label": "Republican",
-     "pct": 53.6,
+     "pct": 53.5,
      "winner": true
     },
     {
      "name": "Rhonda Hart",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 46.4,
+     "pct": 46.5,
      "winner": false
     }
    ],
@@ -21520,17 +21987,17 @@
     "name": "Brian Babin",
     "party": "R",
     "party_label": "Republican",
-    "pct": 53.6,
+    "pct": 53.5,
     "winner": true
    },
    "leader": {
     "name": "Brian Babin",
     "party": "R",
     "party_label": "Republican",
-    "pct": 53.6,
+    "pct": 53.5,
     "winner": true
    },
-   "margin_pts": 7.2,
+   "margin_pts": 7.0,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -23849,7 +24316,7 @@
    "key": "SEN-AK",
    "name": "Alaska Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent lost reelection. Democratic gain.",
+   "status_text": "Incumbent lost re-election. Democratic gain.",
    "candidates": [
     {
      "name": "Mary Peltola",
@@ -23911,7 +24378,7 @@
    "key": "SEN-AR",
    "name": "Arkansas Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Tom Cotton",
@@ -23966,7 +24433,7 @@
    "key": "SEN-CO",
    "name": "Colorado Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "John Hickenlooper",
@@ -24042,7 +24509,7 @@
    "key": "SEN-DE",
    "name": "Delaware Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Chris Coons",
@@ -24090,7 +24557,7 @@
    "key": "SEN-GA",
    "name": "Georgia Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Jon Ossoff",
@@ -24138,7 +24605,7 @@
    "key": "SEN-ID",
    "name": "Idaho Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Jim Risch",
@@ -24310,7 +24777,7 @@
    "key": "SEN-KS",
    "name": "Kansas Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent lost reelection. Democratic gain.",
+   "status_text": "Incumbent lost re-election. Democratic gain.",
    "candidates": [
     {
      "name": "Adam Hamilton",
@@ -24468,7 +24935,7 @@
    "key": "SEN-ME",
    "name": "Maine Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent lost reelection. Democratic gain.",
+   "status_text": "Incumbent lost re-election. Democratic gain.",
    "candidates": [
     {
      "name": "Troy Jackson",
@@ -24516,7 +24983,7 @@
    "key": "SEN-MA",
    "name": "Massachusetts Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Ed Markey",
@@ -24681,7 +25148,7 @@
      "name": "Rebecca Whiting",
      "party": "Libertarian",
      "party_label": "Libertarian",
-     "pct": 1.1,
+     "pct": 1.2,
      "winner": false
     }
    ],
@@ -24716,7 +25183,7 @@
    "key": "SEN-MS",
    "name": "Mississippi Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent lost reelection. Democratic gain.",
+   "status_text": "Incumbent lost re-election. Democratic gain.",
    "candidates": [
     {
      "name": "Scott Colom",
@@ -24777,7 +25244,7 @@
      "name": "Kurt Alme",
      "party": "R",
      "party_label": "Republican",
-     "pct": 48.1,
+     "pct": 48.2,
      "winner": true
     },
     {
@@ -24808,17 +25275,17 @@
     "name": "Kurt Alme",
     "party": "R",
     "party_label": "Republican",
-    "pct": 48.1,
+    "pct": 48.2,
     "winner": true
    },
    "leader": {
     "name": "Kurt Alme",
     "party": "R",
     "party_label": "Republican",
-    "pct": 48.1,
+    "pct": 48.2,
     "winner": true
    },
-   "margin_pts": 10.4,
+   "margin_pts": 10.5,
    "has_results": true,
    "final_rating": "Likely R",
    "final_score": 3,
@@ -24833,7 +25300,7 @@
    "key": "SEN-NE",
    "name": "Nebraska Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Pete Ricketts",
@@ -24915,7 +25382,7 @@
      "name": "John E. Sununu",
      "party": "R",
      "party_label": "Republican",
-     "pct": 42.2,
+     "pct": 42.1,
      "winner": false
     },
     {
@@ -24942,7 +25409,7 @@
     "pct": 55.9,
     "winner": true
    },
-   "margin_pts": 13.7,
+   "margin_pts": 13.8,
    "has_results": true,
    "final_rating": "Lean D",
    "final_score": -2,
@@ -24957,7 +25424,7 @@
    "key": "SEN-NJ",
    "name": "New Jersey Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Cory Booker",
@@ -25019,7 +25486,7 @@
    "key": "SEN-NM",
    "name": "New Mexico Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Ben Ray Luján",
@@ -25198,27 +25665,27 @@
    "key": "SEN-OR",
    "name": "Oregon Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Jeff Merkley",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 58.0,
+     "pct": 58.1,
      "winner": true
     },
     {
      "name": "David Brock Smith",
      "party": "R",
      "party_label": "Republican",
-     "pct": 38.7,
+     "pct": 38.5,
      "winner": false
     },
     {
      "name": "Chris Henry",
      "party": "Progressive",
      "party_label": "Progressive",
-     "pct": 2.2,
+     "pct": 2.3,
      "winner": false
     },
     {
@@ -25235,17 +25702,17 @@
     "name": "Jeff Merkley",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 58.0,
+    "pct": 58.1,
     "winner": true
    },
    "leader": {
     "name": "Jeff Merkley",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 58.0,
+    "pct": 58.1,
     "winner": true
    },
-   "margin_pts": 19.3,
+   "margin_pts": 19.6,
    "has_results": true,
    "final_rating": "Solid D",
    "final_score": -4,
@@ -25260,7 +25727,7 @@
    "key": "SEN-RI",
    "name": "Rhode Island Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Jack Reed",
@@ -25377,7 +25844,7 @@
    "key": "SEN-SD",
    "name": "South Dakota Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Mike Rounds",
@@ -25425,7 +25892,7 @@
    "key": "SEN-TN",
    "name": "Tennessee Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Bill Hagerty",
@@ -25542,7 +26009,7 @@
      "name": "Ken Paxton",
      "party": "R",
      "party_label": "Republican",
-     "pct": 43.0,
+     "pct": 42.9,
      "winner": false
     },
     {
@@ -25569,7 +26036,7 @@
     "pct": 55.1,
     "winner": true
    },
-   "margin_pts": 12.1,
+   "margin_pts": 12.2,
    "has_results": true,
    "final_rating": "Tossup",
    "final_score": 0,
@@ -25584,7 +26051,7 @@
    "key": "SEN-VA",
    "name": "Virginia Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Mark Warner",
@@ -25632,7 +26099,7 @@
    "key": "SEN-WV",
    "name": "West Virginia Senate",
    "chamber": "Senate",
-   "status_text": "Incumbent reelected.",
+   "status_text": "Incumbent re-elected.",
    "candidates": [
     {
      "name": "Shelley Moore Capito",
@@ -25645,7 +26112,7 @@
      "name": "Rachel Fetty Anderson",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 37.9,
+     "pct": 38.0,
      "winner": false
     },
     {
@@ -25672,7 +26139,7 @@
     "pct": 58.3,
     "winner": true
    },
-   "margin_pts": 20.4,
+   "margin_pts": 20.3,
    "has_results": true,
    "final_rating": "Solid R",
    "final_score": 4,
@@ -25733,93 +26200,12 @@
   }
  },
  "news": {
-  "HOU-LA-05": [
-   {
-    "title": "Louisiana 5th Congressional District 2026: Latest Polls",
-    "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck5HTllWYld0amp4QUVWZmprMlR3d2FENTE4WWozUXB2d21yT2R4M29PRnZGZlhnR1o0bGxmUlFYSkFVMXVLMTFwVndxR29hRWhKMmlsZngzN1B2bUlldjd4dVluZHFNdll3NzhGdVhQd3RwR054NTIwOWxXQ2JNM0VZU0M?oc=5",
-    "published": "2026-12-08T21:21:23+00:00",
-    "flags": []
-   },
-   {
-    "title": "The Data Dive: Steve Kornacki on the last elections of the midterms",
-    "outlet": "NBC News",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbGFzNWI0SnBJeHk0THMtbnU2U0FMa1lrRjVQUmptTUtFcjhoejlJYUpvaWJBTFBFdjVjM0Z1LUNzY1dfUEk3MjRLM2ROOXdOdGhUMmVhcnBGX0pZX1NORW5vaFFTWVJlWUI3Q3JXb3hnc0Q4MjNzUUtfZmJ0WWNad0lCY1B0all6dy1CQ0RyUzlBdkRZbFpqUkw1ckVuZWRwYk5fRG5xSUNQZw?oc=5",
-    "published": "2026-12-08T11:00:00+00:00",
-    "flags": []
-   },
-   {
-    "title": "Louisiana Republicans race to shore up turnout ahead of key House specials",
-    "outlet": "The Hill",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE0tTnVoNklwUUFUbEhrV1hiU056QjFWY3NQTGoyckJlMW1zajBHU1FYX0xhQ1NfQU1Tc2xDUS1fUUVXaGZEYk85Y2tkWnlrMllWZWdUQTJWYWE4Q2RkZzE2R05XU0U3ZG82aHprOGVZcjFJQ01xTjFfLWoyazI1N1pBOFFpM0Q2cGl0Qnc1ZEs3dw?oc=5",
-    "published": "2026-12-07T11:00:00+00:00",
-    "flags": []
-   }
-  ],
-  "HOU-LA-06": [
-   {
-    "title": "Republicans, Democrats battle for deep-red Louisiana House seats in final races of midterms - ABC News",
-    "outlet": "ABC News - Breaking News, Latest News and Videos",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXBVRlRfcm01YUR3M3hBdjc3aXdRbDZmbDBzWHlOS0tPNWVpTUduclhLT3N3VnpWU0pWRk42WE5RNUFKZmFnZG4zanlDQWhYbXdzcHhXZUxUaUl4ejVoVnVoTnNyWTZpZ2F5RXItSEpUa1drVEhuMl9PTEZIR1hGWXlMVWNLcmpQUEFra2J1SmpLVlNtVU02N0NOMHZueURmSWM2RWQ1RkpUOUHSAbABQVVfeXFMTnB1d3lXdGg3VlMxaWZyLUV2cXQzaXNhbkxJN0kwdmMxc0hXbnk3dWFzbFVmVFpkS0wzVkJhakdySWNIMUM3VE92Nmo4TDk1LTZRWXg2SFEwejhQN2piSmladE5wOUFpbEtPb0tIZDE3a2g1YXprUEZmTmhfOVVnMFdjUEROVkV2aTdMdWJNS09kTkdpZ0E4M2pxNlFtdG9FcnJiQm9CTkxaUk1kMTVnb1A?oc=5",
-    "published": "2026-12-08T21:21:36+00:00",
-    "flags": []
-   },
-   {
-    "title": "Louisiana Republicans race to shore up turnout ahead of key House specials",
-    "outlet": "The Hill",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE0tTnVoNklwUUFUbEhrV1hiU056QjFWY3NQTGoyckJlMW1zajBHU1FYX0xhQ1NfQU1Tc2xDUS1fUUVXaGZEYk85Y2tkWnlrMllWZWdUQTJWYWE4Q2RkZzE2R05XU0U3ZG82aHprOGVZcjFJQ01xTjFfLWoyazI1N1pBOFFpM0Q2cGl0Qnc1ZEs3dw?oc=5",
-    "published": "2026-12-07T11:00:00+00:00",
-    "flags": []
-   },
-   {
-    "title": "Why Louisiana's December 12 House Runoffs Have Both Parties Watching Closely",
-    "outlet": "ИФЗ РАН",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXFiNm1tTHJFQTJ0Qy1pWFB2YzdHLUxSaDd2Sm9fcy1OX09KMWtIYnBIdmVCbi1CMXRBT1VWNjFVT3RINnIwQ2RLWjFwSmE2QlNndzVXUnJaUVJ3cjE5YXJ4Vnk1MFJDRDV3SXdXTnZQNk9fT29jM05WdlQyMldNYmpuM0FncFZCcmFCcnMxWQ?oc=5",
-    "published": "2026-12-09T00:07:54+00:00",
-    "flags": [
-     "uncertain"
-    ]
-   }
-  ],
-  "HOU-MN-01": [
-   {
-    "title": "Johnson's congressional upset, Republican legislative win in northern Minnesota certified by board",
-    "outlet": "MPR News",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalNnLVYtQkpMNUNwb0hQMWdiNmFULWpOaXBhTVZIczBhbTlBajNGUjJyMHhzSEd4T0wwQkJlQXUzN1REX1VUMWhYUWdsVExmTkNDNE5HREFFdlBjY0xHeW1BQ2V3NlFQajVpb1AxczJkSEt3MUZhd3pqZGNEb2F4QWN3djhqU1FLam9CMnRFLTBCdzh5NU1XQ1F2RS1DamZRR0I1RkZ0RnctUEhvQU1haFRrbmp0a09oT0ZCbHVn?oc=5",
-    "published": "2026-12-08T18:30:00+00:00",
-    "flags": [
-     "call",
-     "legal"
-    ]
-   },
-   {
-    "title": "Finstad releases first statement after losing 1st Congressional District race",
-    "outlet": "KTTC | Rochester, MN",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3JJM0xYZTZEeW84aVMxRmd4YzZaVFJ2SlNwZWdtRnE4MzZBdWREaV9aWGpWQzJ5dS1PX19LYWdWMWx6OVBTNWhoLWZCUjlHdVZOZTBnSnE3S3RBVDdOSU1JNjVwS0lRM1NvQXN4Nm5pdUcwc1B5SEhVU2pqVkQzam94UWVjN01JN0UtVGREeXJJdEFkdkdsM1ZzbThmNS00dm1CbWR0VEFpZVVCa1JN0gHDAUFVX3lxTE4zTDlLVUZoMVBCQnUtczk2OEs5Y3hvU3ZPWUQxTkpyQ0hkSkxVUHBNSzdxQU43RHVKWHE0U0Vqc1FKQ1N4SndSaGx6QmxEMGF4ZmhzYzRHQ3BOZGptRVF2a2xRSGsxVnU2eVhQSFNSTERGdmVudmhzaHBiUHNBRzd5Q09nRGxiYlUwU1Vsb192eURlSmZ3RXpzNzNQLWZqcEQ5aTZPQzlIUWRiV1hfMG05Nm94clJVamMzZjQ2N2pQWXRnSQ?oc=5",
-    "published": "2026-12-08T20:29:00+00:00",
-    "flags": []
-   },
-   {
-    "title": "'Honor of a lifetime': GOP Rep. Finstad speaks out after losing Congressional seat",
-    "outlet": "kare11.com",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcVNvYjJxdm96Q0QyZjdTclZZMjFXUlpEdC1kcFNmemkxUHYybU1LR3M3T0pSUVU1N1hGYThmOHlVbTloMFZZU2FyMFF3WmZuSm9VWHRaRGJONVEyNGViRS1CVmNCb2loX0NpbzFCMi1na3N5aFNBa3NPLTdMS1lNTzVVdmtCRDFhd2hfV2NMa3h3VmFTc2lHYkdjOXFIUXhzOXByMzBXMk1wWlVLcnA1a092eHFtdFlxb3JPSnlOdGRvQmNlTTdmc051X3IySmRuQ0E?oc=5",
-    "published": "2026-12-08T21:29:11+00:00",
-    "flags": []
-   }
-  ],
   "GOV-AK": [
    {
-    "title": "2026 Governor Election Results",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5",
-    "published": "2026-12-07T08:00:00+00:00",
-    "flags": []
-   },
-   {
-    "title": "California Governor Election Live Results 2026",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lMV9EckR4NlllNDdMY0tPZzhleG1YMVg3ZHZJY2NyTDBkVHpVMnVEZHcyV25XSFJCMDJmNk5qaUZONC16NnN4aXg3VERnNHY0MERvd1Jvbl93STZ1ZE01SWFjYkdEczNadGphU1V2S3dLYU8tVW1meHdpSQ?oc=5",
-    "published": "2026-12-07T08:00:00+00:00",
+    "title": "Alaska Elections: Who Led In Prediction Markets",
+    "outlet": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDhuenNlMmFvQnF1VWRrT215Z2VQRmVYNlZwdUVqMzh6ellzVkxtYkd5a3lQRFpWb0tJbHVJVmdJYnFCaXEwQ1V3V05EaHhWZndWdXFsRkxWVVg3NXhUeE90TzdyY216QVVnT3M0UWZrYWxnWmxfdWFzbl9uak82aW9Kell6T2tmcGF5OQ?oc=5",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
@@ -25828,86 +26214,67 @@
     "title": "Arizona Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQckRjb25RZDZQYmpyeHdKU3NtUmlZeDZUd3dyTEdTUG82ODJBWDhVOHd5aHhiTkZKSXdadWhMZWd1YlFvTkpGQnBZb2RueS1ZSnVjS1JBajliQldmTm5CNndxMy1lMHFWMFFWb3JudF9PdTFnclhycElmY0I3aUwwbVJzc0p5dTd4M0hGWVl3?oc=5",
-    "published": "2026-12-08T14:44:00+00:00",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
   "GOV-FL": [
    {
-    "title": "2026 FL Election Results - Florida Governor and Lieutenant Governor",
-    "outlet": "The Des Moines Register",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWVFiRkRYcjRoZ3kya0VDeV9DR0FYaWRUX2ZLZGp0NXlXdHZQLUhYTWVSNUg0bjJyRkc4UXNhZlhyLXAxLWh6TjluMzQyU1BQTzFRVW9ySDJhWDJDZzl0MDRzaFp3ZjA2a2FTVEZFYm53MWN1cmVqX3FjanM2RnM2R1FHTUYxaHd1QW9WRC1kZUxJaUMzTHJkbU5GdWF1SzRUQm05Z2t0bHN0Q0lCWkkxVjFXNXA?oc=5",
-    "published": "2026-12-08T23:55:54+00:00",
-    "flags": []
-   },
-   {
-    "title": "2026 Governor Election Results",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5",
-    "published": "2026-12-07T08:00:00+00:00",
-    "flags": []
-   },
-   {
-    "title": "Latest Governor Polls: Election 2026",
+    "title": "How Florida Voted in the 2026 Election by Race, Gender, Age and Education",
     "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxQ1V3Wmo0azVsV1dIb0Y3Qjd2ZGptMDZEVF9MeU43MXFpY0k0U2NLejlfeXBqS0lUSlpwWGhuY2ZpM0RJNmxRNzZnVUV3TDRXSjNVMUROX3JwZ3M2dGdmcXM2X2lwTU1mZ1BzeHpTNUlWTGkt?oc=5",
-    "published": "2026-12-08T21:26:22+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1pnanBUZTI1b3dZOHM5X0gwRWVxZDI5VWttbVVaZUc5bDRnWDFyNkNLNzBVMnlqLUhTcjl6NWJ2Uk03QW92aEVnV0gwNXB3cGJXM3pqWDY1akFKakNnV0ZMajA4TjJWQkNGUHp5TjExRENHaU1MT3RVYURmbG1CekJn?oc=5",
+    "published": "2026-12-10T22:05:53+00:00",
+    "flags": []
+   },
+   {
+    "title": "Florida Elections: Who Led In Prediction Markets",
+    "outlet": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDJpWHp4blpMckdhVTNGaXRCUFBiR3NYcmphQmo1YVJURjd1eWg2aF8weFdYenpuX0xFeGpJck1rNFExd3RaRGIwTHozaFZzUXFjdk9FT09KUXN0TGRiX0ZsWlNMVWZkNzMzbHRIM2N4S1U2R0hVWmdUTEh4eWJjM29GdTZRR0dpZ2k0U0tR?oc=5",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
   "GOV-GA": [
    {
+    "title": "How Georgia Voted in the 2026 Election by Race, Gender, Age and Education",
+    "outlet": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnp6aC1fb1pwVGlMemdFSlNUazJtVHZWX2gyakx4SVZTSjIzTjZMVGZyb3NwU1lISG1hc0hIY3hBRTFMWDJzRFFvNXJnbEZ3WlF6bkQ2N2ZWNEdxRl9iV0drazN1RHl6SGlaWlB1SUxfRTZtY1ZwNHpGejVWaWdkZVpR?oc=5",
+    "published": "2026-12-10T22:05:52+00:00",
+    "flags": []
+   },
+   {
     "title": "Georgia Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1ZHbTQwX0FGU1VyMXZlb0JqdV9HbDBobEtwLXZUN3VfbEFiTEd5MzJSUS11RTlGemstUzhTc3pCbXNpeTZTdUpWNURnZWlmT1FNVm9ZODkyRTVVcVZPS3p3Z3dvOTJqUXhtbkFFcVd6RVFSa09xT01DdVZjeHdnc2diVHA3dW9kTEIySTR3?oc=5",
-    "published": "2026-12-08T14:44:00+00:00",
-    "flags": []
-   },
-   {
-    "title": "Latest Governor Polls: Election 2026",
-    "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxQ1V3Wmo0azVsV1dIb0Y3Qjd2ZGptMDZEVF9MeU43MXFpY0k0U2NLejlfeXBqS0lUSlpwWGhuY2ZpM0RJNmxRNzZnVUV3TDRXSjNVMUROX3JwZ3M2dGdmcXM2X2lwTU1mZ1BzeHpTNUlWTGkt?oc=5",
-    "published": "2026-12-08T21:26:22+00:00",
-    "flags": []
-   },
-   {
-    "title": "2026 Governor Election Results",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5",
-    "published": "2026-12-07T08:00:00+00:00",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
   "GOV-IA": [
    {
-    "title": "2026 IA Election Results - Iowa Governor/Lieutenant Governor",
-    "outlet": "Online Athens",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUI4UUViQkZObzJpT1dyRVd2azc5U19UdmRFVTA3cXZWNDYzRHhTa3I3Z18yUzRoYWlEQjNnLVg5Nm9FUlBiMEtqOWgteTNKVm5TVmowN1hMMS1sQldwSVRIVzBHNFFwTkNRM3UtUW1JbGtvVFdVLWFFQmNKZmZhUGw2bkZOZGN1Zk9aT3pWV3ZOb0s2YlFPMHVQbDRTXzBTYXpDRUpGek1oVE9hVEE?oc=5",
-    "published": "2026-12-09T00:19:58+00:00",
-    "flags": []
-   },
-   {
-    "title": "Latest Governor Polls: Election 2026",
-    "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxQ1V3Wmo0azVsV1dIb0Y3Qjd2ZGptMDZEVF9MeU43MXFpY0k0U2NLejlfeXBqS0lUSlpwWGhuY2ZpM0RJNmxRNzZnVUV3TDRXSjNVMUROX3JwZ3M2dGdmcXM2X2lwTU1mZ1BzeHpTNUlWTGkt?oc=5",
-    "published": "2026-12-08T21:26:22+00:00",
+    "title": "Iowa Elections: Who Led In Prediction Markets",
+    "outlet": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmFvdEpiREZwV0Qwb2p2TXBXSFVObGJKYlNVUFdHRFI4dk1GRWc1bktLRVdqTmtyb0VFd2NQbTR6SlBOQXVsdHNzMjNEOEFtc1FSNlRnVzVmdTJhY0E2VnJDNGZpc180aXJJeXpNVWJoWXR4UEU3cldDb1J5Zm00M2RxOXhoT1NSSUE?oc=5",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
   "GOV-KS": [
    {
-    "title": "2026 Governor Election Results",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5",
-    "published": "2026-12-09T03:36:03+00:00",
-    "flags": []
-   },
-   {
     "title": "Kansas Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnRfeTZzRlQtMWVlMWJwUWpIbnpWSEVnUDdUZkljMnZoR2hjWkNsd3E4Zmp0SFFRdl9WN1JBcW42TndhcmNyMlNoeTMtcmJLV2FTNDFqTUt3OS0xRURHVnRHdnVzeUJEcHlfcE9HeUpBcHBiQzBtNWo2SUxLMnhUcFlNaFY3aXlNSS1yQg?oc=5",
-    "published": "2026-12-08T14:44:00+00:00",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
+   },
+   {
+    "title": "November 3, 2026 Election Results: Adam Hamilton defeats U.S. Sen. Roger Marshall",
+    "outlet": "KMBC",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3VPVzZsd3dOU2FYZjZJeU9XMzZGNGdqTnhNYm45REEyWFdOVDRyUUFNWE0zX0lKazJNYnlsNUNpTTN2YmNIdDNSa3V2T2I0TU9ESGIyazQ1LU9xazdIX0VnTnRkRVdHb2lHelV5d1JETkxmckpidElXekJBa2NaS2pUdG5DQkwtYWdnanFXd1hlc3oxVzE4Ylpn?oc=5",
+    "published": "2026-12-11T18:53:00+00:00",
+    "flags": [
+     "call"
+    ]
    }
   ],
   "GOV-MI": [
@@ -25915,23 +26282,16 @@
     "title": "Michigan Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkpKNlJldE9XdGpfd3hyLXZpQnIzVWo1R3IxVkJuZ3NTSU52MmF1UDgwQXRseHFIaVRyT1U1MlAwM3lVNktYTU9OUVF4ZHFiaUZNOV9adnRkUmVpNlVwd2NaSHJrUWZKcUFfdjdxS2YzYTd2X0IyTzlmd1VFUGNTbjJxNDRrc3NSQ2dtQ3FqTQ?oc=5",
-    "published": "2026-12-08T14:44:00+00:00",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
   "GOV-MN": [
    {
-    "title": "2026 MN Election Results - Minnesota Governor & Lieutenant Governor",
-    "outlet": "Reno Gazette Journal",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVG1LSm5GUXVvWXdvZFVjQmdWaXk2emN6anp5aVJveXd6RlYwZ25TZTNmOGRSRG5XTnlkWW40d2hBT3NVWkZZYWxEN01Hcmc0TEx3VHA3czRtN0RZQ202YjJ2dTNkdzk0TktHc0xlNS1vOEFoc0xWNEhld3FmdnNtRTZmaW9VdWdHQWhvblB0aW4zTWZwTEhRSlZkb0NiVEZMWEE?oc=5",
-    "published": "2026-12-09T00:51:27+00:00",
-    "flags": []
-   },
-   {
     "title": "Minnesota Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1pWSlVJX3dZbUM2UDB1aXlMbXhQajBNWEpIYmYwYWt2ZXBvLWlQRjNCVzZtWkdoOWNqNWd4dVVNUnlZc1Joa0oxX292M0xSNDI2NE14UlJPck9aYUNqOW1BRlhOdjB1aEVIbHhJd3pLczhCRmVJZVJqY1U3cV9FX2IyTnJLZHJUY0FhdHZEaTk?oc=5",
-    "published": "2026-12-07T14:31:00+00:00",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
@@ -25940,16 +26300,23 @@
     "title": "Nebraska Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzFKSVdHR0VwdEdXbjVyY05kU3Q3MWxzd3RLd2dJUDJJZm9SU3dYSDhYVDV5alhLX2YzTVNUUDFraWdUclpEbFZtczIxLVNUY1JVVVk0ZWRtR2NIN3pLUDNSb2xONkkwLWRVZWRwTF80NGdRSThXcTlSSC1wYTBCUU9EQmFQU0JhWjFOVVM2UQ?oc=5",
-    "published": "2026-12-08T14:44:00+00:00",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
   "GOV-NH": [
    {
-    "title": "Vermont Governor Election 2026: Latest Polls",
+    "title": "New Hampshire Governor Election 2026: Latest Polls",
     "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1NQZ3NhVHdJaE5GSjZ5YjRkMXZhMUs3OFByN0hzNFRZdGtWQm5FVC1fUWFtbTRiM3dMY3ZWTzZfQW9KQkRqOEdNc3JfVTFTZDQ1N3l2UENhaGdhbG1YQXdDeEdiaHdPNG9qNm82Z0dnUk15UVBYN0RfbHNYZkZHbTBFc1F6dllJYjhv?oc=5",
-    "published": "2026-12-08T21:24:40+00:00",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHI2Z1ExY2pVbER2VVVNOEtIS1FITW9rSDM2TENFRk15YzRGSDNQc2d6RndPMl9rQ3p2cFByV3V1a0xLV2hKWklYM2RkWWdnYy11bmZ5Vl81dTZva2tqN2JmdE1xV0ZCczJteXgtNGVrYWVJRmxPdzR3ZlByYUR4VmxFdEZJUDA1MlhWRlo5VGNPaVE?oc=5",
+    "published": "2026-12-11T19:15:18+00:00",
+    "flags": []
+   },
+   {
+    "title": "New Hampshire Elections: Who Led In Prediction Markets",
+    "outlet": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc016QWttUDc1ZFRKN0d1VnJkWDJJTkF1bHZDb0kwV1czRWkxV1V5NU1kTmZmckZkeHVpSUMyZzA0VTUxeS1KV3NYZy1OdEQxb2J5SXQtd3hOSFVOMDJvZFBXelh0T2FLQ1c5MW8xNjhzX3NhUzgxVlhIRjhRYmEtYW1adnRWaVpUbnJ3azltdTkwUG01T1E?oc=5",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
@@ -25958,58 +26325,35 @@
     "title": "Nevada Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWZZZ1V1NzN1TkdpNGFkQlFSem9aOEd0RGZGSk9Xc0N1RjRGY1ZtVUdHMjhycVhUQi1BbDF4SGVnOEhMUWpGZkc2M1NLbUxLOGZwTW1XU1RKb0RCeXJkbTd4OXRCNWo3Z1lXT0lPcmc2NEw3WUp3TEJTcGNRYWFLWWU1VnF3c09Qa3hSdg?oc=5",
-    "published": "2026-12-07T14:31:00+00:00",
+    "published": "2026-12-10T12:54:00+00:00",
     "flags": []
    }
   ],
-  "GOV-OH": [
+  "GOV-OH": [],
+  "GOV-OK": [
    {
-    "title": "2026 Ohio Midterm Election Results",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoRXFabEpDYThvalh6ektrQXRqYldZRzNvMzFBRTFrZDlablN2aTRvWkdoQi1QdUx2Z0ZMTUVxQ3BFUk1XUFA3LTNGOWtfS1l0N2Nhd25TZlZkZzRiZEE1a0JwV0lNN2M?oc=5",
-    "published": "2026-12-09T06:06:18+00:00",
-    "flags": []
-   },
-   {
-    "title": "2026 Governor Election Results",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5",
-    "published": "2026-12-07T08:00:00+00:00",
+    "title": "Oklahoma Elections: Who Led In Prediction Markets",
+    "outlet": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLV94Ml9QdXlSTkFQTkt3SHNvMlBEN1I5bzJWZTZ6ejl6WEZvdjdUTnZvODFRYmMtT0swb0Q3RktrMFAtWlk1ME9wdDV1YXVZeGVFSWNmeHVJMUF0bUZZemtTSVVqME9RM1Z6alA2RFpqN0NNal9xeGI4eDd4MFVQcXVZNTVUQjNEV1FfSFIwRQ?oc=5",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
-  "GOV-OK": [],
   "GOV-OR": [
    {
     "title": "Oregon Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzFxUnZPZTVkeXZZZzh3dW0ybnNVQmZXWGNQV3pSem54bWo3TUNkZ0JIRWdDT3dXSkFsYUo5SC1YakVSSVlPMU5lZmJCQlEwOWVLeUFaQmt4alZwM1hCc2FiYnZzd1Zmajh6VmMzTUtQa0xZVUJvdzhYUzJwcUxraEs2ZEZDU2VRd09tTg?oc=5",
-    "published": "2026-12-08T14:44:00+00:00",
+    "published": "2026-12-10T12:54:00+00:00",
     "flags": []
    }
   ],
   "GOV-TX": [
    {
-    "title": "Texas Governor Election 2026 Live Results: Gina Hinojosa Wins",
-    "outlet": "NBC News",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQZXYyNUhlamVVZDZvbkRwdjB2NENEX2Y0Z1F4NzE0MXpTV2xxa0ZYWnYtRkhqaXZMMk9qUllzYTNuZGtCOVk3a0NJSmJHTkUwMGY5OUJkY051YVVpcFFEbzVCNll4NWpFMnNPbW5ISFpfOE9UQUhYbVFB?oc=5",
-    "published": "2026-12-08T17:45:25+00:00",
-    "flags": [
-     "call"
-    ]
-   },
-   {
-    "title": "2026 Texas Midterm Election Results",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01ekZMQkpEN0tQTUl1N0o5UXBMWXVSWHV4aG1ZYnNuT2lCRllyUlhTV3JmeHdaMnY1d3lQZ0xsR1Q0LXhmNlNKTUdxeVhrMWgtZXlwRTQtQXZQbExjUUZENXFId3Z0dy1O?oc=5",
-    "published": "2026-12-09T08:05:05+00:00",
-    "flags": []
-   },
-   {
-    "title": "2026 Governor Election Results",
-    "outlet": "AP News",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5",
-    "published": "2026-12-07T08:00:00+00:00",
+    "title": "How Texas Voted in 2026",
+    "outlet": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jT3l2eVZicnkxNjNzWW9QcDlmR0NneThvdWNvSUZtUHV1dDhUWGlGYmtEdnZ2cTY4MVNhcFNsM2tFYzhKUWVhRGQxd1pmM3B2NkhtNUxJandadHNCSDllTWtpT3QwREhvWXdCcEJwWGdCN2FKLXVZSDg4TklpUTg?oc=5",
+    "published": "2026-12-10T22:06:14+00:00",
     "flags": []
    }
   ],
@@ -26018,7 +26362,14 @@
     "title": "Vermont Governor Election 2026: Latest Polls",
     "outlet": "The New York Times",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1NQZ3NhVHdJaE5GSjZ5YjRkMXZhMUs3OFByN0hzNFRZdGtWQm5FVC1fUWFtbTRiM3dMY3ZWTzZfQW9KQkRqOEdNc3JfVTFTZDQ1N3l2UENhaGdhbG1YQXdDeEdiaHdPNG9qNm82Z0dnUk15UVBYN0RfbHNYZkZHbTBFc1F6dllJYjhv?oc=5",
-    "published": "2026-12-08T21:24:40+00:00",
+    "published": "2026-12-11T19:21:21+00:00",
+    "flags": []
+   },
+   {
+    "title": "Vermont Elections: Who Led In Prediction Markets",
+    "outlet": "Forbes",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYzBOa0dIMkF0NzNQbUhHM0NuMTFxLWdyNC1HdTVCZ3NNY21EbGVBRWNGSHpXMzZoX0Rrd3dZRVZKbC1scXhtWEFfUlB5ZTNETk9HbW9wVkVucFlTRklkTnEwMjJEaWRORldSUXhBdkZaMi0wWkNXVHYyLUFERGppZm05SWUtZ1Y5aGNVc0F3?oc=5",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ],
@@ -26027,7 +26378,7 @@
     "title": "Wisconsin Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUEIzaEpsVzFzcGpualIzUkcyd2xZcHM2YkRqMWtXc0RBY1RUZThwTlFzeHg4bEVUNzA5RjBfbUdHR2tLR0ZJbW9tdXFlSVp1bVhLREFLQVZ5Q002eE9DZk52U0lZLVlfenk0N0NqeW00LWpVQnMwRzVNMC1fd1BsRHJtei1YQWk5UUxDS1IyUFg?oc=5",
-    "published": "2026-12-07T14:31:00+00:00",
+    "published": "2026-12-11T13:00:00+00:00",
     "flags": []
    }
   ]
