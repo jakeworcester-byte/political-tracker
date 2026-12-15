@@ -1,8 +1,8 @@
 {
- "run_date": "2026-12-13",
+ "run_date": "2026-12-15",
  "edition": "am",
- "generated_at": "2026-12-13T11:10:02.447004+00:00",
- "previous_snapshot": "2026-12-09-am",
+ "generated_at": "2026-12-15T11:09:55.125521+00:00",
+ "previous_snapshot": "2026-12-13-am",
  "ratings_frozen_from": "2026-11-03",
  "sources": {
   "house": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
@@ -74,10 +74,7 @@
   },
   "majority": 51
  },
- "newly_called": [
-  "HOU-LA-05",
-  "HOU-LA-06"
- ],
+ "newly_called": [],
  "uncalled_competitive": [],
  "pending_safe": [],
  "reverted_to_uncalled": [],
@@ -1164,6 +1161,11 @@
    },
    {
     "snapshot": "2026-12-13-am",
+    "competitive_called": 103,
+    "new": 0
+   },
+   {
+    "snapshot": "2026-12-15-am",
     "competitive_called": 103,
     "new": 0
    }
@@ -3396,7 +3398,7 @@
      "name": "Bob Smith",
      "party": "R",
      "party_label": "Republican",
-     "pct": 34.4,
+     "pct": 33.4,
      "winner": false
     }
    ],
@@ -3416,7 +3418,7 @@
     "pct": 66.6,
     "winner": true
    },
-   "margin_pts": 32.2,
+   "margin_pts": 33.2,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -5546,7 +5548,7 @@
      "name": "Sarah McBride",
      "party": "D",
      "party_label": "Democratic",
-     "pct": 64.4,
+     "pct": 64.3,
      "winner": true
     },
     {
@@ -5563,17 +5565,17 @@
     "name": "Sarah McBride",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 64.4,
+    "pct": 64.3,
     "winner": true
    },
    "leader": {
     "name": "Sarah McBride",
     "party": "D",
     "party_label": "Democratic",
-    "pct": 64.4,
+    "pct": 64.3,
     "winner": true
    },
-   "margin_pts": 28.8,
+   "margin_pts": 28.7,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -7542,7 +7544,7 @@
      "name": "John Cowan",
      "party": "R",
      "party_label": "Republican",
-     "pct": 55.4,
+     "pct": 55.3,
      "winner": true
     },
     {
@@ -7559,17 +7561,17 @@
     "name": "John Cowan",
     "party": "R",
     "party_label": "Republican",
-    "pct": 55.4,
+    "pct": 55.3,
     "winner": true
    },
    "leader": {
     "name": "John Cowan",
     "party": "R",
     "party_label": "Republican",
-    "pct": 55.4,
+    "pct": 55.3,
     "winner": true
    },
-   "margin_pts": 10.8,
+   "margin_pts": 10.7,
    "has_results": true,
    "final_rating": null,
    "final_score": null,
@@ -26202,11 +26204,13 @@
  "news": {
   "GOV-AK": [
    {
-    "title": "Alaska Elections: Who Led In Prediction Markets",
-    "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDhuenNlMmFvQnF1VWRrT215Z2VQRmVYNlZwdUVqMzh6ellzVkxtYkd5a3lQRFpWb0tJbHVJVmdJYnFCaXEwQ1V3V05EaHhWZndWdXFsRkxWVVg3NXhUeE90TzdyY216QVVnT3M0UWZrYWxnWmxfdWFzbl9uak82aW9Kell6T2tmcGF5OQ?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
-    "flags": []
+    "title": "DOJ issues new wave of subpoenas in criminal probe of Alaska Senate race, sources say - ABC News",
+    "outlet": "ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZTc4V0ZWNm9MTnd6Zkc2UEVWbVFVMnNNeWYwXzBTX1N3ZEdEcUNZQ2w3TFdBQXQtX05uVjI2blVyekxhWGplTFFVRjd6UUlnSXRhTUtIckRKSnpEdDhvMl9YWHVSVUpXVG1WR1RXUDR0RUlWUzVydlBpR0FrTjdVdWFyZm9vQnppeFZRUnhnTWN4cEViZkhGdlMtSHNsUEx6S3NuY1BsTXliQdIBrwFBVV95cUxOcHpZWE1VWEZGWWFyNEt3OUVTUHU5bjhkTTZMWk5uamVveUdxVzlIUVpIMHVaR2RPT1o1M2RxMDZoblJVQWtOS21TRGxNOEFIVU1tY1o5QkxYSGhycHNVOGR6Z2JVYXV4QjM0ZFVyd3dlU1QyRjgyTTJNYmUwcUJYTmlwcTlqQVp4dUpZOHY4aHpBV1BqcXlCaEMybE9FTE1wZnlhaEc2Q3hHSC1TdzdZ?oc=5",
+    "published": "2026-12-13T13:30:09+00:00",
+    "flags": [
+     "legal"
+    ]
    }
   ],
   "GOV-AZ": [
@@ -26214,162 +26218,61 @@
     "title": "Arizona Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQckRjb25RZDZQYmpyeHdKU3NtUmlZeDZUd3dyTEdTUG82ODJBWDhVOHd5aHhiTkZKSXdadWhMZWd1YlFvTkpGQnBZb2RueS1ZSnVjS1JBajliQldmTm5CNndxMy1lMHFWMFFWb3JudF9PdTFnclhycElmY0I3aUwwbVJzc0p5dTd4M0hGWVl3?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
+    "published": "2026-12-14T13:46:00+00:00",
     "flags": []
    }
   ],
   "GOV-FL": [
    {
-    "title": "How Florida Voted in the 2026 Election by Race, Gender, Age and Education",
-    "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1pnanBUZTI1b3dZOHM5X0gwRWVxZDI5VWttbVVaZUc5bDRnWDFyNkNLNzBVMnlqLUhTcjl6NWJ2Uk03QW92aEVnV0gwNXB3cGJXM3pqWDY1akFKakNnV0ZMajA4TjJWQkNGUHp5TjExRENHaU1MT3RVYURmbG1CekJn?oc=5",
-    "published": "2026-12-10T22:05:53+00:00",
-    "flags": []
-   },
-   {
     "title": "Florida Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDJpWHp4blpMckdhVTNGaXRCUFBiR3NYcmphQmo1YVJURjd1eWg2aF8weFdYenpuX0xFeGpJck1rNFExd3RaRGIwTHozaFZzUXFjdk9FT09KUXN0TGRiX0ZsWlNMVWZkNzMzbHRIM2N4S1U2R0hVWmdUTEh4eWJjM29GdTZRR0dpZ2k0U0tR?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
+    "published": "2026-12-14T13:46:00+00:00",
     "flags": []
    }
   ],
-  "GOV-GA": [
-   {
-    "title": "How Georgia Voted in the 2026 Election by Race, Gender, Age and Education",
-    "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnp6aC1fb1pwVGlMemdFSlNUazJtVHZWX2gyakx4SVZTSjIzTjZMVGZyb3NwU1lISG1hc0hIY3hBRTFMWDJzRFFvNXJnbEZ3WlF6bkQ2N2ZWNEdxRl9iV0drazN1RHl6SGlaWlB1SUxfRTZtY1ZwNHpGejVWaWdkZVpR?oc=5",
-    "published": "2026-12-10T22:05:52+00:00",
-    "flags": []
-   },
-   {
-    "title": "Georgia Elections: Who Led In Prediction Markets",
-    "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1ZHbTQwX0FGU1VyMXZlb0JqdV9HbDBobEtwLXZUN3VfbEFiTEd5MzJSUS11RTlGemstUzhTc3pCbXNpeTZTdUpWNURnZWlmT1FNVm9ZODkyRTVVcVZPS3p3Z3dvOTJqUXhtbkFFcVd6RVFSa09xT01DdVZjeHdnc2diVHA3dW9kTEIySTR3?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
-    "flags": []
-   }
-  ],
-  "GOV-IA": [
-   {
-    "title": "Iowa Elections: Who Led In Prediction Markets",
-    "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmFvdEpiREZwV0Qwb2p2TXBXSFVObGJKYlNVUFdHRFI4dk1GRWc1bktLRVdqTmtyb0VFd2NQbTR6SlBOQXVsdHNzMjNEOEFtc1FSNlRnVzVmdTJhY0E2VnJDNGZpc180aXJJeXpNVWJoWXR4UEU3cldDb1J5Zm00M2RxOXhoT1NSSUE?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
-    "flags": []
-   }
-  ],
-  "GOV-KS": [
-   {
-    "title": "Kansas Elections: Who Led In Prediction Markets",
-    "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnRfeTZzRlQtMWVlMWJwUWpIbnpWSEVnUDdUZkljMnZoR2hjWkNsd3E4Zmp0SFFRdl9WN1JBcW42TndhcmNyMlNoeTMtcmJLV2FTNDFqTUt3OS0xRURHVnRHdnVzeUJEcHlfcE9HeUpBcHBiQzBtNWo2SUxLMnhUcFlNaFY3aXlNSS1yQg?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
-    "flags": []
-   },
-   {
-    "title": "November 3, 2026 Election Results: Adam Hamilton defeats U.S. Sen. Roger Marshall",
-    "outlet": "KMBC",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3VPVzZsd3dOU2FYZjZJeU9XMzZGNGdqTnhNYm45REEyWFdOVDRyUUFNWE0zX0lKazJNYnlsNUNpTTN2YmNIdDNSa3V2T2I0TU9ESGIyazQ1LU9xazdIX0VnTnRkRVdHb2lHelV5d1JETkxmckpidElXekJBa2NaS2pUdG5DQkwtYWdnanFXd1hlc3oxVzE4Ylpn?oc=5",
-    "published": "2026-12-11T18:53:00+00:00",
-    "flags": [
-     "call"
-    ]
-   }
-  ],
-  "GOV-MI": [
-   {
-    "title": "Michigan Elections: Who Led In Prediction Markets",
-    "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkpKNlJldE9XdGpfd3hyLXZpQnIzVWo1R3IxVkJuZ3NTSU52MmF1UDgwQXRseHFIaVRyT1U1MlAwM3lVNktYTU9OUVF4ZHFiaUZNOV9adnRkUmVpNlVwd2NaSHJrUWZKcUFfdjdxS2YzYTd2X0IyTzlmd1VFUGNTbjJxNDRrc3NSQ2dtQ3FqTQ?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
-    "flags": []
-   }
-  ],
-  "GOV-MN": [
-   {
-    "title": "Minnesota Elections: Who Led In Prediction Markets",
-    "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1pWSlVJX3dZbUM2UDB1aXlMbXhQajBNWEpIYmYwYWt2ZXBvLWlQRjNCVzZtWkdoOWNqNWd4dVVNUnlZc1Joa0oxX292M0xSNDI2NE14UlJPck9aYUNqOW1BRlhOdjB1aEVIbHhJd3pLczhCRmVJZVJqY1U3cV9FX2IyTnJLZHJUY0FhdHZEaTk?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
-    "flags": []
-   }
-  ],
+  "GOV-GA": [],
+  "GOV-IA": [],
+  "GOV-KS": [],
+  "GOV-MI": [],
+  "GOV-MN": [],
   "GOV-NE": [
    {
     "title": "Nebraska Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzFKSVdHR0VwdEdXbjVyY05kU3Q3MWxzd3RLd2dJUDJJZm9SU3dYSDhYVDV5alhLX2YzTVNUUDFraWdUclpEbFZtczIxLVNUY1JVVVk0ZWRtR2NIN3pLUDNSb2xONkkwLWRVZWRwTF80NGdRSThXcTlSSC1wYTBCUU9EQmFQU0JhWjFOVVM2UQ?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
+    "published": "2026-12-14T13:46:00+00:00",
     "flags": []
    }
   ],
-  "GOV-NH": [
-   {
-    "title": "New Hampshire Governor Election 2026: Latest Polls",
-    "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHI2Z1ExY2pVbER2VVVNOEtIS1FITW9rSDM2TENFRk15YzRGSDNQc2d6RndPMl9rQ3p2cFByV3V1a0xLV2hKWklYM2RkWWdnYy11bmZ5Vl81dTZva2tqN2JmdE1xV0ZCczJteXgtNGVrYWVJRmxPdzR3ZlByYUR4VmxFdEZJUDA1MlhWRlo5VGNPaVE?oc=5",
-    "published": "2026-12-11T19:15:18+00:00",
-    "flags": []
-   },
-   {
-    "title": "New Hampshire Elections: Who Led In Prediction Markets",
-    "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc016QWttUDc1ZFRKN0d1VnJkWDJJTkF1bHZDb0kwV1czRWkxV1V5NU1kTmZmckZkeHVpSUMyZzA0VTUxeS1KV3NYZy1OdEQxb2J5SXQtd3hOSFVOMDJvZFBXelh0T2FLQ1c5MW8xNjhzX3NhUzgxVlhIRjhRYmEtYW1adnRWaVpUbnJ3azltdTkwUG01T1E?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
-    "flags": []
-   }
-  ],
+  "GOV-NH": [],
   "GOV-NV": [
    {
     "title": "Nevada Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWZZZ1V1NzN1TkdpNGFkQlFSem9aOEd0RGZGSk9Xc0N1RjRGY1ZtVUdHMjhycVhUQi1BbDF4SGVnOEhMUWpGZkc2M1NLbUxLOGZwTW1XU1RKb0RCeXJkbTd4OXRCNWo3Z1lXT0lPcmc2NEw3WUp3TEJTcGNRYWFLWWU1VnF3c09Qa3hSdg?oc=5",
-    "published": "2026-12-10T12:54:00+00:00",
+    "published": "2026-12-14T13:46:00+00:00",
     "flags": []
    }
   ],
-  "GOV-OH": [],
-  "GOV-OK": [
+  "GOV-OH": [
    {
-    "title": "Oklahoma Elections: Who Led In Prediction Markets",
+    "title": "Ohio Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLV94Ml9QdXlSTkFQTkt3SHNvMlBEN1I5bzJWZTZ6ejl6WEZvdjdUTnZvODFRYmMtT0swb0Q3RktrMFAtWlk1ME9wdDV1YXVZeGVFSWNmeHVJMUF0bUZZemtTSVVqME9RM1Z6alA2RFpqN0NNal9xeGI4eDd4MFVQcXVZNTVUQjNEV1FfSFIwRQ?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTh6b1Q4d3F3YkQ5V2dyNE5NYTYwNWp5akFBTmZybjdMSVpIWU4wN21SMXRjWDNHYUJLZmFMZW9fOHA5b2VFTnJVVm16eVNyWGQ0OEVKOEZsekcwOGdLOHk1bnRNUUpyYUtKWUVGRjZhNWRZQmpUMm1KZVNTSG5zNW9mSXRBQmo4T1E?oc=5",
+    "published": "2026-12-14T13:46:00+00:00",
     "flags": []
    }
   ],
-  "GOV-OR": [
-   {
-    "title": "Oregon Elections: Who Led In Prediction Markets",
-    "outlet": "Forbes",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzFxUnZPZTVkeXZZZzh3dW0ybnNVQmZXWGNQV3pSem54bWo3TUNkZ0JIRWdDT3dXSkFsYUo5SC1YakVSSVlPMU5lZmJCQlEwOWVLeUFaQmt4alZwM1hCc2FiYnZzd1Zmajh6VmMzTUtQa0xZVUJvdzhYUzJwcUxraEs2ZEZDU2VRd09tTg?oc=5",
-    "published": "2026-12-10T12:54:00+00:00",
-    "flags": []
-   }
-  ],
-  "GOV-TX": [
-   {
-    "title": "How Texas Voted in 2026",
-    "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jT3l2eVZicnkxNjNzWW9QcDlmR0NneThvdWNvSUZtUHV1dDhUWGlGYmtEdnZ2cTY4MVNhcFNsM2tFYzhKUWVhRGQxd1pmM3B2NkhtNUxJandadHNCSDllTWtpT3QwREhvWXdCcEJwWGdCN2FKLXVZSDg4TklpUTg?oc=5",
-    "published": "2026-12-10T22:06:14+00:00",
-    "flags": []
-   }
-  ],
+  "GOV-OK": [],
+  "GOV-OR": [],
+  "GOV-TX": [],
   "GOV-VT": [
-   {
-    "title": "Vermont Governor Election 2026: Latest Polls",
-    "outlet": "The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1NQZ3NhVHdJaE5GSjZ5YjRkMXZhMUs3OFByN0hzNFRZdGtWQm5FVC1fUWFtbTRiM3dMY3ZWTzZfQW9KQkRqOEdNc3JfVTFTZDQ1N3l2UENhaGdhbG1YQXdDeEdiaHdPNG9qNm82Z0dnUk15UVBYN0RfbHNYZkZHbTBFc1F6dllJYjhv?oc=5",
-    "published": "2026-12-11T19:21:21+00:00",
-    "flags": []
-   },
    {
     "title": "Vermont Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYzBOa0dIMkF0NzNQbUhHM0NuMTFxLWdyNC1HdTVCZ3NNY21EbGVBRWNGSHpXMzZoX0Rrd3dZRVZKbC1scXhtWEFfUlB5ZTNETk9HbW9wVkVucFlTRklkTnEwMjJEaWRORldSUXhBdkZaMi0wWkNXVHYyLUFERGppZm05SWUtZ1Y5aGNVc0F3?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
+    "published": "2026-12-14T13:46:00+00:00",
     "flags": []
    }
   ],
@@ -26378,7 +26281,7 @@
     "title": "Wisconsin Elections: Who Led In Prediction Markets",
     "outlet": "Forbes",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUEIzaEpsVzFzcGpualIzUkcyd2xZcHM2YkRqMWtXc0RBY1RUZThwTlFzeHg4bEVUNzA5RjBfbUdHR2tLR0ZJbW9tdXFlSVp1bVhLREFLQVZ5Q002eE9DZk52U0lZLVlfenk0N0NqeW00LWpVQnMwRzVNMC1fd1BsRHJtei1YQWk5UUxDS1IyUFg?oc=5",
-    "published": "2026-12-11T13:00:00+00:00",
+    "published": "2026-12-14T13:46:00+00:00",
     "flags": []
    }
   ]
