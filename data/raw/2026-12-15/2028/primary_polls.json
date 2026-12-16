@@ -1,76 +1,107 @@
 {
  "D": {
   "source_url": "https://en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2028_Democratic_Party_presidential_primaries",
-  "n_polls": 15,
+  "n_polls": 17,
   "window_days": 45,
   "latest_poll": {
-   "pollster": "NBC News/SurveyMonkey",
-   "end_date": "2026-12-07",
+   "pollster": "Echelon Insights",
+   "end_date": "2026-12-14",
    "pct": {
     "Andy Beshear": 3.0,
-    "Pete Buttigieg": 10.0,
-    "Kamala Harris": 22.0,
-    "Mark Kelly": 7.0,
-    "Gavin Newsom": 10.0,
-    "Alexandria Ocasio-Cortez": 11.0,
-    "Jon Ossoff": 12.0,
-    "JB Pritzker": 2.0,
-    "Josh Shapiro": 3.0
+    "Cory Booker": 4.0,
+    "Pete Buttigieg": 14.0,
+    "Kamala Harris": 21.0,
+    "Mark Kelly": 6.0,
+    "Gavin Newsom": 16.0,
+    "Jon Ossoff": 9.0,
+    "JB Pritzker": 3.0,
+    "Josh Shapiro": 4.0
    }
   },
   "average": [
    {
     "name": "Kamala Harris",
-    "pct": 19.9,
-    "n_polls": 15
+    "pct": 19.3,
+    "n_polls": 17
    },
    {
     "name": "Gavin Newsom",
-    "pct": 12.3,
-    "n_polls": 15
+    "pct": 12.2,
+    "n_polls": 17
    },
    {
     "name": "Alexandria Ocasio-Cortez",
-    "pct": 12.2,
-    "n_polls": 15
+    "pct": 12.0,
+    "n_polls": 16
    },
    {
     "name": "Pete Buttigieg",
-    "pct": 11.7,
-    "n_polls": 15
+    "pct": 11.6,
+    "n_polls": 17
    },
    {
     "name": "Jon Ossoff",
-    "pct": 11.3,
-    "n_polls": 14
+    "pct": 10.9,
+    "n_polls": 16
    },
    {
     "name": "Mark Kelly",
-    "pct": 5.3,
-    "n_polls": 12
+    "pct": 5.4,
+    "n_polls": 14
    },
    {
     "name": "Josh Shapiro",
-    "pct": 4.1,
-    "n_polls": 15
+    "pct": 4.0,
+    "n_polls": 17
    },
    {
     "name": "Andy Beshear",
     "pct": 2.7,
-    "n_polls": 15
-   },
-   {
-    "name": "JB Pritzker",
-    "pct": 2.7,
-    "n_polls": 14
+    "n_polls": 17
    },
    {
     "name": "Cory Booker",
     "pct": 2.6,
-    "n_polls": 10
+    "n_polls": 12
+   },
+   {
+    "name": "JB Pritzker",
+    "pct": 2.6,
+    "n_polls": 16
    }
   ],
   "polls": [
+   {
+    "pollster": "Echelon Insights",
+    "end_date": "2026-12-14",
+    "pct": {
+     "Andy Beshear": 3.0,
+     "Cory Booker": 4.0,
+     "Pete Buttigieg": 14.0,
+     "Kamala Harris": 21.0,
+     "Mark Kelly": 6.0,
+     "Gavin Newsom": 16.0,
+     "Jon Ossoff": 9.0,
+     "JB Pritzker": 3.0,
+     "Josh Shapiro": 4.0
+    }
+   },
+   {
+    "pollster": "The Washington Post/Ipsos",
+    "end_date": "2026-12-08",
+    "pct": {
+     "Andy Beshear": 2.0,
+     "Cory Booker": 1.0,
+     "Pete Buttigieg": 9.0,
+     "Kamala Harris": 9.0,
+     "Mark Kelly": 6.0,
+     "Gavin Newsom": 7.0,
+     "Alexandria Ocasio-Cortez": 8.0,
+     "Jon Ossoff": 7.0,
+     "JB Pritzker": 2.0,
+     "Josh Shapiro": 3.0
+    }
+   },
    {
     "pollster": "NBC News/SurveyMonkey",
     "end_date": "2026-12-07",
@@ -223,67 +254,39 @@
      "JB Pritzker": 3.0,
      "Josh Shapiro": 7.0
     }
-   },
-   {
-    "pollster": "Economist/YouGov",
-    "end_date": "2026-11-11",
-    "pct": {
-     "Andy Beshear": 3.0,
-     "Cory Booker": 2.0,
-     "Pete Buttigieg": 10.0,
-     "Kamala Harris": 20.0,
-     "Mark Kelly": 4.0,
-     "Gavin Newsom": 13.0,
-     "Alexandria Ocasio-Cortez": 12.0,
-     "Jon Ossoff": 15.0,
-     "JB Pritzker": 3.0,
-     "Josh Shapiro": 3.0
-    }
-   },
-   {
-    "pollster": "Cygnal",
-    "end_date": "2026-11-05",
-    "pct": {
-     "Andy Beshear": 3.6,
-     "Pete Buttigieg": 18.5,
-     "Kamala Harris": 13.6,
-     "Gavin Newsom": 12.1,
-     "Alexandria Ocasio-Cortez": 17.9,
-     "JB Pritzker": 2.8,
-     "Josh Shapiro": 6.4
-    }
    }
   ]
  },
  "R": {
   "source_url": "https://en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2028_Republican_Party_presidential_primaries",
-  "n_polls": 15,
+  "n_polls": 16,
   "window_days": 45,
   "latest_poll": {
-   "pollster": "NBC News/SurveyMonkey",
-   "end_date": "2026-12-07",
+   "pollster": "Echelon Insights",
+   "end_date": "2026-12-14",
    "pct": {
-    "Ted Cruz": 1.0,
-    "Ron DeSantis": 6.0,
-    "Marco Rubio": 23.0,
-    "JD Vance": 20.0
+    "Ted Cruz": 2.0,
+    "Ron DeSantis": 12.0,
+    "Robert F. Kennedy Jr.": 2.0,
+    "Marco Rubio": 31.0,
+    "JD Vance": 34.0
    }
   },
   "average": [
    {
     "name": "JD Vance",
-    "pct": 31.3,
-    "n_polls": 15
+    "pct": 31.4,
+    "n_polls": 16
    },
    {
     "name": "Marco Rubio",
-    "pct": 29.7,
-    "n_polls": 15
+    "pct": 29.8,
+    "n_polls": 16
    },
    {
     "name": "Ron DeSantis",
     "pct": 11.2,
-    "n_polls": 14
+    "n_polls": 15
    },
    {
     "name": "Donald Trump Jr.",
@@ -292,21 +295,27 @@
    },
    {
     "name": "Robert F. Kennedy Jr.",
-    "pct": 3.8,
-    "n_polls": 8
-   },
-   {
-    "name": "Nikki Haley",
-    "pct": 2.4,
-    "n_polls": 7
+    "pct": 3.6,
+    "n_polls": 9
    },
    {
     "name": "Ted Cruz",
     "pct": 2.2,
-    "n_polls": 13
+    "n_polls": 14
    }
   ],
   "polls": [
+   {
+    "pollster": "Echelon Insights",
+    "end_date": "2026-12-14",
+    "pct": {
+     "Ted Cruz": 2.0,
+     "Ron DeSantis": 12.0,
+     "Robert F. Kennedy Jr.": 2.0,
+     "Marco Rubio": 31.0,
+     "JD Vance": 34.0
+    }
+   },
    {
     "pollster": "NBC News/SurveyMonkey",
     "end_date": "2026-12-07",
@@ -431,19 +440,6 @@
      "Nikki Haley": 1.0,
      "Marco Rubio": 33.0,
      "JD Vance": 40.0
-    }
-   },
-   {
-    "pollster": "Rasmussen Reports",
-    "end_date": "2026-11-09",
-    "pct": {
-     "Ted Cruz": 5.0,
-     "Ron DeSantis": 13.0,
-     "Nikki Haley": 3.0,
-     "Robert F. Kennedy Jr.": 3.0,
-     "Marco Rubio": 27.0,
-     "Donald Trump Jr.": 4.0,
-     "JD Vance": 32.0
     }
    }
   ]
