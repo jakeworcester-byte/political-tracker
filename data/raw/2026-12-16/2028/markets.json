@@ -8,8 +8,8 @@
     "rows": [
      {
       "name": "Jon Ossoff",
-      "pct": 22.7,
-      "volume": 15705783.256156
+      "pct": 22.8,
+      "volume": 15710535.707697
      },
      {
       "name": "Gavin Newsom",
@@ -19,7 +19,7 @@
      {
       "name": "Pete Buttigieg",
       "pct": 9.0,
-      "volume": 13313431.083265
+      "volume": 13319196.993487
      },
      {
       "name": "Kamala Harris",
@@ -34,7 +34,7 @@
      {
       "name": "Raphael Warnock",
       "pct": 5.1,
-      "volume": 35268100.602865
+      "volume": 35268124.129139
      },
      {
       "name": "Andy Beshear",
@@ -44,7 +44,7 @@
      {
       "name": "J.B. Pritzker",
       "pct": 3.8,
-      "volume": 16461293.375519
+      "volume": 16461304.375519
      },
      {
       "name": "Ro Khanna",
@@ -53,13 +53,13 @@
      },
      {
       "name": "Wes Moore",
-      "pct": 2.2,
-      "volume": 19100166.776898
+      "pct": 2.3,
+      "volume": 19100199.530201
      },
      {
       "name": "Mark Kelly",
       "pct": 2.1,
-      "volume": 18555063.757089
+      "volume": 18555067.817489
      },
      {
       "name": "Abdul El-Sayed",
@@ -74,7 +74,7 @@
      {
       "name": "Chelsea Clinton",
       "pct": 1.1,
-      "volume": 51281711.31229
+      "volume": 51281713.50359
      },
      {
       "name": "James Talarico",
@@ -84,7 +84,7 @@
      {
       "name": "Bernie Sanders",
       "pct": 1.0,
-      "volume": 53270631.919008
+      "volume": 53270655.422633
      },
      {
       "name": "Elissa Slotkin",
@@ -94,7 +94,7 @@
      {
       "name": "Cory Booker",
       "pct": 0.9,
-      "volume": 27153132.661395
+      "volume": 27153136.890283
      },
      {
       "name": "Alexandria Ocasio-Cortez",
@@ -114,10 +114,15 @@
      {
       "name": "Mark Cuban",
       "pct": 0.5,
-      "volume": 24123251.316285
+      "volume": 24123260.558885
+     },
+     {
+      "name": "Ruben Gallego",
+      "pct": 0.5,
+      "volume": 9730800.829205
      }
     ],
-    "as_of": "2026-12-16T11:09:27.158591+00:00"
+    "as_of": "2026-12-16T12:52:00.983219+00:00"
    },
    {
     "source": "Kalshi",
@@ -130,7 +135,7 @@
      },
      {
       "name": "Gavin Newsom",
-      "pct": 13.0,
+      "pct": 12.0,
       "volume": 0.0
      },
      {
@@ -140,7 +145,7 @@
      },
      {
       "name": "Kamala Harris",
-      "pct": 6.8,
+      "pct": 6.7,
       "volume": 0.0
      },
      {
@@ -165,7 +170,7 @@
      },
      {
       "name": "Mark Kelly",
-      "pct": 3.4,
+      "pct": 3.3,
       "volume": 0.0
      },
      {
@@ -175,7 +180,7 @@
      },
      {
       "name": "Ro Khanna",
-      "pct": 3.0,
+      "pct": 2.9,
       "volume": 0.0
      },
      {
@@ -190,7 +195,7 @@
      },
      {
       "name": "Elissa Slotkin",
-      "pct": 2.2,
+      "pct": 2.1,
       "volume": 0.0
      },
      {
@@ -205,11 +210,6 @@
      },
      {
       "name": "Cory Booker",
-      "pct": 0.8,
-      "volume": 0.0
-     },
-     {
-      "name": "Ruben Gallego",
       "pct": 0.8,
       "volume": 0.0
      },
@@ -229,6 +229,11 @@
       "volume": 0.0
      },
      {
+      "name": "Ruben Gallego",
+      "pct": 0.7,
+      "volume": 0.0
+     },
+     {
       "name": "Chris Van Hollen",
       "pct": 0.6,
       "volume": 0.0
@@ -244,14 +249,14 @@
       "volume": 0.0
      }
     ],
-    "as_of": "2026-12-16T11:09:35.325123+00:00"
+    "as_of": "2026-12-16T12:52:09.174483+00:00"
    }
   ],
   "board": [
    {
     "name": "Jon Ossoff",
     "by_source": {
-     "Polymarket": 22.7,
+     "Polymarket": 22.8,
      "Kalshi": 23.0
     },
     "pct": 22.9
@@ -260,9 +265,9 @@
     "name": "Gavin Newsom",
     "by_source": {
      "Polymarket": 12.7,
-     "Kalshi": 13.0
+     "Kalshi": 12.0
     },
-    "pct": 12.8
+    "pct": 12.3
    },
    {
     "name": "Pete Buttigieg",
@@ -276,7 +281,7 @@
     "name": "Kamala Harris",
     "by_source": {
      "Polymarket": 6.9,
-     "Kalshi": 6.8
+     "Kalshi": 6.7
     },
     "pct": 6.8
    },
@@ -316,17 +321,17 @@
     "name": "Ro Khanna",
     "by_source": {
      "Polymarket": 2.5,
-     "Kalshi": 3.0
+     "Kalshi": 2.9
     },
-    "pct": 2.8
+    "pct": 2.7
    },
    {
-    "name": "Mark Kelly",
+    "name": "Wes Moore",
     "by_source": {
-     "Polymarket": 2.1,
-     "Kalshi": 3.4
+     "Polymarket": 2.3,
+     "Kalshi": 3.1
     },
-    "pct": 2.8
+    "pct": 2.7
    }
   ]
  },
@@ -340,12 +345,12 @@
      {
       "name": "J.D. Vance",
       "pct": 34.0,
-      "volume": 17990985.154774
+      "volume": 17991617.002316
      },
      {
       "name": "Marco Rubio",
       "pct": 26.9,
-      "volume": 12826455.988114
+      "volume": 12828307.844041
      },
      {
       "name": "Ron DeSantis",
@@ -354,33 +359,33 @@
      },
      {
       "name": "John McEntee",
-      "pct": 3.3,
-      "volume": 2361421.341198
+      "pct": 3.5,
+      "volume": 2361819.631991
      },
      {
       "name": "Tucker Carlson",
       "pct": 2.9,
-      "volume": 14365013.865678
+      "volume": 14365143.865678
      },
      {
       "name": "Ted Cruz",
       "pct": 2.6,
-      "volume": 20218694.984706
+      "volume": 20218824.984706
      },
      {
       "name": "Josh Hawley",
       "pct": 2.0,
-      "volume": 21239496.983078
+      "volume": 21239521.400865
      },
      {
       "name": "Thomas Massie",
       "pct": 1.8,
-      "volume": 6721067.197445
+      "volume": 6721069.901222
      },
      {
       "name": "Brian Kemp",
       "pct": 1.4,
-      "volume": 18826387.524094
+      "volume": 18826405.7934
      },
      {
       "name": "Glenn Youngkin",
@@ -390,17 +395,17 @@
      {
       "name": "Donald Trump Jr.",
       "pct": 0.9,
-      "volume": 9965197.609553
+      "volume": 9965338.779553
      },
      {
       "name": "Ivanka Trump",
       "pct": 0.9,
-      "volume": 9171867.900106
+      "volume": 9171997.900106
      },
      {
       "name": "Tom Cotton",
       "pct": 0.8,
-      "volume": 2343522.447934
+      "volume": 2343652.447934
      },
      {
       "name": "Donald Trump",
@@ -410,20 +415,20 @@
      {
       "name": "Sarah Huckabee Sanders",
       "pct": 0.5,
-      "volume": 37021332.681118
+      "volume": 37021337.402918
      },
      {
       "name": "Rand Paul",
       "pct": 0.5,
-      "volume": 20216355.635238
+      "volume": 20216367.053438
      },
      {
       "name": "John N. Kennedy",
       "pct": 0.5,
-      "volume": 2378499.429531
+      "volume": 2378629.429531
      }
     ],
-    "as_of": "2026-12-16T11:09:35.602319+00:00"
+    "as_of": "2026-12-16T12:52:09.287648+00:00"
    },
    {
     "source": "Kalshi",
@@ -436,12 +441,12 @@
      },
      {
       "name": "Marco Rubio",
-      "pct": 26.0,
+      "pct": 25.0,
       "volume": 0.0
      },
      {
       "name": "Ron DeSantis",
-      "pct": 15.0,
+      "pct": 16.0,
       "volume": 0.0
      },
      {
@@ -475,13 +480,13 @@
       "volume": 0.0
      },
      {
-      "name": "Thomas Massie",
+      "name": "Donald J. Trump",
       "pct": 1.5,
       "volume": 0.0
      },
      {
-      "name": "Donald J. Trump",
-      "pct": 1.5,
+      "name": "Thomas Massie",
+      "pct": 1.4,
       "volume": 0.0
      },
      {
@@ -555,7 +560,7 @@
       "volume": 0.0
      }
     ],
-    "as_of": "2026-12-16T11:09:40.697739+00:00"
+    "as_of": "2026-12-16T12:52:14.397132+00:00"
    }
   ],
   "board": [
@@ -571,25 +576,25 @@
     "name": "Marco Rubio",
     "by_source": {
      "Polymarket": 26.9,
-     "Kalshi": 26.0
+     "Kalshi": 25.0
     },
-    "pct": 26.4
+    "pct": 25.9
    },
    {
     "name": "Ron DeSantis",
     "by_source": {
      "Polymarket": 13.5,
-     "Kalshi": 15.0
+     "Kalshi": 16.0
     },
-    "pct": 14.2
+    "pct": 14.8
    },
    {
     "name": "John McEntee",
     "by_source": {
-     "Polymarket": 3.3,
+     "Polymarket": 3.5,
      "Kalshi": 3.3
     },
-    "pct": 3.3
+    "pct": 3.4
    },
    {
     "name": "Tucker Carlson",
@@ -627,7 +632,7 @@
     "name": "Thomas Massie",
     "by_source": {
      "Polymarket": 1.8,
-     "Kalshi": 1.5
+     "Kalshi": 1.4
     },
     "pct": 1.6
    },
@@ -650,38 +655,38 @@
     "rows": [
      {
       "name": "Jon Ossoff",
-      "pct": 15.8,
-      "volume": 7465946.731943
+      "pct": 15.9,
+      "volume": 7466087.224808
      },
      {
       "name": "Marco Rubio",
-      "pct": 10.4,
-      "volume": 14259964.377074
+      "pct": 10.8,
+      "volume": 14271984.31162
      },
      {
       "name": "JD Vance",
       "pct": 8.6,
-      "volume": 20160661.713218
+      "volume": 20160860.753218
      },
      {
       "name": "Gavin Newsom",
-      "pct": 8.3,
-      "volume": 19585863.496788
+      "pct": 8.2,
+      "volume": 19586128.303456
      },
      {
       "name": "Ron DeSantis",
-      "pct": 6.4,
+      "pct": 6.3,
       "volume": 13532052.166085
      },
      {
       "name": "Pete Buttigieg",
       "pct": 5.9,
-      "volume": 9128343.961224
+      "volume": 9128394.808682
      },
      {
       "name": "Kamala Harris",
-      "pct": 5.2,
-      "volume": 10269271.464528
+      "pct": 5.1,
+      "volume": 10269672.134528
      },
      {
       "name": "Josh Shapiro",
@@ -700,8 +705,8 @@
      },
      {
       "name": "Andy Beshear",
-      "pct": 2.1,
-      "volume": 19670698.132342
+      "pct": 1.8,
+      "volume": 19682103.92739
      },
      {
       "name": "Mark Kelly",
@@ -720,13 +725,13 @@
      },
      {
       "name": "Ro Khanna",
-      "pct": 1.4,
-      "volume": 10724914.093008
+      "pct": 1.5,
+      "volume": 10724917.174436
      },
      {
       "name": "Wes Moore",
-      "pct": 1.3,
-      "volume": 13128531.079983
+      "pct": 1.2,
+      "volume": 13128621.148315
      },
      {
       "name": "Thomas Massie",
@@ -741,12 +746,12 @@
      {
       "name": "Abdul El-Sayed",
       "pct": 1.1,
-      "volume": 860743.49546
+      "volume": 860820.418537
      },
      {
       "name": "James Talarico",
       "pct": 0.9,
-      "volume": 9324109.862683
+      "volume": 9324114.711933
      },
      {
       "name": "Rahm Emanuel",
@@ -766,20 +771,20 @@
      {
       "name": "Glenn Youngkin",
       "pct": 0.6,
-      "volume": 29343414.882041
+      "volume": 29343450.811641
      },
      {
       "name": "Ivanka Trump",
       "pct": 0.5,
-      "volume": 9184917.936527
+      "volume": 9185148.104727
      },
      {
       "name": "Michelle Obama",
       "pct": 0.5,
-      "volume": 20235778.408848
+      "volume": 20236687.938648
      }
     ],
-    "as_of": "2026-12-16T11:09:40.834053+00:00"
+    "as_of": "2026-12-16T12:52:14.504084+00:00"
    },
    {
     "source": "Kalshi",
@@ -852,7 +857,7 @@
      },
      {
       "name": "Ro Khanna",
-      "pct": 1.5,
+      "pct": 1.6,
       "volume": 0.0
      },
      {
@@ -951,14 +956,14 @@
       "volume": 0.0
      }
     ],
-    "as_of": "2026-12-16T11:09:45.924238+00:00"
+    "as_of": "2026-12-16T12:52:19.600565+00:00"
    }
   ],
   "board": [
    {
     "name": "Jon Ossoff",
     "by_source": {
-     "Polymarket": 15.8,
+     "Polymarket": 15.9,
      "Kalshi": 16.0
     },
     "pct": 15.9
@@ -966,10 +971,10 @@
    {
     "name": "Marco Rubio",
     "by_source": {
-     "Polymarket": 10.4,
+     "Polymarket": 10.8,
      "Kalshi": 9.7
     },
-    "pct": 10.1
+    "pct": 10.2
    },
    {
     "name": "JD Vance",
@@ -982,7 +987,7 @@
    {
     "name": "Gavin Newsom",
     "by_source": {
-     "Polymarket": 8.3,
+     "Polymarket": 8.2,
      "Kalshi": 8.9
     },
     "pct": 8.6
@@ -990,10 +995,10 @@
    {
     "name": "Ron DeSantis",
     "by_source": {
-     "Polymarket": 6.4,
+     "Polymarket": 6.3,
      "Kalshi": 5.1
     },
-    "pct": 5.8
+    "pct": 5.7
    },
    {
     "name": "Pete Buttigieg",
@@ -1006,10 +1011,10 @@
    {
     "name": "Kamala Harris",
     "by_source": {
-     "Polymarket": 5.2,
+     "Polymarket": 5.1,
      "Kalshi": 4.6
     },
-    "pct": 4.9
+    "pct": 4.8
    },
    {
     "name": "JB Pritzker",

@@ -1,6 +1,6 @@
 {
   "_comment": "2028 tracker config, read by scripts/track2028.py. Facts here are seeded by attended sessions and the routine, each with a source URL; nothing is added without one. Statuses: running, retiring, other office, undecided, appointee, null (nothing reported). Candidate statuses: declared, exploring, considering, mentioned, declined, withdrew.",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-16",
   "senate": {
     "wikipedia": "https://en.wikipedia.org/wiki/2028_United_States_Senate_elections",
     "composition": {
@@ -603,152 +603,171 @@
         "party": "D",
         "status": "considering",
         "role": "Governor of California",
-        "date": "2026-11-13",
-        "url": "https://www.foxnews.com/politics/newsom-reveals-when-decide-2028-white-house-bid-growing-speculation.amp",
-        "note": "Says he will decide in early January 2027 and won't run if Harris does"
+        "date": "2026-11-12",
+        "url": "https://www.foxnews.com/politics/newsom-reveals-when-decide-2028-white-house-bid-growing-speculation",
+        "note": "Says he will decide at the start of the year (early January 2027); said in September he would not run if Harris does"
       },
       {
         "name": "Kamala Harris",
         "party": "D",
         "status": "considering",
         "role": "Former vice president",
-        "date": "2026-10-14",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
-        "note": "Said she is undecided (Oct 2026)"
+        "date": "2026-10-13",
+        "url": "https://thehill.com/homenews/campaign/6149362-harris-undecided-2028-campaign-keke-palmer/",
+        "note": "Says she hasn't decided; still undecided per NBC's Meet the Press (Dec 13)"
       },
       {
         "name": "Pete Buttigieg",
         "party": "D",
         "status": "considering",
         "role": "Former transportation secretary",
-        "date": "2026-08-03",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
-        "note": "Said he is more inclined than not to run"
+        "date": "2026-11-10",
+        "url": "https://www.washingtonpost.com/politics/2026/11/10/pete-buttigieg-mulling-presidential-bid-announces-new-book/",
+        "note": "Weighing a run; announced a book due Jan 26, 2027; has said he is \"more inclined than not\""
       },
       {
         "name": "Alexandria Ocasio-Cortez",
         "party": "D",
-        "status": "considering",
+        "status": "signaled_no",
         "role": "Representative, New York",
-        "date": "2026-12-03",
-        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4821740/new-pac-aoc-2028-presidential-bid/",
-        "note": "Weighing a presidential or Senate run; a draft PAC launched Dec 2026"
+        "date": "2026-12-08",
+        "url": "https://www.kbtx.com/2026/12/08/aoc-announces-2028-us-senate-run-replace-schumer/",
+        "note": "Announced a 2028 run for Schumer's New York Senate seat instead of a presidential bid; said the choice doesn't preclude a future run"
       },
       {
         "name": "Andy Beshear",
         "party": "D",
         "status": "considering",
         "role": "Former governor of Kentucky",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://axios.com/2026/12/13/beshear-hiring-staff-2028-campaign",
+        "note": "Hiring staff for an expected 2028 campaign (Axios); says he is taking a \"very serious look\"",
+        "date": "2026-12-13"
       },
       {
         "name": "Ruben Gallego",
         "party": "D",
         "status": "considering",
         "role": "Senator, Arizona",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://ktar.com/arizona-politics-news/ruben-gallego-presidential-potential",
+        "note": "Told KTAR \"we're thinking about it\"; no newer statement found",
+        "date": "2026-07-24"
       },
       {
         "name": "Mark Kelly",
         "party": "D",
         "status": "considering",
         "role": "Senator, Arizona",
-        "date": "2026-02-17",
-        "url": "https://www.kjzz.org/politics/2026-02-17/sen-mark-kelly-says-hes-weighing-a-run-for-president-in-2028",
-        "note": "Says he is weighing a run"
+        "date": "2026-12-11",
+        "url": "https://www.kjzz.org/politics/2026-12-15/arizona-sen-kelly-hasnt-set-a-deadline-for-2028-presidential-run-decision",
+        "note": "Says he hasn't decided and has no deadline"
       },
       {
         "name": "Ro Khanna",
         "party": "D",
         "status": "considering",
         "role": "Representative, California",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
-        "note": "Has expressed interest; a draft group formed in Nov 2026"
+        "url": "https://www.axios.com/2026/12/15/ro-khanna-ron-klain-2028-presidential-campaign",
+        "note": "Team says Ron Klain will chair his likely campaign; rallies set for Jan 12 and 14; says he will announce by end of January",
+        "date": "2026-12-15"
       },
       {
         "name": "Elissa Slotkin",
         "party": "D",
         "status": "considering",
         "role": "Senator, Michigan",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://www.wcmu.org/local-regional-news/2026-11-17/slotkin-seriously-considering-presidential-bid-says-decision-could-come-soon",
+        "note": "Says she is \"looking at it seriously\" and will decide within six months",
+        "date": "2026-11-13"
       },
       {
         "name": "Rahm Emanuel",
         "party": "D",
         "status": "considering",
         "role": "Former ambassador to Japan",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234",
+        "note": "Says he is weighing a run \"aggressively\"; book due Feb 16, 2027",
+        "date": "2026-12-13"
       },
       {
         "name": "Mitch Landrieu",
         "party": "D",
         "status": "considering",
         "role": "Former mayor of New Orleans",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://www.wafb.com/2026/09/23/mitch-landrieu-discusses-presidential-aspirations-new-politico-interview/",
+        "note": "Told Politico he is weighing a run and would decide by early 2027",
+        "date": "2026-09-23"
       },
       {
         "name": "Josh Shapiro",
         "party": "D",
-        "status": "mentioned",
+        "status": "considering",
         "role": "Governor of Pennsylvania",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+        "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-federal-pac-presidential-run-20261016.html",
+        "date": "2026-10-16",
+        "note": "Launched a federal PAC, which the Inquirer called the strongest signal yet; publicly deflects"
       },
       {
         "name": "Wes Moore",
         "party": "D",
-        "status": "mentioned",
+        "status": "considering",
         "role": "Governor of Maryland",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+        "url": "https://thehill.com/homenews/state-watch/6221790-wes-moore-on-the-chances-of-a-2028-presidential-bid-im-still-sorting-it-out/",
+        "date": "2026-11-15",
+        "note": "After re-election said he is \"still sorting it out,\" backing off his earlier pledge to skip 2028"
       },
       {
         "name": "JB Pritzker",
         "party": "D",
-        "status": "mentioned",
+        "status": "considering",
         "role": "Governor of Illinois",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+        "url": "https://www.yahoo.com/news/politics/articles/pritzker-likely-announce-presidential-bid-155419330.html",
+        "date": "2026-12-15",
+        "note": "Puck reports he will likely launch a campaign in the new year; his office did not confirm"
       },
       {
         "name": "Cory Booker",
         "party": "D",
-        "status": "mentioned",
+        "status": "considering",
         "role": "Senator, New Jersey",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+        "url": "https://whyy.org/articles/cory-booker-2028-presidential-contender/",
+        "date": "2026-11-06",
+        "note": "Says he has not decided and has not ruled out a run"
       },
       {
         "name": "Raphael Warnock",
         "party": "D",
         "status": "mentioned",
         "role": "Senator, Georgia",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+        "url": "https://www.yahoo.com/news/politics/articles/georgia-senator-could-run-president-163331856.html",
+        "date": "2026-11-03",
+        "note": "Said he will be \"running for high office\" in 2028 (his Senate seat is also up) but has not said he is weighing a presidential run"
       },
       {
         "name": "Jon Ossoff",
         "party": "D",
-        "status": "declined",
+        "status": "signaled_no",
         "role": "Senator, Georgia",
         "date": "2026-10-13",
         "url": "https://www.nbcnews.com/politics/2026-election/heated-georgia-senate-debate-jon-ossoff-says-wont-run-president-2028-rcna603300",
-        "note": "Said he has zero interest, yet he leads the Democratic nomination markets"
+        "note": "Said he has \"zero interest\" and is not running, pledged a full Senate term; no new statement since re-election, though Democrats are pressing him to run (The Hill, Dec 13)"
       },
       {
         "name": "Bernie Sanders",
         "party": "D",
-        "status": "declined",
+        "status": "signaled_no",
         "role": "Senator, Vermont",
         "date": "2026-11-19",
-        "url": "https://thehill.com/homenews/campaign/6231265-sanders-rules-out-presidential-run/"
+        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4808811/bernie-sanders-probably-not-running-president-2028-elections/",
+        "note": "Said \"probably not,\" citing his age"
       },
       {
         "name": "Tim Walz",
         "party": "D",
         "status": "declined",
         "role": "Governor of Minnesota",
-        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+        "url": "https://www.nbcnews.com/politics/politics-news/minnesota-governor-tim-walz-will-never-seek-elected-office-again-rcna256424",
+        "date": "2026-01-28",
+        "note": "Said he will never run for elected office again"
       },
       {
         "name": "Rob Sand",
@@ -756,7 +775,8 @@
         "status": "declined",
         "role": "Governor-elect of Iowa",
         "date": "2026-11-19",
-        "url": "https://www.politico.com/news/2026/11/19/rob-sand-iowa-2028-01177322"
+        "url": "https://www.politico.com/news/2026/11/19/rob-sand-iowa-2028-01177322",
+        "note": "As governor-elect said 2028 is off the table and he expects to be governor through 2028"
       },
       {
         "name": "JD Vance",
@@ -765,158 +785,180 @@
         "role": "Vice president",
         "date": "2026-11-17",
         "url": "https://www.cnbc.com/2026/11/17/jd-vance-2028-presidential-run-decision.html",
-        "note": "Will decide sometime in 2027"
+        "note": "Says he hasn't decided and will decide sometime in 2027"
       },
       {
         "name": "Ron DeSantis",
         "party": "R",
         "status": "considering",
         "role": "Governor of Florida",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://www.washingtonpost.com/politics/2026/11/06/ron-desantis-plans-another-white-house-bid-after-failing-2024/",
+        "note": "Post sources say he is preparing a bid (consultant contacts, super PAC fundraising); he called the report false",
+        "date": "2026-11-06"
       },
       {
         "name": "Ted Cruz",
         "party": "R",
         "status": "considering",
         "role": "Senator, Texas",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://www.yahoo.com/news/politics/articles/republican-2028-field-takes-shape-110139333.html",
+        "note": "Reuters: two people say he has begun early preparations; on the record he says \"it's no secret that I want to be president\"",
+        "date": "2026-11-16"
       },
       {
         "name": "Rand Paul",
         "party": "R",
         "status": "considering",
         "role": "Senator, Kentucky",
-        "url": "https://kpic.com/news/nation-world/rand-paul-considering-running-for-president-in-2028-iran-trump-administration-congress-cbs",
-        "note": "Said in March 2026 he is considering a run"
+        "url": "https://www.washingtonexaminer.com/news/4835291/rand-paul-considering-presidential-run/",
+        "note": "Says he is weighing a run, possibly in a libertarian lane; would run only with a real chance of winning",
+        "date": "2026-12-16"
       },
       {
         "name": "Chris Christie",
         "party": "R",
         "status": "considering",
         "role": "Former governor of New Jersey",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://www.scrippsnews.com/politics/former-new-jersey-gov-christie-says-hes-considering-another-run-for-president",
+        "note": "Said he is considering a third run and expects to decide in 2027",
+        "date": "2026-09-22"
       },
       {
         "name": "Mike Pence",
         "party": "R",
-        "status": "considering",
+        "status": "mentioned",
         "role": "Former vice president",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://www.foxnews.com/politics/pence-leaves-door-open-2028-white-house-run-issues-stark-warning-gop-after-midterm-disaster",
+        "note": "Would not rule out a run but has not said he is weighing one; said in September he had \"no plans\"",
+        "date": "2026-11-13"
       },
       {
         "name": "Don Bacon",
         "party": "R",
         "status": "considering",
         "role": "Representative, Nebraska",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "note": "Has expressed interest"
+        "url": "https://www.ketv.com/article/rep-don-bacon-on-possible-presidential-run/74394854",
+        "note": "Retiring congressman says he will travel the country to test his message before deciding",
+        "date": "2026-11-10"
       },
       {
         "name": "John Kennedy",
         "party": "R",
-        "status": "considering",
+        "status": "signaled_no",
         "role": "Senator, Louisiana",
-        "date": "2026-11-24",
-        "url": "https://louisianaradionetwork.com/2026/11/24/49029/",
-        "note": "Running for Senate re-election; won't rule out a presidential run"
+        "date": "2026-12-11",
+        "url": "https://www.semafor.com/article/12/10/2026/john-kennedy-for-president-republicans-say-hes-serious",
+        "note": "Plans to run for Senate re-election; said a presidential run is \"probably not going to happen\""
       },
       {
         "name": "Tom Cotton",
         "party": "R",
         "status": "mentioned",
         "role": "Senator, Arkansas",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "note": "Has left the door open"
+        "url": "https://www.yahoo.com/news/politics/articles/sen-cotton-not-ruling-2028-131916030.html",
+        "note": "Would not rule out a run but called it too early to think about (New York Post interview)",
+        "date": "2026-12-02"
       },
       {
         "name": "Rick Scott",
         "party": "R",
-        "status": "mentioned",
+        "status": "considering",
         "role": "Senator, Florida",
-        "date": "2026-12-03",
-        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4820991/rick-scott-emerges-as-wild-card-in-2028"
+        "date": "2026-12-10",
+        "url": "https://thehill.com/homenews/campaign/6273744-rick-scott-presidential-timeline/",
+        "note": "Said he will \"look at what I can do to continue to serve,\" visited a New Hampshire GOP event Dec 5; no exploratory committee"
       },
       {
         "name": "Brian Kemp",
         "party": "R",
-        "status": "mentioned",
+        "status": "considering",
         "role": "Governor of Georgia",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+        "url": "https://atlantanewsfirst.com/2026/12/13/brian-kemp-weighs-his-political-future-georgia-prepares-historic-transition-record",
+        "date": "2026-12-13",
+        "note": "Outgoing governor won't rule out a 2028 presidential or Senate run; says he will decide after consulting family and supporters"
       },
       {
         "name": "Glenn Youngkin",
         "party": "R",
         "status": "mentioned",
         "role": "Former governor of Virginia",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+        "url": "https://cardinalnews.org/2026/11/11/with-republicans-reeling-from-historic-defeats-the-youngkin-for-president-watch-begins/",
+        "date": "2026-11-11",
+        "note": "Others are floating him; he has said nothing on the record about running"
       },
       {
         "name": "Thomas Massie",
         "party": "R",
-        "status": "mentioned",
+        "status": "considering",
         "role": "Representative, Kentucky",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+        "url": "https://thehill.com/homenews/campaign/6271600-khanna-massie-2028-presidential-bid-prospects/",
+        "date": "2026-12-09",
+        "note": "After losing his House primary said he has not ruled out a 2028 run, possibly as an independent"
       },
       {
         "name": "Tucker Carlson",
         "party": "R",
-        "status": "mentioned",
+        "status": "signaled_no",
         "role": "Commentator",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "note": "Reported to be making plans (secondary sources only)"
+        "url": "https://www.forbes.com/sites/saradorn/2026/12/14/tucker-carlson-rules-out-2028-run-as-he-bashes-rubio/",
+        "note": "Told Politico Playbook he has \"no interest\" and no plans to run; earlier said he wants to offer \"an option of some kind\"",
+        "date": "2026-12-14"
       },
       {
         "name": "Marco Rubio",
         "party": "R",
         "status": "signaled_no",
         "role": "Secretary of state",
-        "date": "2026-09-11",
-        "url": "https://www.cbsnews.com/miami/video/marco-rubio-not-planning-on-launching-presidential-bid-for-2028-sources-say/",
-        "note": "Not planning a run, sources say, and has said he would back Vance; not a formal statement. Second in the Republican markets"
+        "date": "2026-12-09",
+        "url": "https://www.yahoo.com/news/politics/articles/rubio-comments-doesn-t-shut-230105904.html",
+        "note": "Says he has \"no plans to do anything other than\" his current job but did not commit to staying; earlier said he would back Vance"
       },
       {
         "name": "Nikki Haley",
         "party": "R",
         "status": "declined",
         "role": "Former UN ambassador",
-        "date": "2026-11-11",
-        "url": "https://thehill.com/homenews/administration/6214225-nikki-haley-not-running-2028/"
+        "date": "2026-11-29",
+        "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
+        "note": "Told Meet the Press \"I'm not running\" and \"that's not going to be me, in 2028\"; left 2032 open"
       },
       {
         "name": "Josh Hawley",
         "party": "R",
-        "status": "declined",
+        "status": "considering",
         "role": "Senator, Missouri",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+        "url": "https://wjla.com/news/nation-world/missouri-gop-sen-hawley-considering-2028-presidential-bid-christian-house-senate-democrats-midterms-2026-rrt",
+        "date": "2026-12-15",
+        "note": "Since the midterms has said he is giving a 2028 bid \"serious thought\"; replaces his September \"no intention\" remark, though he says he has no current plan"
       },
       {
         "name": "Donald Trump Jr.",
         "party": "R",
-        "status": "declined",
+        "status": "signaled_no",
         "role": "",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+        "url": "https://www.foxnews.com/politics/donald-trump-jr-has-zero-interest-2028-run-isnt-ruling-out-possibility-political-future",
+        "date": "2025-05-21",
+        "note": "Said he has \"zero interest\" in running in 2028 while not ruling out a run someday"
       },
       {
         "name": "Dan Greaney",
         "party": "R",
         "status": "declared",
         "role": "TV writer",
-        "date": "2026-05-26",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "major": false
+        "date": "2026-11-05",
+        "url": "https://vnews.com/2026/11/06/simpsons-dan-greaney-launches-presidential-campaign/",
+        "major": false,
+        "note": "Filed with the FEC in April; launched a 17-state tour in New Hampshire Nov 5"
       },
       {
         "name": "Royce White",
         "party": "R",
         "status": "declared",
         "role": "Former NBA player and Senate candidate",
-        "date": "2026-08-12",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "major": false
+        "date": "2026-09-21",
+        "url": "https://www.yahoo.com/news/politics/articles/former-minnesota-senate-candidate-royce-210550258.html",
+        "major": false,
+        "note": "Announced a Republican bid Aug 12; FEC filing active"
       },
       {
         "name": "Gregory Bovino",
@@ -924,8 +966,18 @@
         "status": "exploring",
         "role": "Former Border Patrol commander",
         "date": "2026-06-08",
-        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
-        "major": false
+        "url": "https://www.newsnationnow.com/politics/bovino-exploring-white-house/",
+        "major": false,
+        "note": "Formed an exploratory committee; no later launch or exit reported"
+      },
+      {
+        "name": "Gretchen Whitmer",
+        "party": "D",
+        "role": "Governor, Michigan",
+        "status": "declined",
+        "date": "2026-12-10",
+        "url": "https://www.adn.com/nation-world/2026/12/10/gretchen-whitmer-shuts-door-on-presidential-bid-and-explains-how-she-started-working-with-trump/",
+        "note": "Told the AP \"I am not running for president in 2028\" and \"I'm not going to change my mind\""
       }
     ],
     "calendar": [
