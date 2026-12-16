@@ -1,0 +1,1125 @@
+{
+  "_comment": "2028 tracker config, read by scripts/track2028.py. Facts here are seeded by attended sessions and the routine, each with a source URL; nothing is added without one. Statuses: running, retiring, other office, undecided, appointee, null (nothing reported). Candidate statuses: declared, exploring, considering, mentioned, declined, withdrew.",
+  "as_of": "2026-12-03",
+  "senate": {
+    "wikipedia": "https://en.wikipedia.org/wiki/2028_United_States_Senate_elections",
+    "composition": {
+      "text": "56 Democrats (including two independents) and 44 Republicans from January 2027",
+      "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-clinch-56-seat-senate-majority-with-peltolas-alaska-win-what-they-can--and-cant--do-next-184618858.html"
+    },
+    "notes": [
+      "Minnesota's Klobuchar seat goes to a special election on Nov 2, 2027, not 2028 (https://www.kttc.com/2026/11/13/new-territory-2027-election-klobuchars-seat-will-be-first-its-kind-minnesota/).",
+      "Cook Political Report says its first 2028 Senate ratings come out in early 2027."
+    ],
+    "pres_2024_source": "https://en.wikipedia.org/wiki/2024_United_States_presidential_election#Results_by_state",
+    "seats": [
+      {
+        "key": "SEN-AL",
+        "state": "Alabama",
+        "class": 3,
+        "incumbent": "Katie Britt",
+        "party": "R",
+        "since": "Elected 2022",
+        "pres_2024": "R+30.5",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-AK",
+        "state": "Alaska",
+        "class": 3,
+        "incumbent": "Lisa Murkowski",
+        "party": "R",
+        "since": "Appointed 2002; elected 2004 to 2022",
+        "pres_2024": "R+13.1",
+        "status": "undecided",
+        "status_url": "https://www.ktoo.org/2025/08/05/everybody-asks-me-about-it-murkowski-noncommittal-on-potential-bids-for-governor-reelection/",
+        "status_note": "Noncommittal (Aug 2025)",
+        "challengers": [
+          {
+            "name": "Gov. Mike Dunleavy",
+            "party": "R",
+            "status": "reported likely primary challenger",
+            "url": "https://www.foxnews.com/politics/challenger-primed-face-gops-longtime-senate-dissenter-trump-brings-new-focus-alaska"
+          }
+        ]
+      },
+      {
+        "key": "SEN-AZ",
+        "state": "Arizona",
+        "class": 3,
+        "incumbent": "Mark Kelly",
+        "party": "D",
+        "since": "2020 special; 2022",
+        "pres_2024": "R+5.5",
+        "status": "undecided",
+        "status_url": "https://www.kjzz.org/politics/2026-02-17/sen-mark-kelly-says-hes-weighing-a-run-for-president-in-2028",
+        "status_note": "Weighing a 2028 presidential run",
+        "challengers": [
+          {
+            "name": "Rep. Juan Ciscomani",
+            "party": "R",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-AR",
+        "state": "Arkansas",
+        "class": 3,
+        "incumbent": "John Boozman",
+        "party": "R",
+        "since": "Elected 2010",
+        "pres_2024": "R+30.6",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-CA",
+        "state": "California",
+        "class": 3,
+        "incumbent": "Alex Padilla",
+        "party": "D",
+        "since": "Appointed 2021; elected 2022",
+        "pres_2024": "D+20.1",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-CO",
+        "state": "Colorado",
+        "class": 3,
+        "incumbent": "Michael Bennet",
+        "party": "D",
+        "since": "Appointed 2009; elected 2010 to 2022",
+        "pres_2024": "D+11.0",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-CT",
+        "state": "Connecticut",
+        "class": 3,
+        "incumbent": "Richard Blumenthal",
+        "party": "D",
+        "since": "Elected 2010",
+        "pres_2024": "D+14.5",
+        "status": "running",
+        "status_url": "https://ctmirror.org/2026/11/04/blumenthal-signals-another-run-for-senate-in-2028/",
+        "status_note": "Signaled another run (Nov 4, 2026)",
+        "challengers": []
+      },
+      {
+        "key": "SEN-FL",
+        "state": "Florida",
+        "class": 3,
+        "incumbent": "Ashley Moody",
+        "party": "R",
+        "since": "Appointed Jan 2025; won the 2026 special",
+        "pres_2024": "R+13.1",
+        "status": null,
+        "challengers": [
+          {
+            "name": "Angie Nixon",
+            "party": "D",
+            "status": "open to a rematch",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          },
+          {
+            "name": "Rep. Jared Moskowitz",
+            "party": "D",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          },
+          {
+            "name": "Rep. Kathy Castor",
+            "party": "D",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-GA",
+        "state": "Georgia",
+        "class": 3,
+        "incumbent": "Raphael Warnock",
+        "party": "D",
+        "since": "2021 special; 2022",
+        "pres_2024": "R+2.2",
+        "status": "undecided",
+        "status_url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
+        "status_note": "Possible presidential run",
+        "challengers": [
+          {
+            "name": "Rep. Buddy Carter",
+            "party": "R",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          },
+          {
+            "name": "Rep. Rich McCormick",
+            "party": "R",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          },
+          {
+            "name": "AG Chris Carr",
+            "party": "R",
+            "status": "not ruling it out",
+            "url": "https://www.ajc.com/politics/2026/11/georgia-gop-2028-scramble-warno-ck/"
+          }
+        ]
+      },
+      {
+        "key": "SEN-HI",
+        "state": "Hawaii",
+        "class": 3,
+        "incumbent": "Brian Schatz",
+        "party": "D",
+        "since": "Appointed 2012; elected 2014 to 2022",
+        "pres_2024": "D+23.1",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-ID",
+        "state": "Idaho",
+        "class": 3,
+        "incumbent": "Mike Crapo",
+        "party": "R",
+        "since": "Elected 1998",
+        "pres_2024": "R+36.5",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-IL",
+        "state": "Illinois",
+        "class": 3,
+        "incumbent": "Tammy Duckworth",
+        "party": "D",
+        "since": "Elected 2016",
+        "pres_2024": "D+10.9",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-IN",
+        "state": "Indiana",
+        "class": 3,
+        "incumbent": "Todd Young",
+        "party": "R",
+        "since": "Elected 2016",
+        "pres_2024": "R+19.0",
+        "status": null,
+        "challengers": [
+          {
+            "name": "Carlin Yoder",
+            "party": "R",
+            "status": "possible primary challenger",
+            "url": "https://indianacapitalchronicle.com/briefs/u-s-sen-todd-young-could-be-facing-a-primary-in-2028/"
+          }
+        ]
+      },
+      {
+        "key": "SEN-IA",
+        "state": "Iowa",
+        "class": 3,
+        "incumbent": "Chuck Grassley",
+        "party": "R",
+        "since": "Elected 1980",
+        "pres_2024": "R+13.2",
+        "status": "undecided",
+        "status_url": "https://cbs2iowa.com/news/local/grassley-wont-decide-on-2028-reelection-campaign-until-next-year",
+        "status_note": "Decision expected in 2027",
+        "challengers": [
+          {
+            "name": "Pat Grassley",
+            "party": "R",
+            "status": "mentioned if he retires",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          },
+          {
+            "name": "Rep. Ashley Hinson",
+            "party": "R",
+            "status": "mentioned if he retires",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-KS",
+        "state": "Kansas",
+        "class": 3,
+        "incumbent": "Jerry Moran",
+        "party": "R",
+        "since": "Elected 2010",
+        "pres_2024": "R+16.1",
+        "status": null,
+        "challengers": [
+          {
+            "name": "Rep. Sharice Davids",
+            "party": "D",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-KY",
+        "state": "Kentucky",
+        "class": 3,
+        "incumbent": "Rand Paul",
+        "party": "R",
+        "since": "Elected 2010",
+        "pres_2024": "R+30.5",
+        "status": null,
+        "status_url": "https://kpic.com/news/nation-world/rand-paul-considering-running-for-president-in-2028-iran-trump-administration-congress-cbs",
+        "status_note": "Has said he is considering a presidential run (Mar 2026)",
+        "challengers": []
+      },
+      {
+        "key": "SEN-LA",
+        "state": "Louisiana",
+        "class": 3,
+        "incumbent": "John Kennedy",
+        "party": "R",
+        "since": "Elected 2016",
+        "pres_2024": "R+22.0",
+        "status": "running",
+        "status_url": "https://louisianaradionetwork.com/2026/11/24/49029/",
+        "status_note": "Running for re-election (Nov 24, 2026)",
+        "challengers": []
+      },
+      {
+        "key": "SEN-MD",
+        "state": "Maryland",
+        "class": 3,
+        "incumbent": "Chris Van Hollen",
+        "party": "D",
+        "since": "Elected 2016",
+        "pres_2024": "D+28.5",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-MO",
+        "state": "Missouri",
+        "class": 3,
+        "incumbent": "Eric Schmitt",
+        "party": "R",
+        "since": "Elected 2022",
+        "pres_2024": "R+18.4",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-NV",
+        "state": "Nevada",
+        "class": 3,
+        "incumbent": "Catherine Cortez Masto",
+        "party": "D",
+        "since": "Elected 2016",
+        "pres_2024": "R+3.1",
+        "status": null,
+        "challengers": [
+          {
+            "name": "Mark Hutchison",
+            "party": "R",
+            "status": "mentioned",
+            "url": "https://thenevadaindependent.com/article/after-a-midterm-drubbing-who-can-save-nevada-republicans-in-2028"
+          }
+        ]
+      },
+      {
+        "key": "SEN-NH",
+        "state": "New Hampshire",
+        "class": 3,
+        "incumbent": "Maggie Hassan",
+        "party": "D",
+        "since": "Elected 2016",
+        "pres_2024": "D+2.8",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-NY",
+        "state": "New York",
+        "class": 3,
+        "incumbent": "Chuck Schumer",
+        "party": "D",
+        "since": "Elected 1998",
+        "pres_2024": "D+12.6",
+        "status": null,
+        "challengers": [
+          {
+            "name": "Rep. Alexandria Ocasio-Cortez",
+            "party": "D",
+            "status": "weighing this seat or a presidential run",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          },
+          {
+            "name": "Rep. Mike Lawler",
+            "party": "R",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-NC",
+        "state": "North Carolina",
+        "class": 3,
+        "incumbent": "Ted Budd",
+        "party": "R",
+        "since": "Elected 2022",
+        "pres_2024": "R+3.2",
+        "status": "running",
+        "status_url": "https://www.newsobserver.com/news/politics-government/article313330855.html",
+        "challengers": [
+          {
+            "name": "Rep. Don Davis",
+            "party": "D",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-ND",
+        "state": "North Dakota",
+        "class": 3,
+        "incumbent": "John Hoeven",
+        "party": "R",
+        "since": "Elected 2010",
+        "pres_2024": "R+36.4",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-OH",
+        "state": "Ohio",
+        "class": 3,
+        "incumbent": "Sherrod Brown",
+        "party": "D",
+        "since": "Won the 2026 special (Vance seat); term ends Jan 2029",
+        "pres_2024": "R+11.2",
+        "status": "running",
+        "status_url": "https://www.cleveland.com/open/2026/11/sherrod-brown-confirms-he-will-run-for-us-senate-again-in-2028.html",
+        "status_note": "Confirmed he will run in 2028",
+        "challengers": [
+          {
+            "name": "Rep. Mike Turner",
+            "party": "R",
+            "status": "keeping options open",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          },
+          {
+            "name": "Frank LaRose",
+            "party": "R",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-OK",
+        "state": "Oklahoma",
+        "class": 3,
+        "incumbent": "James Lankford",
+        "party": "R",
+        "since": "2014 special; 2016, 2022",
+        "pres_2024": "R+34.3",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-OR",
+        "state": "Oregon",
+        "class": 3,
+        "incumbent": "Ron Wyden",
+        "party": "D",
+        "since": "1996 special",
+        "pres_2024": "D+14.3",
+        "status": "running",
+        "status_url": "https://www.opb.org/article/2025/04/29/us-sen-ron-wyden-plans-to-run-for-reelection-in-2028/",
+        "status_note": "Plans to run (Apr 2025)",
+        "challengers": []
+      },
+      {
+        "key": "SEN-PA",
+        "state": "Pennsylvania",
+        "class": 3,
+        "incumbent": "John Fetterman",
+        "party": "D",
+        "since": "Elected 2022",
+        "pres_2024": "R+1.7",
+        "status": "undecided",
+        "status_url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
+        "challengers": [
+          {
+            "name": "Ahmed Moor",
+            "party": "D",
+            "status": "declared",
+            "url": "https://thehill.com/homenews/6208182-ahmed-moor-challenges-fetterman/"
+          },
+          {
+            "name": "Rep. Chris Deluzio",
+            "party": "D",
+            "status": "considering",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          },
+          {
+            "name": "Rep. Madeleine Dean",
+            "party": "D",
+            "status": "considering",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-SC",
+        "state": "South Carolina",
+        "class": 3,
+        "incumbent": "Tim Scott",
+        "party": "R",
+        "since": "Appointed 2013; elected 2014 to 2022",
+        "pres_2024": "R+17.9",
+        "status": "running",
+        "status_url": "https://www.foxcarolina.com/2026/03/19/sen-tim-scott-announces-plans-2028-election/",
+        "status_note": "Reversed his retirement pledge (Mar 2026)",
+        "challengers": []
+      },
+      {
+        "key": "SEN-SD",
+        "state": "South Dakota",
+        "class": 3,
+        "incumbent": "John Thune",
+        "party": "R",
+        "since": "Elected 2004",
+        "pres_2024": "R+29.2",
+        "status": "running",
+        "status_url": "https://www.politico.com/news/2026/08/04/john-thune-2028-reelection-plans-01024749",
+        "status_note": "Signaled a run (Aug 2026)",
+        "challengers": []
+      },
+      {
+        "key": "SEN-UT",
+        "state": "Utah",
+        "class": 3,
+        "incumbent": "Mike Lee",
+        "party": "R",
+        "since": "Elected 2010",
+        "pres_2024": "R+21.6",
+        "status": null,
+        "challengers": [
+          {
+            "name": "Ben McAdams",
+            "party": "D",
+            "status": "mentioned",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-VT",
+        "state": "Vermont",
+        "class": 3,
+        "incumbent": "Peter Welch",
+        "party": "D",
+        "since": "Elected 2022",
+        "pres_2024": "D+31.5",
+        "status": null,
+        "challengers": []
+      },
+      {
+        "key": "SEN-WA",
+        "state": "Washington",
+        "class": 3,
+        "incumbent": "Patty Murray",
+        "party": "D",
+        "since": "Elected 1992",
+        "pres_2024": "D+14.3",
+        "status": "running",
+        "status_url": "https://www.spokesman.com/stories/2025/aug/03/us-leaders-are-older-than-ever-could-a-wa-lawmaker/",
+        "status_note": "Intends to run (Aug 2025)",
+        "challengers": []
+      },
+      {
+        "key": "SEN-WI",
+        "state": "Wisconsin",
+        "class": 3,
+        "incumbent": "Ron Johnson",
+        "party": "R",
+        "since": "Elected 2010",
+        "pres_2024": "R+0.9",
+        "status": "undecided",
+        "status_url": "https://spectrumnews1.com/wi/milwaukee/news/2026/11/18/democrats-ben-wikler-ron-johnson",
+        "status_note": "Says he hasn't decided (Nov 2026)",
+        "challengers": [
+          {
+            "name": "Ben Wikler",
+            "party": "D",
+            "status": "exploring",
+            "url": "https://www.nbcnews.com/politics/2028-election/ben-wikler-wisconsin-senate-democrat-rcna589839"
+          },
+          {
+            "name": "Rep. Bryan Steil",
+            "party": "R",
+            "status": "mentioned if Johnson doesn't run",
+            "url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections"
+          }
+        ]
+      },
+      {
+        "key": "SEN-TN-S",
+        "state": "Tennessee",
+        "class": 1,
+        "incumbent": "Marsha Blackburn, then an appointee",
+        "party": "R",
+        "since": "Blackburn becomes governor Jan 2027 and appoints a successor; special election Nov 2028 for the term ending Jan 2031",
+        "pres_2024": "R+29.7",
+        "status": "appointee",
+        "status_url": "https://www.wvlt.tv/2026/10/29/tim-burchett-is-absolutely-running-us-senate-2028-campaign-confirms/",
+        "status_note": "Appointee not yet named",
+        "challengers": [
+          {
+            "name": "Rep. Tim Burchett",
+            "party": "R",
+            "status": "running",
+            "url": "https://www.wvlt.tv/2026/10/29/tim-burchett-is-absolutely-running-us-senate-2028-campaign-confirms/"
+          }
+        ],
+        "special": true
+      }
+    ]
+  },
+  "president": {
+    "candidates": [
+      {
+        "name": "Gavin Newsom",
+        "party": "D",
+        "status": "considering",
+        "role": "Governor of California",
+        "date": "2026-11-13",
+        "url": "https://www.foxnews.com/politics/newsom-reveals-when-decide-2028-white-house-bid-growing-speculation.amp",
+        "note": "Says he will decide in early January 2027 and won't run if Harris does"
+      },
+      {
+        "name": "Kamala Harris",
+        "party": "D",
+        "status": "considering",
+        "role": "Former vice president",
+        "date": "2026-10-14",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+        "note": "Said she is undecided (Oct 2026)"
+      },
+      {
+        "name": "Pete Buttigieg",
+        "party": "D",
+        "status": "considering",
+        "role": "Former transportation secretary",
+        "date": "2026-08-03",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+        "note": "Said he is more inclined than not to run"
+      },
+      {
+        "name": "Alexandria Ocasio-Cortez",
+        "party": "D",
+        "status": "considering",
+        "role": "Representative, New York",
+        "date": "2026-12-03",
+        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4821740/new-pac-aoc-2028-presidential-bid/",
+        "note": "Weighing a presidential or Senate run; a draft PAC launched Dec 2026"
+      },
+      {
+        "name": "Andy Beshear",
+        "party": "D",
+        "status": "considering",
+        "role": "Former governor of Kentucky",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Ruben Gallego",
+        "party": "D",
+        "status": "considering",
+        "role": "Senator, Arizona",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Mark Kelly",
+        "party": "D",
+        "status": "considering",
+        "role": "Senator, Arizona",
+        "date": "2026-02-17",
+        "url": "https://www.kjzz.org/politics/2026-02-17/sen-mark-kelly-says-hes-weighing-a-run-for-president-in-2028",
+        "note": "Says he is weighing a run"
+      },
+      {
+        "name": "Ro Khanna",
+        "party": "D",
+        "status": "considering",
+        "role": "Representative, California",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+        "note": "Has expressed interest; a draft group formed in Nov 2026"
+      },
+      {
+        "name": "Elissa Slotkin",
+        "party": "D",
+        "status": "considering",
+        "role": "Senator, Michigan",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Rahm Emanuel",
+        "party": "D",
+        "status": "considering",
+        "role": "Former ambassador to Japan",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Mitch Landrieu",
+        "party": "D",
+        "status": "considering",
+        "role": "Former mayor of New Orleans",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Josh Shapiro",
+        "party": "D",
+        "status": "mentioned",
+        "role": "Governor of Pennsylvania",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+      },
+      {
+        "name": "Wes Moore",
+        "party": "D",
+        "status": "mentioned",
+        "role": "Governor of Maryland",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+      },
+      {
+        "name": "JB Pritzker",
+        "party": "D",
+        "status": "mentioned",
+        "role": "Governor of Illinois",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+      },
+      {
+        "name": "Cory Booker",
+        "party": "D",
+        "status": "mentioned",
+        "role": "Senator, New Jersey",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+      },
+      {
+        "name": "Raphael Warnock",
+        "party": "D",
+        "status": "mentioned",
+        "role": "Senator, Georgia",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+      },
+      {
+        "name": "Jon Ossoff",
+        "party": "D",
+        "status": "declined",
+        "role": "Senator, Georgia",
+        "date": "2026-10-13",
+        "url": "https://www.nbcnews.com/politics/2026-election/heated-georgia-senate-debate-jon-ossoff-says-wont-run-president-2028-rcna603300",
+        "note": "Said he has zero interest, yet he leads the Democratic nomination markets"
+      },
+      {
+        "name": "Bernie Sanders",
+        "party": "D",
+        "status": "declined",
+        "role": "Senator, Vermont",
+        "date": "2026-11-19",
+        "url": "https://thehill.com/homenews/campaign/6231265-sanders-rules-out-presidential-run/"
+      },
+      {
+        "name": "Tim Walz",
+        "party": "D",
+        "status": "declined",
+        "role": "Governor of Minnesota",
+        "url": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries"
+      },
+      {
+        "name": "Rob Sand",
+        "party": "D",
+        "status": "declined",
+        "role": "Governor-elect of Iowa",
+        "date": "2026-11-19",
+        "url": "https://www.politico.com/news/2026/11/19/rob-sand-iowa-2028-01177322"
+      },
+      {
+        "name": "JD Vance",
+        "party": "R",
+        "status": "considering",
+        "role": "Vice president",
+        "date": "2026-11-17",
+        "url": "https://www.cnbc.com/2026/11/17/jd-vance-2028-presidential-run-decision.html",
+        "note": "Will decide sometime in 2027"
+      },
+      {
+        "name": "Ron DeSantis",
+        "party": "R",
+        "status": "considering",
+        "role": "Governor of Florida",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Ted Cruz",
+        "party": "R",
+        "status": "considering",
+        "role": "Senator, Texas",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Rand Paul",
+        "party": "R",
+        "status": "considering",
+        "role": "Senator, Kentucky",
+        "url": "https://kpic.com/news/nation-world/rand-paul-considering-running-for-president-in-2028-iran-trump-administration-congress-cbs",
+        "note": "Said in March 2026 he is considering a run"
+      },
+      {
+        "name": "Chris Christie",
+        "party": "R",
+        "status": "considering",
+        "role": "Former governor of New Jersey",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Mike Pence",
+        "party": "R",
+        "status": "considering",
+        "role": "Former vice president",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "Don Bacon",
+        "party": "R",
+        "status": "considering",
+        "role": "Representative, Nebraska",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "note": "Has expressed interest"
+      },
+      {
+        "name": "John Kennedy",
+        "party": "R",
+        "status": "considering",
+        "role": "Senator, Louisiana",
+        "date": "2026-11-24",
+        "url": "https://louisianaradionetwork.com/2026/11/24/49029/",
+        "note": "Running for Senate re-election; won't rule out a presidential run"
+      },
+      {
+        "name": "Tom Cotton",
+        "party": "R",
+        "status": "mentioned",
+        "role": "Senator, Arkansas",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "note": "Has left the door open"
+      },
+      {
+        "name": "Rick Scott",
+        "party": "R",
+        "status": "mentioned",
+        "role": "Senator, Florida",
+        "date": "2026-12-03",
+        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4820991/rick-scott-emerges-as-wild-card-in-2028"
+      },
+      {
+        "name": "Brian Kemp",
+        "party": "R",
+        "status": "mentioned",
+        "role": "Governor of Georgia",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+      },
+      {
+        "name": "Glenn Youngkin",
+        "party": "R",
+        "status": "mentioned",
+        "role": "Former governor of Virginia",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+      },
+      {
+        "name": "Thomas Massie",
+        "party": "R",
+        "status": "mentioned",
+        "role": "Representative, Kentucky",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+      },
+      {
+        "name": "Tucker Carlson",
+        "party": "R",
+        "status": "mentioned",
+        "role": "Commentator",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "note": "Reported to be making plans (secondary sources only)"
+      },
+      {
+        "name": "Marco Rubio",
+        "party": "R",
+        "status": "signaled_no",
+        "role": "Secretary of state",
+        "date": "2026-09-11",
+        "url": "https://www.cbsnews.com/miami/video/marco-rubio-not-planning-on-launching-presidential-bid-for-2028-sources-say/",
+        "note": "Not planning a run, sources say, and has said he would back Vance; not a formal statement. Second in the Republican markets"
+      },
+      {
+        "name": "Nikki Haley",
+        "party": "R",
+        "status": "declined",
+        "role": "Former UN ambassador",
+        "date": "2026-11-11",
+        "url": "https://thehill.com/homenews/administration/6214225-nikki-haley-not-running-2028/"
+      },
+      {
+        "name": "Josh Hawley",
+        "party": "R",
+        "status": "declined",
+        "role": "Senator, Missouri",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+      },
+      {
+        "name": "Donald Trump Jr.",
+        "party": "R",
+        "status": "declined",
+        "role": "",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries"
+      },
+      {
+        "name": "Dan Greaney",
+        "party": "R",
+        "status": "declared",
+        "role": "TV writer",
+        "date": "2026-05-26",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "major": false
+      },
+      {
+        "name": "Royce White",
+        "party": "R",
+        "status": "declared",
+        "role": "Former NBA player and Senate candidate",
+        "date": "2026-08-12",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "major": false
+      },
+      {
+        "name": "Gregory Bovino",
+        "party": "R",
+        "status": "exploring",
+        "role": "Former Border Patrol commander",
+        "date": "2026-06-08",
+        "url": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+        "major": false
+      }
+    ],
+    "calendar": [
+      {
+        "title": "Democratic early states: SC, NV, NH, NM, MI, VA",
+        "date": "Jan 22 to Feb 29, 2028",
+        "detail": "The DNC approved South Carolina first (Jan 22), then Nevada, New Hampshire, New Mexico, Michigan and Virginia before Super Tuesday on Mar 7; Iowa is out of the early window, and states that jump the order lose all delegates",
+        "url": "https://virginiamercury.com/2026/08/17/repub/dnc-approves-2028-presidential-nominating-cycle-starting-in-south-carolina-nevada/"
+      },
+      {
+        "title": "New Hampshire and Iowa Democrats",
+        "date": "Unresolved",
+        "detail": "New Hampshire law requires it to hold the first primary; Iowa Democrats say all options are open",
+        "url": "https://www.wowt.com/2026/08/16/national-democratic-party-leaders-officially-tell-iowa-they-dont-get-be-first-2028/"
+      },
+      {
+        "title": "Democratic debates",
+        "date": "June 2027 to March 2028",
+        "detail": "12 DNC debates, up to 20 candidates; qualifying thresholds due in January 2027",
+        "url": "https://www.wsbtv.com/news/politics/democrats-plan-12/Q5E7V6BWVU7YRA3KUBZID5LAL4/"
+      },
+      {
+        "title": "Republican early states: Iowa, New Hampshire, Nevada, South Carolina",
+        "date": "Dates not set",
+        "detail": "The RNC kept Iowa first (Sep 10, 2026)",
+        "url": "https://www.thegazette.com/news/politics/republicans-keep-iowa-first-in-2028-presidential-nominating-calendar/article_a79fbf26-ab42-4857-89cf-27ed11e57b25.html"
+      },
+      {
+        "title": "Election Day",
+        "date": "Nov 7, 2028",
+        "detail": "President, 35 Senate seats, all 435 House seats",
+        "url": "https://en.wikipedia.org/wiki/2028_United_States_Senate_elections"
+      }
+    ],
+    "context": [
+      {
+        "title": "Mail-voting executive order",
+        "detail": "A March 2026 order limits Postal Service delivery of mail ballots to people on federal citizenship lists; the Supreme Court dismissed the states' challenge on standing in August, and other suits are pending",
+        "url": "https://www.nbcchicago.com/news/national-international/supreme-court-mail-voting-order-supreme-court/3979648/"
+      },
+      {
+        "title": "Watson v. RNC (June 2026)",
+        "detail": "The Supreme Court, 5 to 4, let states count mail ballots postmarked by Election Day that arrive later",
+        "url": "https://www.scotusblog.com/2026/06/justices-uphold-state-law-allowing-for-late-arriving-mail-in-ballots/"
+      },
+      {
+        "title": "Louisiana v. Callais (April 2026)",
+        "detail": "The Supreme Court, 6 to 3, narrowed Section 2 of the Voting Rights Act, reopening redistricting fights that could affect 2028 maps",
+        "url": "https://www.ncsl.org/state-legislatures-news/details/supreme-court-narrows-voting-rights-act-upending-redistricting-law"
+      },
+      {
+        "title": "Mid-decade redistricting",
+        "detail": "Missouri votes on a constitutional amendment in 2027; House Democrats plan a bill to ban mid-decade redistricting",
+        "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+      },
+      {
+        "title": "Third-term talk",
+        "detail": "Trump keeps raising a third term; the 22nd Amendment bars it and he has taken no formal step",
+        "url": "https://pbs.org/newshour/politics/trump-still-suggests-he-may-seek-a-3rd-term-but-hes-now-talking-more-about-post-presidency-life"
+      }
+    ]
+  },
+  "markets": [
+    {
+      "id": "dem_nominee",
+      "label": "Democratic nominee",
+      "sources": [
+        {
+          "source": "Polymarket",
+          "slug": "democratic-presidential-nominee-2028",
+          "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+        },
+        {
+          "source": "Kalshi",
+          "event": "KXPRESNOMD-28",
+          "url": "https://kalshi.com/markets/kxpresnomd"
+        }
+      ]
+    },
+    {
+      "id": "rep_nominee",
+      "label": "Republican nominee",
+      "sources": [
+        {
+          "source": "Polymarket",
+          "slug": "republican-presidential-nominee-2028",
+          "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
+        },
+        {
+          "source": "Kalshi",
+          "event": "KXPRESNOMR-28",
+          "url": "https://kalshi.com/markets/kxpresnomr"
+        }
+      ]
+    },
+    {
+      "id": "winner",
+      "label": "2028 winner",
+      "sources": [
+        {
+          "source": "Polymarket",
+          "slug": "presidential-election-winner-2028",
+          "url": "https://polymarket.com/event/presidential-election-winner-2028"
+        },
+        {
+          "source": "Kalshi",
+          "event": "KXPRESPERSON-28",
+          "url": "https://kalshi.com/markets/kxpresperson"
+        }
+      ]
+    }
+  ],
+  "primary_polls": {
+    "wikipedia": {
+      "D": "https://en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2028_Democratic_Party_presidential_primaries",
+      "R": "https://en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2028_Republican_Party_presidential_primaries"
+    },
+    "window_days": 45,
+    "min_polls": 4
+  },
+  "news": {
+    "lookback_days": 2,
+    "max_items": 5,
+    "national_queries": [
+      "\"2028\" (presidential OR president) (primary OR nomination OR candidate)",
+      "2028 presidential exploratory committee announces",
+      "2028 primary calendar DNC RNC",
+      "2028 Senate retire OR retirement",
+      "2028 election court ruling OR executive order voting"
+    ],
+    "candidate_query": "\"{name}\" 2028",
+    "senate_query": "\"{state}\" Senate 2028",
+    "excluded_outlets": [],
+    "extra_feeds": [
+      {
+        "id": "wex_presidential",
+        "name": "Washington Examiner (presidential)",
+        "lean": "right",
+        "kind": "reporting",
+        "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/feed/",
+        "enabled": true
+      },
+      {
+        "id": "politico_politics",
+        "name": "Politico",
+        "lean": "center",
+        "kind": "reporting",
+        "url": "https://rss.politico.com/politics-news.xml",
+        "enabled": true
+      },
+      {
+        "id": "hill_campaign",
+        "name": "The Hill (campaign)",
+        "lean": "center",
+        "kind": "reporting",
+        "url": "https://thehill.com/homenews/campaign/feed/",
+        "enabled": true
+      },
+      {
+        "id": "nbc_politics",
+        "name": "NBC News Politics",
+        "lean": "center-left",
+        "kind": "reporting",
+        "url": "https://feeds.nbcnews.com/nbcnews/public/politics",
+        "enabled": true
+      },
+      {
+        "id": "strength_in_numbers",
+        "name": "Strength In Numbers (G. Elliott Morris)",
+        "lean": "center-left",
+        "kind": "analysis",
+        "url": "https://www.gelliottmorris.com/feed",
+        "enabled": true
+      },
+      {
+        "id": "election_central",
+        "name": "Election Central",
+        "lean": "unrated",
+        "kind": "aggregator",
+        "url": "https://www.uspresidentialelectionnews.com/feed/",
+        "enabled": true
+      }
+    ]
+  },
+  "alerts": {
+    "market_move_pts": 8,
+    "market_floor_pct": 10,
+    "approval_move_pts": 3,
+    "primary_move_pts": 5,
+    "leader_margin_pts": 2
+  },
+  "approval": {
+    "chart_id": "kSCt4",
+    "chart_url": "https://datawrapper.dwcdn.net/kSCt4/",
+    "page_url": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin"
+  }
+}
