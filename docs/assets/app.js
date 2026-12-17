@@ -663,9 +663,13 @@
       ${byParty("I").length ? `<div class="card" style="margin-top:10px"><div class="label">Independent and third party</div>${field("I")}</div>` : ""}
       ${(Y.calendar || []).length ? `<h2>Calendar and rules</h2><div class="card"><ul class="list">${Y.calendar.map(c => `<li><div class="item-title">${esc(c.title)}</div><div class="item-meta">${c.date ? esc(c.date) + " · " : ""}${esc(c.detail || "")}${c.url ? ` · ${srcLink(c.url, "source")}` : ""}</div></li>`).join("")}</ul></div>` : ""}
       ${(Y.context || []).length ? `<h2>Rules, courts and Congress</h2><div class="card"><ul class="list">${Y.context.map(c => `<li><div class="item-title">${esc(c.title)}</div><div class="item-meta">${esc(c.detail || "")}${c.url ? ` · ${srcLink(c.url, "source")}` : ""}</div></li>`).join("")}</ul></div>` : ""}
-      <p class="meta" style="margin-top:12px">"Reported considering" and "widely mentioned" are what reputable outlets report, with a link; they are not our judgment of who will run.</p>`;
+      <p class="meta" style="margin-top:12px">"Reported considering" and "widely mentioned" are what reputable outlets report, with a link; they are not our judgment of who will run. ${reviewNote(Y, "candidates")}</p>`;
   }
 
+  function reviewNote(Y, part) {
+    const d = Y && Y.field_review && Y.field_review[part];
+    return d ? `Every status is re-checked against current reporting once a week; last full check ${fmtDate(d)}.` : "Statuses are re-checked against current reporting once a week.";
+  }
   function seatClass(s) { return s.party === "D" ? "d-new" : s.party === "R" ? "r-new" : "o-new"; }
   function seatLine(s) {
     return `<b>${esc(s.state)}${s.special ? " (special)" : ""}</b>: ${esc(s.incumbent)} (${esc(s.party)}), ${esc(SEAT_STATUS[s.status] || s.status || "status not reported")}.${s.pres_2024 ? ` 2024 presidential: ${esc(s.pres_2024)}.` : ""}${s.consensus ? ` Consensus rating: ${esc(s.consensus)}.` : ""}`;
@@ -692,9 +696,9 @@
       <div class="filters subnav" id="seat-filter"><a href="javascript:void 0" data-f="all" class="on">All ${seats.length}</a><a href="javascript:void 0" data-f="open">Open or leaving</a><a href="javascript:void 0" data-f="D">Democratic seats</a><a href="javascript:void 0" data-f="R">Republican seats</a></div>
       <div class="card"><ul class="list" id="seat-rows">${seats.map(s => `<li data-party="${esc(s.party)}" data-open="${isOpen(s) ? 1 : 0}">
         <div class="seat-top"><div class="item-title">${esc(s.state)}${s.special ? ' <span class="pill gray sm">special</span>' : ""}</div><div>${s.consensus ? pill(s.consensus, "sm") : '<span class="meta">not rated</span>'}</div></div>
-        <div class="item-meta">${esc(s.incumbent)} ${partyPill(s.party)} · <b>${esc(SEAT_STATUS[s.status] || s.status || "Plans not reported")}</b>${s.status_note ? `: ${esc(s.status_note)}` : ""}${s.status_url ? ` · ${srcLink(s.status_url, "source")}` : ""} · 2024 pres. ${esc(s.pres_2024 || "n/a")}</div>
+        <div class="item-meta">${esc(s.incumbent)} ${partyPill(s.party)} · <b>${esc(SEAT_STATUS[s.status] || s.status || "Plans not reported")}</b>${s.status_note ? `: ${esc(s.status_note)}` : ""}${s.status_date ? ` (${fmtDate(s.status_date)})` : ""}${s.status_url ? ` · ${srcLink(s.status_url, "source")}` : ""} · 2024 pres. ${esc(s.pres_2024 || "n/a")}</div>
         ${(s.challengers || []).length ? `<div class="item-meta">Field: ${s.challengers.map(c => `${esc(c.name)} (${esc(c.party)}, ${esc(c.status)})${c.url ? " " + srcLink(c.url, "↗") : ""}`).join("; ")}</div>` : ""}</li>`).join("")}</ul></div>
-      <p class="meta" style="margin-top:10px">Seat list and incumbents as of the last update to the tracker's config, checked against ${srcLink(se.source_url, "Wikipedia's 2028 Senate page")}. A status is shown only when reputable reporting says so. 2024 presidential margins give context, not a forecast.</p>`;
+      <p class="meta" style="margin-top:10px">Seat list and incumbents as of the last update to the tracker's config, checked against ${srcLink(se.source_url, "Wikipedia's 2028 Senate page")}. A status is shown only when reputable reporting says so. ${reviewNote(Y, "senate")} 2024 presidential margins give context, not a forecast.</p>`;
     const det = document.getElementById("seat-detail");
     $app.querySelectorAll(".tiles .tile").forEach(t => { const show = () => { const s = byAbbr[t.dataset.st]; $app.querySelectorAll(".tiles .tile.sel").forEach(x => x.classList.remove("sel")); t.classList.add("sel"); det.innerHTML = s ? seatLine(s) : `<b>${t.dataset.st}</b>: no Senate race in 2028.`; };
       t.addEventListener("click", show); t.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } }); });

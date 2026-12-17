@@ -12,6 +12,7 @@ config/candidates.json  party map for candidates the analyzer cannot resolve fro
 config/early_vote.json  early vote season, research states, registration baselines with sources
 config/rubric.md        scoring, thresholds, guardrails, brief shape, 2028 alert triggers (versioned; the routine reads it)
 config/2028.json        2028: Senate seats, candidate field, calendar, market IDs, approval and polling sources, alert thresholds
+scripts/field2028.py    2028: weekly field refresh: `plan` writes research batches, `apply` validates results and updates config/2028.json
 scripts/collect.py      fetch everything -> data/raw/<date>/*.json + coverage.json   (stdlib only)
 scripts/analyze.py      raw -> docs/data/latest.json, history.json, races/*.json, data/bundle/<date>.md|json
 scripts/early_vote.py   NC report + raw ballot file, UF Election Lab CSV, routine research -> docs/data/early_vote.json + digest section

@@ -523,6 +523,16 @@ def write_digest(today, latest, fired, news, first_run, cov):
     w("")
     w("Read config/rubric.md section \"2028\" before deciding anything. Silence is the default: write an alert only if a trigger below fired or a news lead meets a news trigger.")
     w("")
+    fr = CFG.get("field_review") or {}
+    try:
+        from field2028 import review_due
+        due, why = review_due(CFG, dt.date.fromisoformat(today))
+    except Exception as e:  # noqa: BLE001
+        due, why = True, f"could not compute ({e})"
+    w("## Weekly field refresh")
+    w(f"- {'**Due today**' if due else 'Not due'} ({why}). Last complete review: candidates {fr.get('candidates') or 'never'}, "
+      f"Senate seats {fr.get('senate') or 'never'}." + (" Follow ROUTINE_PROMPT.md step Y1b." if due else ""))
+    w("")
     w("## Automatic triggers fired")
     if first_run:
         w("- None: first run, baseline set. No alert on a first run unless news meets a news trigger.")
@@ -623,7 +633,7 @@ def main():
         "generated_at": now.isoformat(), "run_date": today,
         "markets": markets, "approval": approval, "primary": primary, "senate": senate,
         "candidates": CFG["president"]["candidates"], "calendar": CFG["president"].get("calendar", []),
-        "context": CFG["president"].get("context", []),
+        "context": CFG["president"].get("context", []), "field_review": CFG.get("field_review"),
         "triggers": fired, "baseline_date": state["baseline_date"], "last_alert": state.get("last_alert"),
         "coverage": cov.summary(),
     }

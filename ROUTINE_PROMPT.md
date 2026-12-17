@@ -1,6 +1,6 @@
 # Routine prompt: Midterm Tracker morning run
 
-This is the authoritative instruction set the cloud Routine follows every morning. Keep it in sync with the Routines at https://claude.ai/code/routines. Version: 2026-12-03a (post-election mode from 2026-11-04 with an evening edition through 2026-11-06; wind-down from 2026-12-04 with runs on Dec 9, 13 and 15 only; see the last two sections).
+This is the authoritative instruction set the cloud Routine follows every morning. Keep it in sync with the Routines at https://claude.ai/code/routines. Version: 2026-12-17a (post-election mode from 2026-11-04 with an evening edition through 2026-11-06; wind-down from 2026-12-04 with runs on Dec 9, 13 and 15 only; 2028 mode from 2026-12-16 with a weekly field refresh, step Y1b).
 
 ## How the routines are wired
 
@@ -210,6 +210,19 @@ git stash push -u -m "leftover before run" || true
 git checkout main && git pull --ff-only origin main
 python3 scripts/track2028.py        # about 2 to 4 minutes; never exits non-zero
 ```
+
+### Y1b. Weekly field refresh (Mondays, or whenever the digest says "Due today")
+
+The daily check changes a status only when a fresh headline confirms it, so thin or stale entries drift (Jake, Dec 16: Ossoff was shown as "ruled out" on a debate-stage "zero interest"). Once a week, re-verify the whole field: every candidate in `config/2028.json` and every 2028 Senate seat's incumbent status. The digest's "Weekly field refresh" line says whether it is due.
+
+1. Start it first, before `track2028.py`, so the research runs while the data is gathered: `python3 scripts/field2028.py plan` writes `data/bundle/2028/field-<today>.md` with the batches (about four of people, two of Senate seats), each entry's current status, date and source with flags (no date, weak source, more than 45 days old, no status), the status definitions, the sourcing rules and the exact line format.
+2. Launch one research subagent per batch, all at once and in the background, each given the file's "Brief for every batch" plus its own batch. They return only result lines (`CAND`, `NEW`, `SEAT`, `CHAL`).
+3. Run `python3 scripts/track2028.py` (step Y1) while they work.
+4. Collect every agent's lines into `data/bundle/2028/field-<today>-results.txt` and run `python3 scripts/field2028.py apply data/bundle/2028/field-<today>-results.txt`. It validates every line (status vocabulary, date, a usable source: never Wikipedia, Google News links or content farms) and writes nothing if any line is wrong; fix those lines and run it again. Read the changes it prints and spot-check any status that moved by two or more steps, or to or from `declined`, against the cited article.
+5. A change it marks `POSSIBLE TRIGGER` (a declaration, exploratory committee, definitive ruling-out, withdrawal, retirement or run for other office) is a news trigger only if it happened since the last alert and you confirm it at the source; then it goes in the alert (Y4). Every other change (for example `mentioned` to `considering`, or a corrected date or source) is recorded silently.
+6. Rerun `python3 scripts/track2028.py --skip news` so the site shows the refreshed field, then continue with Y2. Commit the config and the field files with the day's data commit.
+
+If the batches can't all finish in time to push by 5:45 a.m. Central, apply what is complete (the script records a part of the field as reviewed only when every entry in it came back), push, and finish the rest after the push in the same run. Never hold the daily push for the refresh.
 
 ### Y2. Decide: alert or silence
 

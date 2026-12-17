@@ -127,6 +127,19 @@ News triggers (Claude judges these from the digest's leads, and each must be con
 
 Not triggers: speculation pieces, "X visits Iowa/New Hampshire", fundraising emails, op-eds, a single poll that does not move an average, routine market noise below the thresholds.
 
+### Status definitions (the field and the Senate map)
+
+Every status carries a dated source from a reputable outlet (never Wikipedia alone). A weekly refresh re-verifies all of them (`ROUTINE_PROMPT.md` step Y1b).
+
+- **declared:** formally announced a campaign or filed with the FEC.
+- **exploring:** formed an exploratory committee.
+- **considering:** on the record saying they are weighing a run, or concrete reported steps (campaign staff hired, a campaign chair named, a federal PAC built for a run).
+- **mentioned:** only others speculate; the person has not said they are weighing it.
+- **signaled_no** (shown as "Signaled not running"): "zero/no interest", "not planning to", "probably not", a full-term pledge, or choosing another race. Anything short of an unequivocal ruling-out.
+- **declined** (shown as "Ruled out"): an unequivocal, definitive statement that they will not run in 2028. Be strict: when in doubt, use signaled_no.
+- **withdrew:** was declared and dropped out.
+- Senate incumbents: **running**, **retiring**, **other office**, **undecided** (only when the incumbent has said so), **appointee**.
+
 ### Alert shape
 
 - Title: `# 2028 alert: <Weekday, Month D>`.
