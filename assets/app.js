@@ -65,7 +65,7 @@
   // Two-level navigation: a year (2028 or the 2026 archive), then that year's pages.
   const $subtabs = document.getElementById("subtabs");
   const SUBTABS = {
-    "2028": [["2028", "Overview", "#2028"], ["president", "President", "#2028/president"], ["senate", "Senate", "#2028/senate"], ["alerts", "Alerts", "#2028/alerts"]],
+    "2028": [["2028", "Overview", "#2028"], ["president", "President", "#2028/president"], ["senate", "Senate", "#2028/senate"], ["weekly", "Weekly", "#2028/weekly"], ["alerts", "Alerts", "#2028/alerts"]],
     "2026": [["overview", "Results", "#overview"], ["results", "Race detail", "#results"], ["brief", "Briefs", "#brief"], ["pre", "Pre-election", "#pre"]],
   };
   function setTab(top, sub) {
@@ -86,6 +86,7 @@
         if (arg === "president") { setTab("2028", "president"); return render2028President(); }
         if (arg === "senate") { setTab("2028", "senate"); return arg2 ? render2028SenateRace(arg2) : render2028Senate(); }
         if (arg === "alerts") { setTab("2028", "alerts"); return render2028Alerts(arg2); }
+        if (arg === "weekly") { setTab("2028", "weekly"); return render2028Weekly(arg2); }
         setTab("2028", "2028"); return render2028Overview();
       case "brief": setTab("2026", "brief"); return renderBrief();
       case "briefs": setTab("2026", "brief"); return renderBriefArchive(arg);
@@ -588,7 +589,7 @@
     const out = {}; ((Y28 && Y28.candidates) || []).filter(c => ["declined", "signaled_no", "withdrew"].includes(c.status)).forEach(c => { out[c.name.toLowerCase().replace(/[^a-z]/g, "")] = c.status; });
     const flag = nm => { const st = out[nm.toLowerCase().replace(/[^a-z]/g, "")]; return st ? ` <span class="mk-flag" title="${esc(STATUS_LABEL[st])}">${st === "signaled_no" ? "signaled no" : "ruled out"}</span>` : ""; };
     return `<div class="mk">${m.board.slice(0, n).map(b => `<div class="mk-row"><div class="mk-name">${esc(b.name)}${flag(b.name)}</div><div class="mk-bar"><span style="width:${Math.max(2, 100 * b.pct / Math.max(top, 50)).toFixed(1)}%"></span></div><div class="mk-pct">${b.pct < 1 ? "<1" : Math.round(b.pct)}%</div></div>`).join("")}</div>
-      <div class="meta">${m.sources.map(s => srcLink(s.url, s.source)).join(" · ")}${m.sources.length > 1 ? " · average where both price a candidate" : ""}</div>`;
+      <div class="meta">${m.sources.map(s => srcLink(s.url, s.source) + (s.stale ? ` <span class="mk-flag" title="This source did not respond today; showing its last good read">as of ${fmtDate(String(s.as_of).slice(0, 10))}</span>` : "")).join(" · ")}${m.sources.length > 1 ? " · average where both price a candidate" : ""}</div>`;
   }
   function approvalSeries() {
     const sb = Y28 && Y28.approval && Y28.approval.series;
@@ -615,6 +616,7 @@
     $app.innerHTML = `
       <h1>The 2028 race</h1>
       <p class="sub">What prediction markets, polls and forecasters say, checked every morning. Updated ${new Date(Y.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })}. Not a forecast.</p>
+      <div id="weeklyCard"></div>
       ${alertCard(Y)}
       <h2>Who markets favor</h2>
       <div class="two three">
@@ -622,12 +624,33 @@
       </div>
       <p class="meta">Market prices are what traders pay for a contract that pays out if the person wins, read as an implied chance. They are not polls and not our estimate. <a href="#2028/president">Full presidential picture →</a></p>
       <div class="cards" style="margin-top:12px">
-        <div class="card"><div class="label">Trump job approval</div><div class="big">${ap && ap.net != null ? netFmt(ap.net) : "n/a"}</div><div class="note">${ap && ap.net != null ? `net · ${ap.approve}% approve, ${ap.disapprove}% disapprove · ${srcLink(ap.source_url, ap.source)} average, ${fmtDate(ap.as_of)}` : "no approval average today"}</div>${series.length > 1 ? sparkline(series, false) : ""}</div>
+        <div class="card"><div class="label">Trump job approval</div><div class="big">${ap && ap.net != null ? netFmt(ap.net) : "n/a"}</div><div class="note">${ap && ap.net != null ? `net · ${ap.approve}% approve, ${ap.disapprove}% disapprove · ${srcLink(ap.source_url, ap.source)} average, ${fmtDate(ap.as_of)}${ap.stale ? " (source unavailable today; last good read)" : ""}` : "no approval average today"}</div>${series.length > 1 ? sparkline(series, false) : ""}</div>
         <div class="card"><div class="label">Major declared candidates</div><div class="big">${declared.length}</div><div class="note">${declared.length ? declared.map(c => `${esc(c.name)} (${esc(c.party)})`).join(", ") : `No major candidate has declared yet${minor.length ? ` (${minor.length} minor ${minor.length === 1 ? "candidate has" : "candidates have"})` : ""}.`} <a href="#2028/president">Field →</a></div></div>
         <div class="card"><div class="label">Senate 2028</div><div class="big">${se.seats.length} races</div><div class="note">Seats up now held by ${upD} D and ${upR} R. ${open.length} open or leaving so far. ${se.has_ratings ? "Forecaster ratings published." : "No forecaster ratings yet."} <a href="#2028/senate">All races →</a></div></div>
       </div>
       ${Y.triggers && Y.triggers.length ? `<h2>Thresholds crossed today</h2><div class="card"><ul class="list">${Y.triggers.map(t => `<li><div class="item-title">${esc(t.type)}</div><div class="item-meta">${esc(t.text)}</div></li>`).join("")}</ul></div>` : ""}
       <p class="meta" style="margin-top:14px">Movement is measured against ${Y.last_alert ? `the last alert (${fmtDate(Y.last_alert)})` : `the baseline set on ${fmtDate(Y.baseline_date)}`}. Sources reporting today: ${Y.coverage.succeeded} of ${Y.coverage.attempted}${Y.coverage.failed_sources.length ? ` (failed: ${Y.coverage.failed_sources.map(esc).join(", ")})` : ""}.</p>`;
+    const wk = await loadWeeklyIndex();
+    const slot = document.getElementById("weeklyCard");
+    if (slot && wk.dates.length) { const d = wk.dates[0]; slot.innerHTML = `<div class="card"><div class="label">This week in 2028 · ${fmtDate(d.date)}</div><p>${esc(d.lead)}</p><p><a href="#2028/weekly/${d.date}">Read the week in review →</a></p></div>`; }
+  }
+
+  async function loadWeeklyIndex() {
+    try { const r = await fetch(dataUrl("2028/weekly/index.json"), { cache: "no-store" }); if (r.ok) return await r.json(); } catch (e) { /* none yet */ }
+    return { dates: [] };
+  }
+
+  async function render2028Weekly(date) {
+    $app.innerHTML = `<h1>Week in review</h1><div class="loading">Loading…</div>`;
+    if (date) {
+      try { const r = await fetch(dataUrl(`2028/weekly/${date}.md`), { cache: "no-store" }); const txt = r.ok ? await r.text() : "Review not found."; $app.innerHTML = `<a class="back" href="#2028/weekly">← All weekly reviews</a><div class="brief">${md(txt)}</div>`; } catch (e) { $app.innerHTML = `<div class="error">Could not load that review.</div>`; }
+      return;
+    }
+    const idx = await loadWeeklyIndex();
+    if (!isHash("#2028/weekly", true)) return;
+    $app.innerHTML = `<h1>2028 week in review</h1>
+      <p class="sub">Every Monday: who moved, what is coming up, and how markets and polls shifted over the week, with sources. Alerts still go out the same day for big news.</p>
+      ${idx.dates.length ? `<div class="card"><ul class="list">${idx.dates.map(d => `<li><a href="#2028/weekly/${d.date}" class="item-title">${esc(d.title.replace(/^2028 week in review:\s*/, "Week of "))}</a><div class="item-meta">${esc(d.lead.slice(0, 240))}${d.lead.length > 240 ? "…" : ""}</div></li>`).join("")}</ul></div>` : '<div class="callout">The first weekly review will appear here.</div>'}`;
   }
 
   async function render2028President() {
@@ -649,7 +672,7 @@
       const top = x.average[0] ? x.average[0].pct : 1;
       return `<div class="card"><div class="label">${party === "D" ? "Democratic" : "Republican"} primary polling</div>
         <div class="mk">${x.average.slice(0, 7).map(a => `<div class="mk-row"><div class="mk-name">${esc(a.name)}</div><div class="mk-bar ${party}"><span style="width:${(100 * a.pct / Math.max(top, 40)).toFixed(1)}%"></span></div><div class="mk-pct">${Math.round(a.pct)}%</div></div>`).join("")}</div>
-        <div class="meta">Simple average of ${x.n_polls} national polls (last ${x.window_days} days, or the latest few); where a poll asked two versions, the first listed is used. ${x.latest_poll ? `Latest: ${esc(x.latest_poll.pollster)}, ${fmtDate(x.latest_poll.end_date)}.` : ""} ${srcLink(x.source_url, "Wikipedia polling table")}</div></div>`; };
+        <div class="meta">Simple average of ${x.n_polls} national polls (last ${x.window_days} days, or the latest few); where a poll asked two versions, the first listed is used. ${x.latest_poll ? `Latest: ${esc(x.latest_poll.pollster)}, ${fmtDate(x.latest_poll.end_date)}.` : ""} ${x.stale ? "Source unavailable today; showing the last good read. " : ""}${srcLink(x.source_url, "Wikipedia polling table")}</div></div>`; };
     $app.innerHTML = `
       <h1>The presidential race</h1>
       <p class="sub">Markets, polls, and who is in. The first primaries are more than a year away; early polls mostly measure name recognition.</p>
