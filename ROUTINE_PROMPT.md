@@ -1,6 +1,6 @@
 # Routine prompt: Midterm Tracker morning run
 
-This is the authoritative instruction set the cloud Routine follows every morning. Keep it in sync with the Routines at https://claude.ai/code/routines. Version: 2026-12-17a (post-election mode from 2026-11-04 with an evening edition through 2026-11-06; wind-down from 2026-12-04 with runs on Dec 9, 13 and 15 only; 2028 mode from 2026-12-16 with a weekly field refresh, step Y1b).
+This is the authoritative instruction set the cloud Routine follows every morning. Keep it in sync with the Routines at https://claude.ai/code/routines. Version: 2027-01-02a (post-election mode from 2026-11-04 with an evening edition through 2026-11-06; wind-down from 2026-12-04 with runs on Dec 9, 13 and 15 only; 2028 mode from 2026-12-16 with a weekly field refresh, step Y1b, and a Monday week in review, step Y1c).
 
 ## How the routines are wired
 
@@ -201,7 +201,7 @@ After the final midterm update on Dec 15 the tracker watches 2028: the president
 Two routines, wired like the midterm ones:
 
 1. **2028 Tracker morning check** fires into the persistent runner session at about 5:07 a.m. Central and does the steps below.
-2. **2028 alert to phone** (fresh session, about 5:47 a.m. Central) fetches `docs/data/2028/status.json` from raw GitHub. If `last_run` is not today, it notifies Jake that the morning check failed. If `alert` is today, it fetches `docs/data/2028/alerts/<today>.md` and pushes it verbatim. Otherwise it does nothing at all: no notification.
+2. **2028 alert to phone** (fresh session, about 5:47 a.m. Central) fetches `docs/data/2028/status.json` from raw GitHub. If `last_run` is not today, it notifies Jake that the morning check failed. If `alert` is today, it fetches `docs/data/2028/alerts/<today>.md` and pushes it verbatim. On Mondays it also pushes the week in review (`weekly` in status.json, `docs/data/2028/weekly/<today>.md`), waiting up to 30 minutes for it. Otherwise it does nothing at all: no notification.
 
 ### Y1. Get current and gather
 
@@ -223,6 +223,15 @@ The daily check changes a status only when a fresh headline confirms it, so thin
 6. Rerun `python3 scripts/track2028.py --skip news` so the site shows the refreshed field, then continue with Y2. Commit the config and the field files with the day's data commit.
 
 If the batches can't all finish in time to push by 5:45 a.m. Central, apply what is complete (the script records a part of the field as reviewed only when every entry in it came back), push, and finish the rest after the push in the same run. Never hold the daily push for the refresh.
+
+### Y1c. Week in review (Mondays, after the field refresh)
+
+Alerts stay rare, so on their own they leave Jake with no picture of the race (Jan 2, 2027). Every Monday he also gets a short sourced review of the week, whether or not anything crossed a threshold.
+
+1. After step Y1b's `apply` and the `track2028.py --skip news` rerun: `python3 scripts/weekly2028.py plan`. It writes `data/bundle/2028/weekly-<today>.md`: market, approval and primary-poll moves since the last review (with how many polls offer each name), every change to the field and the Senate map, alerts sent, the calendar, and the week's most-covered leads from the daily digests.
+2. Write `data/weekly/2028/<today>.md` in the "Weekly review shape" in `config/rubric.md`. Confirm at the source anything you use from a lead (WebSearch or WebFetch; cite the outlet's own article, never a Google News link). Prefer the links already verified in `config/2028.json`. Under 500 words, no predictions.
+3. `python3 scripts/weekly2028.py publish`. If it rejects the review, fix what it names and run it again. Commit it with the day's data (`git add -A && git commit -m "2028 weekly <today>"`) and push.
+4. Aim to push by 5:45 a.m. Central with the daily data; if the refresh runs long, push the daily data first and the review as soon as it is ready, by 6:15 at the latest. The phone routine waits until about 6:20 on Mondays.
 
 ### Y2. Decide: alert or silence
 
@@ -249,11 +258,11 @@ If `publish2028.py` rejects the alert, fix what it names and run it again. Push 
 
 ### Y5. Notion (create-only)
 
-Only on alert days: create a Daily Briefs page titled `2028 alert <today>` with the alert as the body (Run status OK or Degraded), and Signals rows for the sources cited. Never update, delete or move. Inbox processing as in step 5.
+Only on alert days: create a Daily Briefs page titled `2028 alert <today>` with the alert as the body (Run status OK or Degraded), and Signals rows for the sources cited. On Mondays, also create a Daily Briefs page titled `2028 week in review <today>` with the review as the body. Never update, delete or move. Inbox processing as in step 5.
 
 ### Y6. Finish
 
-On an alert day, the final message is the full alert text plus `Coverage: <ok>/<attempted> sources.` On a silent day, the one line from Y2. If a core step failed (track2028.py crashed or the push failed twice), a short failure notice.
+On an alert day, the final message is the full alert text plus `Coverage: <ok>/<attempted> sources.` On a silent day, the one line from Y2. On a Monday, add a second line: `Weekly review published: <n> words.` If a core step failed (track2028.py crashed or the push failed twice), a short failure notice.
 
 ### Launch checklist (attended session, on or after Dec 15, 2026, with Jake's OK)
 
@@ -268,4 +277,4 @@ On an alert day, the final message is the full alert text plus `Coverage: <ok>/<
 
 **Routine 2: "2028 alert to phone"**, `CRON_TZ=America/Chicago 47 5 * * *`, fresh session each time, push notifications on. Prompt:
 
-> You deliver Jake Worcester's 2028 alerts to his phone, and only when there is one. The only way anything reaches him is the PushNotification tool. Do exactly this, with no commentary. 1. `TODAY=$(TZ=America/Chicago date +%F)`. 2. `curl -sS -f https://raw.githubusercontent.com/jakeworcester-byte/political-tracker/main/docs/data/2028/status.json`; if it fails, wait 10 minutes (`sleep 600`) and try once more. 3. If status.json cannot be read, or its `last_run` is not $TODAY: call PushNotification once (status "proactive") with, inside <routine_summary> tags, "2028 tracker: this morning's check did not publish for <TODAY>. Open the runner session from https://claude.ai/code to see what failed." 4. Else if its `alert` equals $TODAY: fetch `https://raw.githubusercontent.com/jakeworcester-byte/political-tracker/main/docs/data/2028/alerts/$TODAY.md` and call PushNotification once (status "proactive") with, inside <routine_summary> tags, a headline under 150 characters summarizing its "What happened" section, a blank line, then the alert's full text verbatim. 5. Otherwise do not call PushNotification at all. Your final message is the text you sent, or "No 2028 alert today." Use only Bash (date, curl, sleep) and PushNotification; do not clone, write files, or add commentary.
+> You deliver Jake Worcester's 2028 alerts, and his Monday 2028 week in review, to his phone, and nothing else. The only way anything reaches him is the PushNotification tool. Do exactly this, with no commentary. 1. `TODAY=$(TZ=America/Chicago date +%F); DOW=$(TZ=America/Chicago date +%u)`. 2. `curl -sS -f https://raw.githubusercontent.com/jakeworcester-byte/political-tracker/main/docs/data/2028/status.json`; if it fails, wait 10 minutes (`sleep 600`) and try once more. 3. If status.json cannot be read, or its `last_run` is not $TODAY: call PushNotification once (status "proactive") with, inside <routine_summary> tags, "2028 tracker: this morning's check did not publish for <TODAY>. Open the runner session from https://claude.ai/code to see what failed." and stop. 4. If its `alert` equals $TODAY: fetch `https://raw.githubusercontent.com/jakeworcester-byte/political-tracker/main/docs/data/2028/alerts/$TODAY.md` and call PushNotification once (status "proactive") with, inside <routine_summary> tags, a headline under 150 characters summarizing its "What happened" section, a blank line, then the alert's full text verbatim. 5. If $DOW is 1 (Monday) and `weekly` is not $TODAY, wait 10 minutes (`sleep 600`) and fetch status.json again, up to 3 more times, until `weekly` equals $TODAY. 6. If `weekly` equals $TODAY: fetch `https://raw.githubusercontent.com/jakeworcester-byte/political-tracker/main/docs/data/2028/weekly/$TODAY.md` and call PushNotification once (status "proactive") with, inside <routine_summary> tags, a headline under 150 characters that starts "2028 week in review:" and summarizes its "The big picture" section, a blank line, then the review's full text verbatim. If it is Monday and `weekly` never reached $TODAY, call PushNotification once with "2028 tracker: this week's review did not publish for <TODAY>. Open the runner session from https://claude.ai/code to see what failed." 7. Otherwise do not call PushNotification at all. Your final message is the text you sent, or "No 2028 alert today." Use only Bash (date, curl, sleep) and PushNotification; do not clone, write files, or add commentary.

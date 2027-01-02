@@ -127,9 +127,31 @@ def kalshi_event(event_ticker):
     return out
 
 
-def collect_markets(cov, raw_dir):
-    """Returns {market_id: {label, sources: [{source, url, as_of, rows:[{name,pct}]}], board: [{name, pct, by_source}]}}."""
+STALE_DAYS = 7  # how long a source's last good read stands in for it after it fails
+
+
+def fresh_enough(as_of, today, days=STALE_DAYS):
+    try:
+        return (dt.date.fromisoformat(today) - dt.date.fromisoformat((as_of or "")[:10])).days <= days
+    except ValueError:
+        return False
+
+
+def carried(section, today, fallback=None):
+    """A copy of yesterday's section marked stale, if its data is recent enough to show; else None.
+    fallback: the date to assume when the section predates the 'fetched' field (the previous run date)."""
+    fetched = section.get("fetched") or fallback if section else None
+    if not section or not fresh_enough(fetched or "", today):
+        return None
+    return {**section, "fetched": fetched, "stale": True}  # keeps the original read date, so it ages out
+
+
+def collect_markets(cov, raw_dir, today, prev=None):
+    """Returns {market_id: {label, sources: [{source, url, as_of, rows:[{name,pct}], stale?}], board: [{name, pct, by_source}]}}.
+    A source that fails today keeps its last good read (marked stale, with its own as_of) for up to STALE_DAYS, so one
+    rate-limited request neither blanks the site nor swings the cross-source average and fakes a market move."""
     out = {}
+    prev = prev or {}
     for mk in CFG["markets"]:
         entry = {"label": mk["label"], "sources": [], "board": []}
         for src in mk.get("sources", []):
@@ -139,12 +161,19 @@ def collect_markets(cov, raw_dir):
                 rows = polymarket_event(src["slug"]) if src["source"] == "Polymarket" else kalshi_event(src["event"])
                 rows = [r for r in rows if r["pct"] >= 0.5]
                 rows.sort(key=lambda r: -r["pct"])
+                if not rows:
+                    raise RuntimeError("no candidates priced")
                 entry["sources"].append({"source": src["source"], "url": src["url"], "rows": rows,
                                          "as_of": dt.datetime.now(dt.timezone.utc).isoformat()})
-                cov.add(f"market_{mk['id']}_{src['source'].lower()}", name, bool(rows), f"{len(rows)} candidates priced",
+                cov.add(f"market_{mk['id']}_{src['source'].lower()}", name, True, f"{len(rows)} candidates priced",
                         count=len(rows), seconds=time.time() - t0)
             except Exception as e:  # noqa: BLE001
-                cov.add(f"market_{mk['id']}_{src['source'].lower()}", name, False, f"{type(e).__name__}: {e}", seconds=time.time() - t0)
+                old = next((s for s in (prev.get(mk["id"]) or {}).get("sources", []) if s["source"] == src["source"]), None)
+                keep = old if old and fresh_enough(old.get("as_of"), today) else None
+                if keep:
+                    entry["sources"].append({**keep, "stale": True})
+                cov.add(f"market_{mk['id']}_{src['source'].lower()}", name, False, f"{type(e).__name__}: {e}"
+                        + (f"; showing last good read from {keep['as_of'][:10]}" if keep else ""), seconds=time.time() - t0)
         # Board: average across sources by candidate (names matched loosely), top 10.
         by = {}
         for s in entry["sources"]:
@@ -231,7 +260,7 @@ def collect_approval(cov, raw_dir, today):
     for name, fn in (("Silver Bulletin", silver_bulletin_approval), ("VoteHub", lambda: votehub_approval(today))):
         t0 = time.time()
         try:
-            out = fn()
+            out = {**fn(), "fetched": today}
             dump(out, os.path.join(raw_dir, "approval.json"))
             cov.add("approval", f"Trump approval ({name})", True, f"{out['approve']}/{out['disapprove']} as of {out['as_of']}"
                     + (f"; primary source failed: {errors[0]}" if errors else ""), seconds=time.time() - t0)
@@ -333,7 +362,7 @@ def collect_primary_polls(cov, raw_dir, today):
             avg = [{"name": n, "pct": round(statistics.mean(v), 1), "n_polls": len(v)} for n, v in names.items()
                    if len(v) >= max(1, len(recent) // 2)]
             avg.sort(key=lambda a: -a["pct"])
-            out[party] = {"source_url": url, "n_polls": len(recent), "window_days": cfg["window_days"],
+            out[party] = {"source_url": url, "n_polls": len(recent), "window_days": cfg["window_days"], "fetched": today,
                           "latest_poll": recent[0] if recent else None, "average": avg[:10], "polls": recent[:12]}
             cov.add(f"primary_{party}", label, bool(recent), f"{len(recent)} polls used of {len(polls)} parsed",
                     count=len(recent), seconds=time.time() - t0)
@@ -345,11 +374,11 @@ def collect_primary_polls(cov, raw_dir, today):
 
 # --------------------------------------------------------------------------- Senate
 
-def collect_senate(cov, raw_dir):
+def collect_senate(cov, raw_dir, today):
     seats = CFG["senate"]["seats"]
     t0 = time.time()
     url = CFG["senate"]["wikipedia"]
-    ratings, forecasters = {}, []
+    ratings, forecasters, read_ok = {}, [], False
     try:
         status, body = fetch(url, accept="text/html")
         if status != 200:
@@ -362,6 +391,7 @@ def collect_senate(cov, raw_dir):
             detail = f"ratings table: {len(ratings)} races, {len(forecasters)} forecasters"
         except RuntimeError as e:
             detail = f"page read; no ratings table yet ({e})"
+        read_ok = True
         cov.add("senate_wiki", "2028 Senate page (Wikipedia)", True, detail, count=len(ratings), seconds=time.time() - t0)
     except Exception as e:  # noqa: BLE001
         cov.add("senate_wiki", "2028 Senate page (Wikipedia)", False, f"{type(e).__name__}: {e}", seconds=time.time() - t0)
@@ -374,7 +404,7 @@ def collect_senate(cov, raw_dir):
         if scores:
             consensus = order[int(statistics.median(scores)) + 4]  # int() truncates toward 0: ties go toward Tossup
         out_seats.append({**s, "ratings": r, "consensus": consensus})
-    out = {"source_url": url, "forecasters": forecasters, "seats": out_seats,
+    out = {"source_url": url, "forecasters": forecasters, "seats": out_seats, "fetched": today if read_ok else None,
            "composition": CFG["senate"].get("composition"), "has_ratings": bool(ratings)}
     dump(out, os.path.join(raw_dir, "senate.json"))
     return out
@@ -456,6 +486,9 @@ def snapshot(markets, approval, primary, senate):
         "markets": {k: {b["name"]: b["pct"] for b in v["board"]} for k, v in (markets or {}).items()},
         "approval_net": (approval or {}).get("net"),
         "primary": {p: {a["name"]: a["pct"] for a in v.get("average", [])} for p, v in (primary or {}).items()},
+        # Share of the window's polls that offered each name: an average over a shrinking subset is not a move.
+        "primary_share": {p: {a["name"]: round(a["n_polls"] / max(1, v.get("n_polls") or 1), 2) for a in v.get("average", [])}
+                          for p, v in (primary or {}).items()},
         "senate_ratings": {s["key"]: s["ratings"] for s in (senate or {}).get("seats", []) if s["ratings"]},
     }
 
@@ -497,8 +530,15 @@ def detect(base, cur, th):
             continue
         if leader(now_p) != leader(was) and clear_lead(now_p, th):
             fired.append({"type": "primary leader", "text": f"{PARTY_NAME[party]} primary polling: new leader {leader(now_p)} ({now_p[leader(now_p)]}%), previously {leader(was)}"})
+        share_now = cur.get("primary_share", {}).get(party, {})
+        share_was = base.get("primary_share", {}).get(party, {})
+        min_share = th.get("primary_min_share", 0.75)
         for name, pct in now_p.items():
             prev = was.get(name)
+            # Only names most polls still offer, now and at the baseline (when known): otherwise a swing in the average
+            # comes from which polls include the name (old ones aging out), not from voters moving.
+            if share_now.get(name, 1) < min_share or share_was.get(name, 1) < min_share:
+                continue
             if prev is not None and abs(pct - prev) >= th["primary_move_pts"]:
                 fired.append({"type": "primary move", "text": f"{PARTY_NAME[party]} primary polling: {name} {prev}% -> {pct}% ({pct - prev:+.1f} pts)"})
     b_r = base.get("senate_ratings", {})
@@ -544,18 +584,21 @@ def write_digest(today, latest, fired, news, first_run, cov):
     w("")
     w("## The board")
     for mid, m in latest["markets"].items():
-        srcs = "; ".join(f"[{s['source']}]({s['url']})" for s in m["sources"]) or "no source returned prices"
+        srcs = "; ".join(f"[{s['source']}]({s['url']})" + (f" (failed today; last good read {s['as_of'][:10]})" if s.get("stale") else "")
+                         for s in m["sources"]) or "no source returned prices"
         w(f"- {m['label']}: {fmt_board(m)} ({srcs}; average of sources where both price a candidate)")
     ap = latest["approval"]
     if ap and ap.get("net") is not None:
-        w(f"- Trump approval: {ap['approve']}% approve / {ap['disapprove']}% disapprove, net {ap['net']:+.1f}, as of {ap['as_of']} ([{ap['source']}]({ap['source_url']}), {ap['method']})")
+        w(f"- Trump approval: {ap['approve']}% approve / {ap['disapprove']}% disapprove, net {ap['net']:+.1f}, as of {ap['as_of']} ([{ap['source']}]({ap['source_url']}), {ap['method']})"
+          + (" (source failed today; last good read)" if ap.get("stale") else ""))
     else:
         w("- Trump approval: no average today")
     for party, p in (latest["primary"] or {}).items():
         avg = ", ".join(f"{a['name']} {a['pct']}%" for a in p["average"][:6])
         lp = p.get("latest_poll")
         w(f"- {PARTY_NAME[party]} primary polling average ({p['n_polls']} polls, [Wikipedia]({p['source_url']})): {avg or 'none'}"
-          + (f". Latest: {lp['pollster']}, ending {lp['end_date']}" if lp else ""))
+          + (f". Latest: {lp['pollster']}, ending {lp['end_date']}" if lp else "")
+          + (f" (source failed today; last good read {p.get('fetched') or 'earlier'})" if p.get("stale") else ""))
     se = latest["senate"]
     w(f"- Senate: {len(se['seats'])} races in 2028; " + ("forecaster ratings published (see the Senate section)." if se["has_ratings"] else "no forecaster has published 2028 ratings yet."))
     w("")
@@ -605,11 +648,38 @@ def main():
     os.makedirs(raw_dir, exist_ok=True)
     cov = Coverage()
 
-    markets = collect_markets(cov, raw_dir) if "markets" not in skip else {}
+    prev = load(os.path.join(DOCS, "latest.json"), {}) or {}
+    markets = collect_markets(cov, raw_dir, today, prev.get("markets")) if "markets" not in skip else {}
     approval = collect_approval(cov, raw_dir, today) if "approval" not in skip else None
     primary = collect_primary_polls(cov, raw_dir, today) if "polls" not in skip else {}
-    senate = collect_senate(cov, raw_dir) if "senate" not in skip else {"seats": [], "has_ratings": False}
-    news = collect_news(cov, raw_dir, now, senate) if "news" not in skip else None
+    senate = collect_senate(cov, raw_dir, today) if "senate" not in skip else None
+
+    # A source that failed (or was skipped) keeps its last good read, marked stale, instead of blanking the site.
+    for mid, old in (prev.get("markets") or {}).items():
+        if mid not in markets or not markets[mid]["sources"]:
+            srcs = [{**s, "stale": True} for s in old.get("sources", []) if fresh_enough(s.get("as_of"), today)]
+            if srcs:
+                markets[mid] = {**old, "sources": srcs}
+    if approval is None:
+        approval = carried(prev.get("approval"), today, prev.get("run_date"))
+    for party, old in (prev.get("primary") or {}).items():
+        if party not in primary:
+            c = carried(old, today, prev.get("run_date"))
+            if c:
+                primary[party] = c
+    if senate is None or (not senate.get("fetched") and (prev.get("senate") or {}).get("has_ratings")):
+        c = carried(prev.get("senate"), today, prev.get("run_date"))
+        if c:
+            c["seats"] = [{**s, "ratings": next((o["ratings"] for o in c["seats"] if o["key"] == s["key"]), {}),
+                           "consensus": next((o["consensus"] for o in c["seats"] if o["key"] == s["key"]), None)}
+                          for s in CFG["senate"]["seats"]]  # seat facts come from today's config, ratings from the last read
+            senate = c
+        elif senate is None:
+            senate = collect_senate(Coverage(), raw_dir, today)  # seat list only, from config
+    if "news" in skip:
+        news = load(os.path.join(raw_dir, "news.json"))  # a rerun the same day keeps the morning's leads
+    else:
+        news = collect_news(cov, raw_dir, now, senate)
 
     cur = snapshot(markets, approval, primary, senate)
     state_path = os.path.join(DOCS, "alert_state.json")
@@ -643,7 +713,9 @@ def main():
     hist = [h for h in hist if h["date"] != today]
     hist.append({"date": today, **{k: v for k, v in cur.items() if k != "senate_ratings"}})
     dump(hist[-800:], os.path.join(DOCS, "history.json"))
-    dump({"last_run": today, "generated_at": now.isoformat(), "triggers": len(fired)}, os.path.join(DOCS, "status.json"))
+    status = load(os.path.join(DOCS, "status.json"), {}) or {}
+    status.update({"last_run": today, "generated_at": now.isoformat(), "triggers": len(fired)})  # keeps alert/weekly dates
+    dump(status, os.path.join(DOCS, "status.json"))
 
     path = write_digest(today, latest, fired, news, first_run, cov)
     s = cov.summary()

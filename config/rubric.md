@@ -146,3 +146,18 @@ Every status carries a dated source from a reputable outlet (never Wikipedia alo
 - Sections as `## ` headings, in order: **What happened** (one to three bullets, each the trigger, sourced); **Why it matters** (two or three sentences, attributed: what forecasters, markets or reporters say it changes; no predictions); **The board** (one line each: market leaders for both nominations and the general with prices, Trump net approval, primary-poll leaders, with sources and dates); **Coverage note**. End with https://jakeworcester-byte.github.io/political-tracker/#2028
 - Under 350 words. Readable in one minute on a phone.
 - After an alert, the market, approval and primary baselines reset to that day's values, so the same move never alerts twice.
+
+### Weekly review shape (Mondays; Jake, Jan 2, 2027: "I'm getting no insight into what's happening")
+
+Alerts stay rare; the weekly review is the regular picture. It goes to Jake's phone every Monday whether or not anything crossed a threshold.
+
+- Title: `# 2028 week in review: <Month D>` (the Monday's date; the first edition covered Dec 16 to Jan 2).
+- Sections as `## ` headings, in order:
+  - **The big picture**: two or three sentences on what defined the week, attributed and linked. What reporters, markets or polls show, never what will happen.
+  - **Who moved**: three to six bullets, each a person and what changed (a status change, a concrete step such as staff or a PAC, a notable statement), with a link.
+  - **Coming up**: dated or reported upcoming events (announced launch dates, decision deadlines, party meetings, filing dates), each linked. "Nothing scheduled" is allowed.
+  - **The numbers**: one line each for the Democratic nominee, Republican nominee and general-election market leaders with the week's change in points, Trump net approval with its change, and both primary-poll leaders; sources linked. Leave out a poll move that comes only from which polls include a name (the plan file shows how many polls offer each name).
+  - **Senate**: one to four bullets on seats or challengers that changed, linked; "No changes this week" is allowed.
+  - **Coverage note**: one line on sources that failed or any caveat.
+- End with https://jakeworcester-byte.github.io/political-tracker/#2028
+- Under 500 words. Paraphrase; every claim linked to the outlet's own article (never a Google News link). The same guardrails as alerts: not a forecast, no partisan or advocacy sources, no content farms.
